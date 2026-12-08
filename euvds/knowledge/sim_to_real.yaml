@@ -1,0 +1,266 @@
+# Residuals between the simulation and the real machine.
+# Each entry says what the model does, what is known about reality, and which way the
+# residual goes.  Where a size can be computed it is given; otherwise it is left open.
+
+kind: sim_to_real
+entries:
+  - id: SIM-001
+    subsystem: illuminator
+    lifecycle: [concept, verification]
+    subject: Illumination beam
+    statement: The model traces one chief ray from the intermediate focus to the reticle.  The real beam is a cone - 13.9 degrees half-angle at the intermediate focus in this design, clipped to 10.8 degrees by the condenser.  Footprint clipping at the mirror edges, illumination uniformity and pupil effects are absent from the model.
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: high
+    used_by: gym:plant
+    note: consequence - a tilt of the condenser and a vertical shift of the intermediate focus are indistinguishable in the model (RULE-006); with a cone, the footprint on the condenser would move differently in the two cases.
+
+  - id: SIM-002
+    subsystem: coatings
+    lifecycle: [concept, verification]
+    subject: Multilayer mirrors
+    statement: Reflection is geometric.  The model has no reflectivity; it only carries the 25 degree design limit on the incidence angle (REQ-044).  The model's mirrors reach 22.54 degrees.  Real reflectivity depends on the angle and on the local bilayer period.
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: medium
+    used_by: budget:optical_path
+    note: the accepted light in the model does not depend on the incidence angle.
+
+  - id: SIM-003
+    subsystem: source
+    lifecycle: [concept]
+    subject: Collector mirror
+    statement: "The collector solid angle is computed as 2 pi (1 - cos 60 deg) = 3.141 sr, the full spherical cap.  The drip hole of the real collector (FM-013) removes 2 pi (1 - cos theta_o): 0.024 sr (0.8 %) for a 5 degree hole, 0.095 sr (3.0 %) for a 10 degree hole."
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: medium
+    objects: [SV_Collector_Mirror]
+    used_by: budget:optical_path
+    note: the model therefore overstates the collected light by the obscuration fraction.
+
+  - id: SIM-004
+    subsystem: source
+    lifecycle: [concept]
+    subject: Collector mirror
+    statement: The model's collector subtends 3.14 sr.  The source paper shows a sample collector with 5.5 sr and says that typically only a hemisphere of about 2 pi sr is usable (REQ-037).
+    source: S5
+    source_type: paper
+    verification: search-index-text
+    confidence: medium
+    objects: [SV_Collector_Mirror]
+    used_by: reality_check
+    note: the model's collector is a design choice of this model and is not a claim about any real machine; the 1.8 sr acceptance limit (REQ-044) is scaled to it.
+
+  - id: SIM-005
+    subsystem: source
+    lifecycle: [concept]
+    subject: EUV source
+    statement: The model magnifies a plasma displacement by (a + c) / (a - c) = 14.2 at the intermediate focus, in both the transverse and the axial direction.  For an ellipsoidal mirror the paraxial axial magnification at conjugate points is the square of the transverse one, 201.7.
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: medium
+    objects: [SV_Tin_Plasma]
+    used_by: gym:plant
+    note: consequence - an axial plasma displacement moves the intermediate focus about 14 times further than the model says, and an axial shift of the focus does nothing in the chief-ray model (RULE-005) although it would move the cone footprint.  With the 2 um droplet stability of REQ-030 the plasma position has to be controlled far below that.
+
+  - id: SIM-006
+    subsystem: illuminator
+    lifecycle: [concept]
+    subject: Illuminator vessel
+    statement: Thermal deformation is one uniform, isotropic expansion about the vessel centre.  Real deformation is non-uniform and time dependent, and the mirrors are heated directly by the beam (FM-006, FM-019).
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: medium
+    objects: [IL_Vessel]
+    used_by: gym:plant
+    note: the gym adds a rigid rotation of the vessel, a fault mode the nominal model does not contain, to give the learner something the engineer's model misses.
+
+  - id: SIM-007
+    subsystem: metrology
+    lifecycle: [concept]
+    subject: Sensors
+    statement: "Measurements are Gaussian, independent between channels and of fixed noise: spot 0.5 um, angle 0.5 urad, lateral 1 um, intermediate-focus shift 0.5 um, solid angles 0.003 sr, reticle incidence 20 urad.  The magnitudes are chosen so that the fault classes are identifiable; none is a published figure.  Real sensors drift, cross-talk and need calibration."
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: low
+    used_by: gym:plant
+    note: the gym has additive bias faults on the angle and lateral channels only.
+
+  - id: SIM-008
+    subsystem: metrology
+    lifecycle: [concept]
+    subject: Sensors
+    statement: The lateral channels are the chief ray's landing positions on mirrors 2 to 6.  A real alignment sensor measures a footprint, and the first mirror's channel is identically zero in the model (RULE-007).
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: medium
+    used_by: gym:plant
+
+  - id: SIM-009
+    subsystem: machine
+    lifecycle: [concept]
+    subject: Machine
+    statement: The healthy machine's residual errors are drawn from the effective priors of the optical_path budget.  Those priors are hypothetical; the budget's own text says none of it is ASML data.
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: high
+    used_by: gym:plant
+
+  - id: SIM-010
+    subsystem: machine
+    lifecycle: [concept]
+    subject: Production
+    statement: Drift is a deterministic ramp plus a random walk per step, and the time axis is abstract (steps, not wafers per hour).  Real drift has thermal time constants of hours, and the published throughput figures (REQ-004 to REQ-007) are not reproduced.
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: medium
+    used_by: gym:production
+
+  - id: SIM-011
+    subsystem: machine
+    lifecycle: [concept]
+    subject: Machine
+    statement: The plant covers the illumination beam at the reticle and the source acceptance.  Overlay and focus at the wafer are separate linear budgets and are not part of the plant.  A reticle height error is nearly silent in the plant (0.105 um of spot per um) because its real effect is on focus (1/16) and overlay (sin 6 deg / 4).
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: high
+    objects: [RS_Reticle]
+    used_by: gym:plant
+    note: the fault library therefore leaves out the reticle height error (RULE-008).
+
+  - id: SIM-012
+    subsystem: source
+    lifecycle: [concept]
+    subject: Source acceptance
+    statement: The accepted fraction (60.2 %) is geometric - the condenser's cone divided by the collector's cone.  Real light is also lost to mirror reflectivity (about 2 % for ten reflections, REQ-026), to gas transmission in the source, to the reticle absorber and to pupil clipping (FM-020).
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: high
+    used_by: budget:optical_path
+    note: the plant's dose is a relative geometric quantity, not watts.
+
+  - id: SIM-013
+    subsystem: source
+    lifecycle: [concept]
+    subject: EUV source
+    statement: The plant has no laser, no conversion efficiency, no plasma physics and no dose in mJ/cm2.  The published power chain is reproduced only as a hand calculation in REALITY_CHECK.md.
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: high
+    used_by: reality_check
+
+  - id: SIM-014
+    subsystem: machine
+    lifecycle: [concept]
+    subject: Production
+    statement: "The production limits of the gym (spot plus or minus 60 um, angle plus or minus 15 urad, dose plus or minus 2 %) are hypothetical.  Published limits exist at other levels: matched overlay (REQ-010 to REQ-012) and source dose error below 0.5 % (REQ-031)."
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: low
+    used_by: gym:production
+
+  - id: SIM-015
+    subsystem: reticle
+    lifecycle: [concept]
+    subject: Reticle
+    statement: The 6 degree incidence on the reticle is a design value of the model (REQ-048).  Mask three-dimensional effects (FM-007) depend on it and are not modelled.
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: medium
+    objects: [RS_Reticle]
+    used_by: budget:overlay
+
+  - id: SIM-016
+    subsystem: wafer_stage
+    lifecycle: [concept]
+    subject: Stages
+    statement: Stage dynamics are not modelled.  Reticle stage errors enter as static offsets and actuator moves are instantaneous, with a finite resolution.  The published figures (REQ-017 to REQ-021) describe servo behaviour the model does not have.
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: high
+    used_by: gym:plant
+
+  - id: SIM-017
+    subsystem: source
+    lifecycle: [concept]
+    subject: Collector mirror
+    statement: Collector degradation is modelled as a loss of collected light through the collector's rim radius, which in this model is a shape parameter - a larger rim radius means a shallower cap and less light (RULE-010).  Real degradation is a nanometre-scale change of the multilayer and of the figure (FM-016), which lowers reflectivity and the collected light without changing the geometry.
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: medium
+    objects: [SV_Collector_Mirror]
+    used_by: gym:production
+    note: the model therefore understates the dose loss per pulse and overstates what moving the condenser can recover.
+
+  - id: SIM-018
+    subsystem: source
+    lifecycle: [concept]
+    subject: Production
+    statement: The dose actuator is a scalar gain of up to +30 % with a linear cost.  In a real machine the dose is set by the laser pulse energy and the exposure time, and the cost is lost throughput - which is why throughput is quoted at a stated dose (REQ-004, REQ-008).
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: medium
+    used_by: gym:production
+
+  - id: SIM-019
+    subsystem: machine
+    lifecycle: [concept]
+    subject: Machine
+    statement: The model is two-dimensional.  The optical path lies in the XZ plane, and only in-plane tilts and shifts exist.  A real machine aligns in three dimensions.
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: high
+    used_by: gym:plant
+    note: half of the alignment degrees of freedom are missing, which makes some fault signatures cleaner than they would be in a real machine.
+
+  - id: SIM-020
+    subsystem: machine
+    lifecycle: [concept]
+    subject: Fault library
+    statement: Fault magnitudes are illustrative (20 to 200 urad tilts, 30 to 200 um mirror shifts, 10 to 50 ppm of vessel expansion, 20 to 100 um of reticle shift, 1 to 4 mm of lost collector or condenser radius) and chosen so that every class is separable from every other by at least two noise sigmas of a difference reading at its smallest magnitude (RULE-014, the closest pair is 2.1 sigma apart, 5.1 sigma at typical magnitudes).  The budget's own hypothetical residual after alignment is 1 urad and 1 um.
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: low
+    used_by: gym:plant
+
+  - id: SIM-021
+    subsystem: control
+    lifecycle: [concept]
+    subject: Actuators
+    statement: The actuator set (mirror tilts, intermediate-focus alignment, plasma steering, reticle stage, condenser distance, source power) and its ranges are hypothetical.  The ranges are generous (tilts plus or minus 500 urad, shifts plus or minus 500 um).
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: low
+    used_by: gym:plant
+
+  - id: SIM-022
+    subsystem: machine
+    lifecycle: [concept]
+    subject: Fault library
+    statement: Stochastic faults are not modelled.  Every fault is a static offset or a slow drift, whereas real machines show vibration and pulse-to-pulse dose error (REQ-031, and the stage vibration terms of the overlay budget).
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: medium
+    used_by: gym:plant
+    note: a single measurement cannot separate a noisy machine from a noisy sensor; the gym does not test that skill.
