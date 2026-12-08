@@ -1,0 +1,31 @@
+{
+ "answer": {
+  "keys": {
+   "value": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.03,
+    "type": "number",
+    "value": 0.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "budget": "optical_path",
+   "metric": "beam_angle_to_pob",
+   "n": 10000,
+   "rel_tol": 0.03,
+   "scale": {
+    "R3_TILT": 0.5
+   },
+   "seed": 7,
+   "stat": "p95"
+  },
+  "kind": "budget.metric"
+ },
+ "id": "euv.budget.metric.optical_path.beam_angle_to_pob.p95.R3_TILT_x0.5.s7",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

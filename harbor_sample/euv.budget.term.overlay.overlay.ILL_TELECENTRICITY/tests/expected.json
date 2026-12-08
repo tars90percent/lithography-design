@@ -1,0 +1,25 @@
+{
+ "answer": {
+  "keys": {
+   "term": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.01,
+    "type": "number",
+    "value": 0.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "budget": "overlay",
+   "contributor": "ILL_TELECENTRICITY",
+   "metric": "overlay"
+  },
+  "kind": "budget.term"
+ },
+ "id": "euv.budget.term.overlay.overlay.ILL_TELECENTRICITY",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

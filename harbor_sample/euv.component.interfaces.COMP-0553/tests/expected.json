@@ -1,0 +1,20 @@
+{
+ "answer": {
+  "keys": {
+   "items": {
+    "type": "set",
+    "value": [
+     "overlay target on the wafer",
+     "alignment optics",
+     "detector"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.component.interfaces.COMP-0553",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

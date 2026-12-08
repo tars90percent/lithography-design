@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/component.choice.COMP-0968"
+description = "Which component does this?"
+authors = []
+keywords = ["euv", "projection_optics", "component.choice"]
+
+[metadata]
+id = "euv.component.choice.COMP-0968"
+form = "component.choice"
+subsystem = "projection_optics"
+lifecycle = ["concept", "design"]
+depth = "comprehension"
+difficulty = 2
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "low"
+entries = ["COMP-0968", "COMP-0355", "COMP-0108", "COMP-0751"]
+sources = ["S1236", "S1545", "S158", "S441"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

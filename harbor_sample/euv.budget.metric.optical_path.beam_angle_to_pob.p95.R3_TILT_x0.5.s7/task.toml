@@ -1,0 +1,50 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/budget.metric.optical_path.beam_angle_to_pob.p95.R3_TILT_x0.5.s7"
+description = "Budget metric: p95 of beam_angle_to_pob"
+authors = []
+keywords = ["euv", "illuminator", "budget.metric"]
+
+[metadata]
+id = "euv.budget.metric.optical_path.beam_angle_to_pob.p95.R3_TILT_x0.5.s7"
+form = "budget.metric"
+subsystem = "illuminator"
+lifecycle = ["design", "verification"]
+depth = "application"
+difficulty = 3
+book = "open"
+verification = "engine"
+evidence_verification = "inference"
+evidence_confidence = "high"
+entries = []
+sources = []
+tags = ["budget"]
+engine = "budget.metric"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 900
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-open:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

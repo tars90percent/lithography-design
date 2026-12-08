@@ -1,0 +1,6 @@
+.git
+__pycache__
+*.pyc
+rebuild/
+euvds/tasks/corpus/
+harbor_sample/

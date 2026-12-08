@@ -1,0 +1,27 @@
+{
+ "answer": {
+  "keys": {
+   "sigma": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.01,
+    "type": "number",
+    "value": 0.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "budget": "optical_path",
+   "metric": "accepted_sr",
+   "scale": {
+    "PLASMA_DX": 2.0
+   }
+  },
+  "kind": "budget.sigma"
+ },
+ "id": "euv.budget.sigma.optical_path.accepted_sr.PLASMA_DX_x2.0",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

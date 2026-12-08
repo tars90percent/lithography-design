@@ -1,0 +1,31 @@
+{
+ "answer": {
+  "keys": {
+   "value": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.03,
+    "type": "number",
+    "value": 0.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "budget": "focus",
+   "metric": "focus",
+   "n": 10000,
+   "rel_tol": 0.03,
+   "scale": {
+    "RETICLE_FLATNESS": 2.0
+   },
+   "seed": 11,
+   "stat": "3sigma"
+  },
+  "kind": "budget.metric"
+ },
+ "id": "euv.budget.metric.focus.focus.3sigma.RETICLE_FLATNESS_x2.0.s11",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

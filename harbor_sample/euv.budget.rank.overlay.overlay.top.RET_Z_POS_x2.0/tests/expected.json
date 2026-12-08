@@ -1,0 +1,26 @@
+{
+ "answer": {
+  "keys": {
+   "contributor": {
+    "type": "exact",
+    "value": ""
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "budget": "overlay",
+   "metric": "overlay",
+   "rank": 1,
+   "scale": {
+    "RET_Z_POS": 2.0
+   }
+  },
+  "kind": "budget.rank"
+ },
+ "id": "euv.budget.rank.overlay.overlay.top.RET_Z_POS_x2.0",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

@@ -1,0 +1,774 @@
+{
+ "entries": 7421,
+ "entries_referenced_but_unknown": [],
+ "entries_with_tasks": 7421,
+ "entries_without_tasks": 0,
+ "kinds": {
+  "component": {
+   "entries": 1040,
+   "forms": {
+    "component.choice": 4160,
+    "component.failures": 19,
+    "component.function": 1040,
+    "component.interfaces": 1040,
+    "component.judge": 1040,
+    "component.materials": 459,
+    "component.subsystem": 1040,
+    "entry.lifecycle": 1040,
+    "entry.note": 87,
+    "entry.provenance": 1040,
+    "entry.quote": 1026,
+    "entry.quote_statement": 4120,
+    "entry.used_by": 1
+   },
+   "task_references": 16112,
+   "with_tasks": 1040,
+   "without_tasks": []
+  },
+  "design_rule": {
+   "entries": 674,
+   "forms": {
+    "entry.lifecycle": 674,
+    "entry.note": 43,
+    "entry.provenance": 674,
+    "entry.quote": 511,
+    "entry.quote_statement": 2044,
+    "entry.subsystem": 674,
+    "entry.used_by": 15,
+    "rule.check": 635,
+    "rule.choice": 2696,
+    "rule.objects": 2,
+    "rule.statement": 674
+   },
+   "task_references": 8642,
+   "with_tasks": 674,
+   "without_tasks": []
+  },
+  "equation": {
+   "entries": 445,
+   "forms": {
+    "entry.lifecycle": 445,
+    "entry.note": 130,
+    "entry.provenance": 445,
+    "entry.quote": 353,
+    "entry.quote_statement": 1412,
+    "entry.related": 1,
+    "entry.subsystem": 445,
+    "entry.used_by": 6,
+    "equation.apply": 17421,
+    "equation.choice": 1780,
+    "equation.range": 303,
+    "equation.result": 300,
+    "equation.result_units": 396,
+    "equation.scaling": 1051,
+    "equation.solve": 43696,
+    "equation.typical": 1158,
+    "equation.units": 813,
+    "equation.variable": 1165
+   },
+   "task_references": 71320,
+   "with_tasks": 445,
+   "without_tasks": []
+  },
+  "failure_mode": {
+   "entries": 970,
+   "forms": {
+    "entry.lifecycle": 970,
+    "entry.note": 25,
+    "entry.provenance": 970,
+    "entry.quote": 799,
+    "entry.quote_statement": 3204,
+    "entry.related": 2,
+    "entry.subsystem": 970,
+    "entry.used_by": 11,
+    "failure.cause": 867,
+    "failure.choice": 3880,
+    "failure.detection": 880,
+    "failure.judge": 880,
+    "failure.mitigation": 876,
+    "failure.object": 9,
+    "failure.symptom": 878
+   },
+   "task_references": 15221,
+   "with_tasks": 970,
+   "without_tasks": []
+  },
+  "model_fault": {
+   "entries": 11,
+   "forms": {
+    "entry.lifecycle": 11,
+    "entry.note": 8,
+    "entry.provenance": 11,
+    "entry.related": 11,
+    "entry.subsystem": 11,
+    "entry.used_by": 11,
+    "fault.classes": 10,
+    "fault.evidence": 11,
+    "fault.range": 31,
+    "fault.related": 11,
+    "fault.repair": 31
+   },
+   "task_references": 157,
+   "with_tasks": 11,
+   "without_tasks": []
+  },
+  "parameter": {
+   "entries": 2387,
+   "forms": {
+    "entry.lifecycle": 2387,
+    "entry.note": 89,
+    "entry.provenance": 2387,
+    "entry.quote": 2266,
+    "entry.quote_statement": 9044,
+    "entry.related": 2,
+    "entry.subsystem": 2387,
+    "entry.used_by": 1,
+    "parameter.choice": 1996,
+    "parameter.conditions": 2189,
+    "parameter.convert": 1881,
+    "parameter.evidence": 2387,
+    "parameter.order": 8335,
+    "parameter.ratio": 6264,
+    "parameter.restate": 2384,
+    "parameter.source": 1810,
+    "parameter.units": 1713,
+    "parameter.value": 2380
+   },
+   "task_references": 49902,
+   "with_tasks": 2387,
+   "without_tasks": []
+  },
+  "process": {
+   "entries": 1259,
+   "forms": {
+    "entry.note": 56,
+    "entry.provenance": 1259,
+    "entry.quote": 1235,
+    "entry.quote_statement": 4940,
+    "entry.related": 1,
+    "entry.subsystem": 1259,
+    "entry.used_by": 1,
+    "process.acceptance": 1259,
+    "process.first": 5036,
+    "process.inputs": 1259,
+    "process.judge": 1259,
+    "process.last": 5036,
+    "process.missing": 5036,
+    "process.next": 4009,
+    "process.order": 1259,
+    "process.outputs": 1259,
+    "process.previous": 4009,
+    "process.sequence": 1200,
+    "process.stage": 1259,
+    "process.tools": 1259
+   },
+   "task_references": 41890,
+   "with_tasks": 1259,
+   "without_tasks": []
+  },
+  "requirement": {
+   "entries": 613,
+   "forms": {
+    "entry.lifecycle": 613,
+    "entry.note": 35,
+    "entry.provenance": 613,
+    "entry.quote": 449,
+    "entry.quote_statement": 1796,
+    "entry.related": 2,
+    "entry.subsystem": 613,
+    "entry.used_by": 36,
+    "requirement.choice": 282,
+    "requirement.compare": 5406,
+    "requirement.conditions": 402,
+    "requirement.evidence": 613,
+    "requirement.objects": 9,
+    "requirement.restate": 282,
+    "requirement.source": 261,
+    "requirement.statement": 2452,
+    "requirement.units": 245,
+    "requirement.value": 421
+   },
+   "task_references": 14530,
+   "with_tasks": 613,
+   "without_tasks": []
+  },
+  "sim_to_real": {
+   "entries": 22,
+   "forms": {
+    "entry.lifecycle": 22,
+    "entry.note": 12,
+    "entry.provenance": 22,
+    "entry.subsystem": 22,
+    "sim.choice": 88,
+    "sim.consequence": 12,
+    "sim.limitation": 22,
+    "sim.objects": 7,
+    "sim.used_by": 22
+   },
+   "task_references": 229,
+   "with_tasks": 22,
+   "without_tasks": []
+  }
+ },
+ "matrix": {
+  "coatings": {
+   "concept": [
+    5,
+    61
+   ],
+   "design": [
+    170,
+    4742
+   ],
+   "manufacture": [
+    208,
+    3876
+   ],
+   "operation": [
+    86,
+    1092
+   ],
+   "qualification": [
+    5,
+    97
+   ],
+   "requirements": [
+    7,
+    165
+   ],
+   "verification": [
+    79,
+    2590
+   ]
+  },
+  "contamination": {
+   "concept": [
+    4,
+    37
+   ],
+   "deployment": [
+    3,
+    31
+   ],
+   "design": [
+    175,
+    3239
+   ],
+   "end_of_life": [
+    4,
+    59
+   ],
+   "integration": [
+    3,
+    28
+   ],
+   "manufacture": [
+    8,
+    86
+   ],
+   "operation": [
+    250,
+    4349
+   ],
+   "qualification": [
+    13,
+    321
+   ],
+   "requirements": [
+    20,
+    356
+   ],
+   "verification": [
+    108,
+    2288
+   ]
+  },
+  "control": {
+   "concept": [
+    3,
+    27
+   ],
+   "deployment": [
+    28,
+    327
+   ],
+   "design": [
+    547,
+    14352
+   ],
+   "end_of_life": [
+    7,
+    80
+   ],
+   "integration": [
+    14,
+    218
+   ],
+   "manufacture": [
+    12,
+    148
+   ],
+   "operation": [
+    381,
+    7370
+   ],
+   "qualification": [
+    12,
+    203
+   ],
+   "requirements": [
+    49,
+    486
+   ],
+   "verification": [
+    91,
+    2893
+   ]
+  },
+  "facilities": {
+   "concept": [
+    1,
+    20
+   ],
+   "deployment": [
+    100,
+    1711
+   ],
+   "design": [
+    291,
+    7312
+   ],
+   "end_of_life": [
+    2,
+    29
+   ],
+   "integration": [
+    4,
+    64
+   ],
+   "manufacture": [
+    2,
+    35
+   ],
+   "operation": [
+    230,
+    5696
+   ],
+   "qualification": [
+    3,
+    61
+   ],
+   "requirements": [
+    63,
+    1506
+   ],
+   "verification": [
+    54,
+    1740
+   ]
+  },
+  "illuminator": {
+   "concept": [
+    11,
+    147
+   ],
+   "design": [
+    230,
+    9833
+   ],
+   "integration": [
+    19,
+    2919
+   ],
+   "manufacture": [
+    10,
+    107
+   ],
+   "operation": [
+    56,
+    3170
+   ],
+   "qualification": [
+    0,
+    261
+   ],
+   "requirements": [
+    16,
+    289
+   ],
+   "verification": [
+    53,
+    7337
+   ]
+  },
+  "machine": {
+   "concept": [
+    105,
+    2471
+   ],
+   "deployment": [
+    97,
+    1301
+   ],
+   "design": [
+    171,
+    4968
+   ],
+   "end_of_life": [
+    46,
+    570
+   ],
+   "integration": [
+    15,
+    367
+   ],
+   "manufacture": [
+    72,
+    1081
+   ],
+   "operation": [
+    300,
+    7838
+   ],
+   "qualification": [
+    86,
+    3347
+   ],
+   "requirements": [
+    253,
+    5816
+   ],
+   "verification": [
+    73,
+    3876
+   ]
+  },
+  "metrology": {
+   "concept": [
+    5,
+    62
+   ],
+   "deployment": [
+    2,
+    30
+   ],
+   "design": [
+    208,
+    5952
+   ],
+   "integration": [
+    38,
+    543
+   ],
+   "manufacture": [
+    23,
+    402
+   ],
+   "operation": [
+    174,
+    3658
+   ],
+   "qualification": [
+    43,
+    744
+   ],
+   "requirements": [
+    17,
+    496
+   ],
+   "verification": [
+    133,
+    3222
+   ]
+  },
+  "process": {
+   "concept": [
+    19,
+    366
+   ],
+   "design": [
+    451,
+    11643
+   ],
+   "manufacture": [
+    58,
+    1955
+   ],
+   "operation": [
+    268,
+    5904
+   ],
+   "qualification": [
+    21,
+    408
+   ],
+   "requirements": [
+    57,
+    1407
+   ],
+   "verification": [
+    47,
+    827
+   ]
+  },
+  "projection_optics": {
+   "concept": [
+    54,
+    1363
+   ],
+   "deployment": [
+    4,
+    62
+   ],
+   "design": [
+    322,
+    8398
+   ],
+   "integration": [
+    39,
+    546
+   ],
+   "manufacture": [
+    57,
+    910
+   ],
+   "operation": [
+    62,
+    768
+   ],
+   "qualification": [
+    2,
+    38
+   ],
+   "requirements": [
+    23,
+    1237
+   ],
+   "verification": [
+    73,
+    2018
+   ]
+  },
+  "reticle": {
+   "concept": [
+    7,
+    72
+   ],
+   "deployment": [
+    1,
+    15
+   ],
+   "design": [
+    264,
+    5101
+   ],
+   "manufacture": [
+    162,
+    2190
+   ],
+   "operation": [
+    192,
+    3001
+   ],
+   "qualification": [
+    4,
+    76
+   ],
+   "requirements": [
+    32,
+    529
+   ],
+   "verification": [
+    51,
+    1133
+   ]
+  },
+  "source": {
+   "concept": [
+    50,
+    1949
+   ],
+   "deployment": [
+    2,
+    29
+   ],
+   "design": [
+    397,
+    7461
+   ],
+   "integration": [
+    6,
+    120
+   ],
+   "manufacture": [
+    43,
+    664
+   ],
+   "operation": [
+    253,
+    3789
+   ],
+   "qualification": [
+    0,
+    40
+   ],
+   "requirements": [
+    49,
+    1235
+   ],
+   "verification": [
+    56,
+    876
+   ]
+  },
+  "thermal": {
+   "concept": [
+    1,
+    23
+   ],
+   "deployment": [
+    2,
+    16
+   ],
+   "design": [
+    221,
+    8979
+   ],
+   "integration": [
+    5,
+    130
+   ],
+   "manufacture": [
+    30,
+    417
+   ],
+   "operation": [
+    52,
+    971
+   ],
+   "qualification": [
+    0,
+    40
+   ],
+   "requirements": [
+    11,
+    168
+   ],
+   "verification": [
+    9,
+    812
+   ]
+  },
+  "vacuum": {
+   "concept": [
+    5,
+    59
+   ],
+   "deployment": [
+    1,
+    9
+   ],
+   "design": [
+    134,
+    3445
+   ],
+   "end_of_life": [
+    1,
+    8
+   ],
+   "integration": [
+    16,
+    252
+   ],
+   "manufacture": [
+    26,
+    458
+   ],
+   "operation": [
+    69,
+    1195
+   ],
+   "qualification": [
+    15,
+    260
+   ],
+   "requirements": [
+    14,
+    155
+   ],
+   "verification": [
+    27,
+    788
+   ]
+  },
+  "wafer_handling": {
+   "deployment": [
+    1,
+    20
+   ],
+   "design": [
+    105,
+    1396
+   ],
+   "integration": [
+    1,
+    20
+   ],
+   "manufacture": [
+    7,
+    71
+   ],
+   "operation": [
+    75,
+    1220
+   ],
+   "requirements": [
+    11,
+    90
+   ],
+   "verification": [
+    7,
+    190
+   ]
+  },
+  "wafer_stage": {
+   "concept": [
+    3,
+    39
+   ],
+   "deployment": [
+    2,
+    24
+   ],
+   "design": [
+    388,
+    7198
+   ],
+   "integration": [
+    10,
+    161
+   ],
+   "manufacture": [
+    42,
+    607
+   ],
+   "operation": [
+    120,
+    1820
+   ],
+   "qualification": [
+    2,
+    32
+   ],
+   "requirements": [
+    21,
+    512
+   ],
+   "verification": [
+    94,
+    1771
+   ]
+  }
+ },
+ "tasks": 175103
+}

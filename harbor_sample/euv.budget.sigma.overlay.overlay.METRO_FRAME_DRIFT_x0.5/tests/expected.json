@@ -1,0 +1,27 @@
+{
+ "answer": {
+  "keys": {
+   "sigma": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.01,
+    "type": "number",
+    "value": 0.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "budget": "overlay",
+   "metric": "overlay",
+   "scale": {
+    "METRO_FRAME_DRIFT": 0.5
+   }
+  },
+  "kind": "budget.sigma"
+ },
+ "id": "euv.budget.sigma.overlay.overlay.METRO_FRAME_DRIFT_x0.5",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

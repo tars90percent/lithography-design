@@ -1,0 +1,23 @@
+{
+ "answer": {
+  "keys": {
+   "answer": {
+    "min_words": 4,
+    "must_include": [
+     "re:(?<![a-z0-9])trust\\w*",
+     "re:(?<![a-z0-9])faste\\w*",
+     "re:(?<![a-z0-9])absol\\w*",
+     "re:(?<![a-z0-9])corre\\w*"
+    ],
+    "must_not_include": [],
+    "type": "text"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.component.function.COMP-0430",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

@@ -1,0 +1,23 @@
+{
+ "answer": {
+  "keys": {
+   "contributor": {
+    "type": "exact",
+    "value": ""
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "budget": "optical_path",
+   "k": 0.7,
+   "requirement": "REQ-ILL-SPOT"
+  },
+  "kind": "budget.close"
+ },
+ "id": "euv.budget.close.optical_path.REQ-ILL-SPOT.x0.7",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

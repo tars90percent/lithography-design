@@ -1,0 +1,25 @@
+{
+ "answer": {
+  "keys": {
+   "share": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.02,
+    "type": "number",
+    "value": 0.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "budget": "optical_path",
+   "contributor": "RETICLE_DX",
+   "metric": "spot_rel"
+  },
+  "kind": "budget.share"
+ },
+ "id": "euv.budget.share.optical_path.spot_rel.RETICLE_DX",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

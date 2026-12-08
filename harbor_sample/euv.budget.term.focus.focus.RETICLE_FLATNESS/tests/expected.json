@@ -1,0 +1,25 @@
+{
+ "answer": {
+  "keys": {
+   "term": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.01,
+    "type": "number",
+    "value": 0.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "budget": "focus",
+   "contributor": "RETICLE_FLATNESS",
+   "metric": "focus"
+  },
+  "kind": "budget.term"
+ },
+ "id": "euv.budget.term.focus.focus.RETICLE_FLATNESS",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

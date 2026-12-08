@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "ids": {
+    "type": "set",
+    "value": [
+     "FM-0314"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.component.failures.COMP-0456",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}
