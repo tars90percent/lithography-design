@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "euvds"
+version = "0.1.0"
+description = "Design toolchain for an EUV lithography scanner: parametric model, error budgets, fault-injecting training environment and a sourced knowledge base"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy", "PyYAML", "matplotlib", "Pillow"]
+
+[project.scripts]
+euvds = "euvds.project:main"
+
+[tool.setuptools]
+packages = ["euvds", "euvds.model", "euvds.budgets", "euvds.gym", "euvds.knowledge", "euvds.design",
+           "euvds.tasks"]
+
+[tool.setuptools.package-data]
+"euvds.model" = ["*.blend", "*.glb", "*.csv", "*.json", "*.md", "renders/*"]
+"euvds.budgets" = ["*.yaml", "*.csv", "*.md", "results/*"]
+"euvds.gym" = ["*.md", "results/*"]
+"euvds.knowledge" = ["*.yaml", "*.json", "*.md"]
+"euvds.tasks" = ["*.md", "corpus/*.json", "corpus/*.md"]
