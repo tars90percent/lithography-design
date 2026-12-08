@@ -1,0 +1,106 @@
+# Priors and published references of the model-fidelity budget.
+# The prior widths are modelling assumptions, not measurements; change them here.
+
+# size_rel: relative standard deviation of a part's size
+# size_abs: cap on that standard deviation (m), for long parts that are sized to fit the machine
+# pos_abs:  position sigma per axis (m)
+prior_defaults:
+  high:        {size_rel: 0.01, pos_abs: 0.002, size_abs: 0.005}
+  medium:      {size_rel: 0.05, pos_abs: 0.010, size_abs: 0.020}
+  low:         {size_rel: 0.15, pos_abs: 0.030, size_abs: 0.060}
+  speculative: {size_rel: 0.40, pos_abs: 0.075, size_abs: 0.150}
+
+# Parts of one structure scale and move together; their individual priors are small residuals.
+groups:
+  Enclosure:
+    size_rel: 0.40
+    size_abs: 0.15
+    pos_abs: 0.075
+    confidence: speculative
+    residual: {size_rel: 0.02, size_abs: 0.010, pos_abs: 0.010}
+    note: the enclosure is one box sized around the modules, so its panels share one size factor and one offset per axis
+
+subsystem_overrides:
+  Support systems:
+    size_abs: 0.03
+    note: filler inside the envelope; long trays and pipes are sized to fit the machine
+
+object_overrides:
+  RS_Reticle:
+    size_rel: 0.0
+    pos_abs: 0.010
+    note: 152.4 mm square is documented; the height of the reticle plane is a design value of the model
+  WS_Exposure_Wafer:
+    size_rel: 0.0
+    note: 300 mm wafer is documented
+  WS_Measure_Wafer:
+    size_rel: 0.0
+    note: 300 mm wafer is documented
+  POB_M1:
+    pos_z_abs: 0.001
+    note: z is measured from the reticle plane, which the Zeiss patent fixes
+  POB_M2:
+    pos_z_abs: 0.001
+    note: z is measured from M1, which the Zeiss patent fixes
+  SV_Collector_Mirror:
+    size_rel: 0.10
+    note: 650 mm clear diameter is an estimate; the solid angle is the quantity of interest
+
+references:
+  - id: REF-M1-DIST
+    metric: mask_to_m1_distance
+    quantity: reticle to M1 distance
+    units: m
+    value: 1.369621
+    source: Zeiss patent US 7,973,908 B2, Table 4 (embodiment 2)
+    note: the patent defines such a distance between the vertices of two mirrors (or a vertex and a plane) along the optical axis; the metric measures the same way
+  - id: REF-M2-DIST
+    metric: m1_m2_distance
+    quantity: M1 to M2 distance
+    units: m
+    value: 0.842669
+    source: Zeiss patent US 7,973,908 B2, Table 4 (embodiment 2)
+    note: vertex to vertex, as the patent defines it
+  - id: REF-M1-ROC
+    metric: m1_roc
+    quantity: M1 radius of curvature
+    units: m
+    value: 1.565388
+    tolerance: 0.0005
+    source: Zeiss patent US 7,973,908 B2, Table 4 (embodiment 2)
+    note: the model rounds to 1.565 m
+  - id: REF-M2-ROC
+    metric: m2_roc
+    quantity: M2 radius of curvature
+    units: m
+    value: 15.703249
+    tolerance: 0.0005
+    source: Zeiss patent US 7,973,908 B2, Table 4 (embodiment 2)
+    note: the model rounds to 15.703 m
+  - id: REF-RETICLE
+    metric: reticle_size_x
+    quantity: reticle size
+    units: m
+    value: 0.1524
+    source: safeguard.sh explainer citing ZEISS (152.4 mm square reticle)
+  - id: REF-WAFER
+    metric: wafer_diameter
+    quantity: wafer diameter
+    units: m
+    value: 0.300
+    source: ASML EUV lithography systems page (300 mm wafers)
+  - id: REF-CRA
+    metric: incidence_on_reticle
+    quantity: chief ray angle at reticle
+    units: deg
+    value: 0.1047198
+    source: Zou et al., Opt. Express 33, 51051 (2025)
+    note: value stored in radians, displayed in degrees
+  - id: REF-COLLECTOR
+    metric: collector_sr
+    quantity: collector solid angle (max)
+    units: sr
+    value: 5.5
+    direction: le
+    source: secondary source quoted in MODEL_NOTES.md ("up to 5.5 sr")
+    note: "one-sided check: the model must not exceed the quoted figure"

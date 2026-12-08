@@ -1,0 +1,123 @@
+name: focus
+title: Focus at the wafer (structure budget, illustrative priors)
+description: >
+  Linear budget for defocus at the wafer.  Wafer-side terms enter with a sensitivity of one;
+  reticle-side height errors are divided by the square of the magnification (16 for 4x
+  reduction).  The same reticle height and flatness terms appear in the overlay budget with
+  the 6 degree tilt factor, so the two budgets share contributors.
+prior_status: >
+  All contributor values are illustrative priors, not ASML data, and the total is not a
+  prediction.  The requirement is hypothetical: one Rayleigh depth of focus at
+  NA 0.33 (0.5 x 13.5 nm / 0.33^2 = 62 nm), rounded to 60 nm.
+plot: {kind: pareto_hist, metric: focus}
+top: 12
+
+metrics:
+  focus:
+    label: defocus at the wafer
+    units: m
+    display: nm
+    factor: 3
+    nominal: 0.0
+    group: Focus
+    pareto: true
+
+requirements:
+  - id: REQ-FOCUS-3SIGMA
+    metric: focus
+    stat: rms
+    limit: 20.0e-9
+    source: hypothetical (60 nm / 3)
+    note: about one Rayleigh depth of focus at NA 0.33
+
+contributors:
+  - id: WST_Z_POS
+    kind: random
+    subsystem: Wafer stage
+    objects: [WS_Exposure_ShortStroke]
+    units: m
+    dist: {family: normal, sigma: 8.0e-9}
+    sensitivity: {focus: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: wafer stage z positioning, field to field
+  - id: LEVEL_SENSOR
+    kind: random
+    subsystem: Wafer stage
+    objects: [WS_LevelSensor]
+    units: m
+    dist: {family: normal, sigma: 5.0e-9}
+    sensitivity: {focus: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: level sensor noise
+  - id: STAGE_Z_BROADBAND
+    kind: random
+    subsystem: Wafer stage
+    objects: [WS_Exposure_ShortStroke, WS_Exposure_LongStrokeCarrier]
+    units: m
+    dist: {family: normal, sigma: 6.0e-9}
+    sensitivity: {focus: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: broadband vertical stage vibration during the scan
+  - id: WAFER_FLATNESS
+    kind: systematic
+    subsystem: Wafer stage
+    objects: [WS_Exposure_Wafer, WS_Exposure_Chuck]
+    units: m
+    dist: {family: normal, sigma: 15.0e-9}
+    sensitivity: {focus: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: wafer and chuck height residual after levelling, per wafer
+  - id: RET_Z_POS
+    kind: random
+    subsystem: Reticle stage
+    objects: [RS_ShortStrokeStage]
+    units: m
+    dist: {family: normal, sigma: 30.0e-9}
+    sensitivity: {focus: 0.0625}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: reticle stage height error at the reticle, divided by 4^2 = 16
+  - id: RETICLE_FLATNESS
+    kind: systematic
+    subsystem: Reticle stage
+    objects: [RS_Reticle, RS_ElectrostaticChuck]
+    units: m
+    dist: {family: normal, sigma: 2.0e-9}
+    sensitivity: {focus: 0.0625}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: reticle flatness residual after chucking, divided by 16
+  - id: LENS_FOCUS_DRIFT
+    kind: drift
+    subsystem: Projection optics box
+    objects: [POB_M6, POB_MirrorBlock]
+    units: m
+    dist: {family: normal, sigma: 10.0e-9}
+    sensitivity: {focus: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: focus drift of the projection optics
+  - id: LENS_HEATING
+    kind: drift
+    subsystem: Projection optics box
+    objects: [POB_M1, POB_MirrorBlock]
+    units: m
+    dist: {family: normal, sigma: 8.0e-9}
+    sensitivity: {focus: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: mirror heating by absorbed EUV light
+  - id: FRAME_THERMAL
+    kind: drift
+    subsystem: Frames
+    objects: [FR_MetrologyFrame]
+    units: m
+    dist: {family: normal, sigma: 5.0e-9}
+    sensitivity: {focus: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: thermal drift of the metrology frame

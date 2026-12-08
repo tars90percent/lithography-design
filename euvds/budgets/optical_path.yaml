@@ -1,0 +1,319 @@
+name: optical_path
+title: Illumination beam at the reticle and source collection (machine budget)
+description: >
+  Physical error budget of the drawn optical path: what moves the illumination beam at the
+  reticle, and what limits the collected light.  The forward model is the chief-ray trace of
+  params.py (budget_models.optical_path).  Sensitivities are central finite differences on that
+  model, and the first-order result is checked against a Monte Carlo run of the same model.
+prior_status: >
+  Every contributor value is a hypothetical residual chosen to show the method; none of it is
+  ASML data.  Where a contributor is calibratable, "raw" is the tolerance before alignment and
+  the residual is what is left after it.  The requirement limits are hypothetical as well.
+model: budget_models.optical_path
+plot: {kind: pareto_hist, metric: spot_rel}
+top: 12
+
+x-tilt: &tilt
+  kind: systematic
+  subsystem: Illuminator
+  calibratable: true
+  units: rad
+  dist: {family: normal, sigma: 50.0e-6}
+  residual: {family: normal, sigma: 1.0e-6}
+  confidence: hypothetical
+  basis: illustrative prior - not ASML data
+x-pos: &pos
+  kind: systematic
+  subsystem: Illuminator
+  calibratable: true
+  units: m
+  dist: {family: normal, sigma: 10.0e-6}
+  residual: {family: normal, sigma: 1.0e-6}
+  confidence: hypothetical
+  basis: illustrative prior - not ASML data
+
+metrics:
+  beam_angle_to_pob:
+    label: beam angle to the POB axis (error)
+    units: rad
+    display: urad
+    nominal_display: deg
+    group: Illumination beam at the reticle
+    pareto: true
+  spot_rel:
+    label: spot position along the reticle, relative to the field point (error)
+    units: m
+    display: um
+    group: Illumination beam at the reticle
+    pareto: true
+  max_incidence:
+    label: largest angle of incidence on the six illuminator mirrors
+    units: rad
+    display: deg
+    nominal_display: deg
+    abs_interval: true
+    group: Illumination beam at the reticle
+  beam_on_all_mirrors:
+    label: beam lands on all six mirrors inside their clear aperture
+    display: prob
+    group: Illumination beam at the reticle
+  if_spot_shift:
+    label: displacement of the intermediate focus
+    units: m
+    display: um
+    group: Source and collector
+  collector_sr:
+    label: collector solid angle
+    units: sr
+    display: sr
+    abs_interval: true
+    group: Source and collector
+  accepted_fraction:
+    label: fraction of the source cone accepted by the condenser
+    units: frac
+    display: "%"
+    abs_interval: true
+    group: Source and collector
+  accepted_sr:
+    label: accepted source solid angle (collector times condenser acceptance)
+    units: sr
+    display: sr
+    abs_interval: true
+    group: Source and collector
+    pareto: true
+  incidence_on_reticle: {label: angle of incidence on the reticle, units: rad, display: deg, nominal_display: deg, abs_interval: true, show: false}
+  collection_half_angle: {label: collection half-angle, units: rad, display: deg, nominal_display: deg, abs_interval: true, show: false}
+  if_cone_half_angle: {label: cone half-angle at the intermediate focus, units: rad, display: deg, nominal_display: deg, abs_interval: true, show: false}
+  c0_accept_half_angle: {label: half-angle accepted by the condenser, units: rad, display: deg, nominal_display: deg, abs_interval: true, show: false}
+  path_length_if_to_reticle: {label: path length from the intermediate focus to the reticle, units: m, display: m, abs_interval: true, show: false}
+
+requirements:
+  - id: REQ-ILL-ANGLE
+    metric: beam_angle_to_pob
+    stat: rms
+    limit: 10.0e-6
+    source: hypothetical
+    note: telecentricity of the illumination at the reticle
+  - id: REQ-ILL-SPOT
+    metric: spot_rel
+    stat: rms
+    limit: 25.0e-6
+    source: hypothetical
+    note: position of the illuminated field relative to the reticle pattern
+  - id: REQ-ILL-INCIDENCE
+    metric: max_incidence
+    stat: value_p975
+    limit: 0.4363323
+    source: design constraint used in design_illuminator.py (25 deg)
+    note: Mo/Si multilayer reflectivity falls off at larger angles
+  - id: REQ-SRC-ACCEPT
+    metric: accepted_sr
+    stat: value_p025
+    limit: 1.8
+    source: hypothetical
+
+contributors:
+  - id: C0_TILT
+    <<: *tilt
+    param: tilt_IL1
+    objects: [IL_Condenser_C0]
+    note: condenser C0
+  - id: FFM_TILT
+    <<: *tilt
+    param: tilt_IL2
+    objects: [IL_FieldFacetMirror]
+    note: field facet mirror
+  - id: PFM_TILT
+    <<: *tilt
+    param: tilt_IL3
+    objects: [IL_PupilFacetMirror]
+    note: pupil facet mirror
+  - id: R1_TILT
+    <<: *tilt
+    param: tilt_IL4
+    objects: [IL_Relay_R1]
+    note: relay mirror R1
+  - id: R2_TILT
+    <<: *tilt
+    param: tilt_IL5
+    objects: [IL_Relay_R2]
+    note: relay mirror R2
+  - id: R3_TILT
+    <<: *tilt
+    param: tilt_IL6
+    objects: [IL_Relay_R3]
+    note: relay mirror R3
+  - id: C0_DX
+    <<: *pos
+    param: dx_IL1
+    objects: [IL_Condenser_C0]
+  - id: C0_DZ
+    <<: *pos
+    param: dz_IL1
+    objects: [IL_Condenser_C0]
+  - id: FFM_DX
+    <<: *pos
+    param: dx_IL2
+    objects: [IL_FieldFacetMirror]
+  - id: FFM_DZ
+    <<: *pos
+    param: dz_IL2
+    objects: [IL_FieldFacetMirror]
+  - id: PFM_DX
+    <<: *pos
+    param: dx_IL3
+    objects: [IL_PupilFacetMirror]
+  - id: PFM_DZ
+    <<: *pos
+    param: dz_IL3
+    objects: [IL_PupilFacetMirror]
+  - id: R1_DX
+    <<: *pos
+    param: dx_IL4
+    objects: [IL_Relay_R1]
+  - id: R1_DZ
+    <<: *pos
+    param: dz_IL4
+    objects: [IL_Relay_R1]
+  - id: R2_DX
+    <<: *pos
+    param: dx_IL5
+    objects: [IL_Relay_R2]
+  - id: R2_DZ
+    <<: *pos
+    param: dz_IL5
+    objects: [IL_Relay_R2]
+  - id: R3_DX
+    <<: *pos
+    param: dx_IL6
+    objects: [IL_Relay_R3]
+  - id: R3_DZ
+    <<: *pos
+    param: dz_IL6
+    objects: [IL_Relay_R3]
+  - id: C0_DR
+    param: dr_IL1
+    kind: systematic
+    subsystem: Illuminator
+    objects: [IL_Condenser_C0]
+    units: m
+    dist: {family: normal, sigma: 0.5e-3}
+    confidence: hypothetical
+    basis: illustrative prior - not ASML data
+    note: clear radius of the condenser (edge figure and mounting)
+  - id: VESSEL_EXPANSION
+    param: VESSEL_EXPANSION
+    kind: drift
+    subsystem: Illuminator
+    objects: [IL_Vessel]
+    units: frac
+    dist: {family: normal, sigma: 2.0e-6}
+    confidence: hypothetical
+    basis: illustrative prior - not ASML data
+    note: uniform thermal expansion of the vessel about its centre; moves all six mirrors together
+  - id: IF_ALIGN_DX
+    param: IF_ALIGN_DX
+    kind: systematic
+    subsystem: EUV source
+    objects: [SV_Vessel_BackHalf, SV_IF_Aperture]
+    units: m
+    calibratable: true
+    dist: {family: normal, sigma: 50.0e-6}
+    residual: {family: normal, sigma: 1.0e-6}
+    confidence: hypothetical
+    basis: illustrative prior - not ASML data
+    note: alignment of the source vessel to the illuminator, horizontal
+  - id: IF_ALIGN_DZ
+    param: IF_ALIGN_DZ
+    kind: systematic
+    subsystem: EUV source
+    objects: [SV_Vessel_BackHalf, SV_IF_Aperture]
+    units: m
+    calibratable: true
+    dist: {family: normal, sigma: 50.0e-6}
+    residual: {family: normal, sigma: 1.0e-6}
+    confidence: hypothetical
+    basis: illustrative prior - not ASML data
+    note: alignment of the source vessel to the illuminator, vertical
+  - id: PLASMA_DX
+    param: PLASMA_DX
+    kind: systematic
+    subsystem: EUV source
+    objects: [SV_Tin_DropletStream]
+    units: m
+    calibratable: true
+    dist: {family: normal, sigma: 5.0e-6}
+    residual: {family: normal, sigma: 0.3e-6}
+    confidence: hypothetical
+    basis: illustrative prior - not ASML data
+    note: mean plasma position during an exposure; the collector magnifies it 14.2x at the intermediate focus
+  - id: PLASMA_DZ
+    param: PLASMA_DZ
+    kind: systematic
+    subsystem: EUV source
+    objects: [SV_Tin_DropletStream]
+    units: m
+    calibratable: true
+    dist: {family: normal, sigma: 5.0e-6}
+    residual: {family: normal, sigma: 0.3e-6}
+    confidence: hypothetical
+    basis: illustrative prior - not ASML data
+    note: mean plasma position during an exposure, vertical
+  - id: RETICLE_DX
+    param: RETICLE_DX
+    kind: random
+    subsystem: Reticle stage
+    objects: [RS_Reticle]
+    units: m
+    calibratable: true
+    dist: {family: normal, sigma: 1.0e-6}
+    residual: {family: normal, sigma: 10.0e-9}
+    confidence: hypothetical
+    basis: illustrative prior - not ASML data
+    note: reticle stage position along the reticle surface
+  - id: RETICLE_DZ
+    param: RETICLE_DZ
+    kind: random
+    subsystem: Reticle stage
+    objects: [RS_Reticle]
+    units: m
+    calibratable: true
+    dist: {family: normal, sigma: 1.0e-6}
+    residual: {family: normal, sigma: 10.0e-9}
+    confidence: hypothetical
+    basis: illustrative prior - not ASML data
+    note: reticle stage position along the reticle normal
+  - id: RETICLE_TILT
+    param: RETICLE_TILT
+    kind: systematic
+    subsystem: Reticle stage
+    objects: [RS_Reticle]
+    units: rad
+    calibratable: true
+    dist: {family: normal, sigma: 50.0e-6}
+    residual: {family: normal, sigma: 1.0e-6}
+    confidence: hypothetical
+    basis: illustrative prior - not ASML data
+    note: tilt of the reticle about the y axis
+  - id: COL_R_TOL
+    param: COL_R
+    kind: systematic
+    subsystem: EUV source
+    objects: [SV_Collector_Mirror]
+    units: m
+    dist: {family: normal, sigma: 0.5e-3}
+    confidence: hypothetical
+    basis: illustrative prior - not ASML data
+    note: clear radius of the collector
+  - id: C0_DIST
+    param: C0_DISTANCE
+    kind: systematic
+    subsystem: Illuminator
+    objects: [IL_Condenser_C0, SV_IF_Aperture]
+    units: m
+    calibratable: true
+    dist: {family: normal, sigma: 100.0e-6}
+    residual: {family: normal, sigma: 20.0e-6}
+    confidence: hypothetical
+    basis: illustrative prior - not ASML data
+    note: distance from the intermediate focus to the condenser

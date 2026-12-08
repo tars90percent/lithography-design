@@ -1,0 +1,186 @@
+name: overlay
+title: Overlay at the wafer (structure budget, illustrative priors)
+description: >
+  Linear budget: every contributor is an error at the wafer, or at the reticle reduced by the
+  4x magnification, with an explicit sensitivity.  The structure is the point: the classes
+  (random, systematic, drift), the sensitivities that follow from the geometry (4x reduction,
+  the 6 degree reticle tilt, telecentricity times defocus), and the link to the illumination
+  angle computed by the optical_path budget.
+prior_status: >
+  All contributor values are illustrative priors, not ASML data, and the total is not a
+  prediction.  The requirement is the 0.9 nm matched-machine overlay reported for the
+  NXE:3800E by a secondary source citing ASML's 2024 annual report; it was not re-verified on
+  asml.com in this session.  Matched-machine overlay is a tool-to-tool figure and is therefore
+  a conservative limit for a single-machine budget.
+plot: {kind: pareto_hist, metric: overlay}
+top: 15
+
+metrics:
+  overlay:
+    label: overlay error at the wafer
+    units: m
+    display: nm
+    factor: 3
+    nominal: 0.0
+    group: Overlay
+    pareto: true
+
+requirements:
+  - id: REQ-OVL-3SIGMA
+    metric: overlay
+    stat: rms
+    limit: 0.3e-9
+    source: "0.9 nm / 3, NXE:3800E matched-machine overlay (secondary source)"
+    note: the limit is the published 3-sigma figure divided by three
+
+contributors:
+  - id: WST_XY_POS
+    kind: random
+    subsystem: Wafer stage
+    objects: [WS_Exposure_ShortStroke, WS_Exposure_MirrorBlock, WS_Interferometer_1]
+    units: m
+    dist: {family: normal, sigma: 0.12e-9}
+    sensitivity: {overlay: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: wafer stage x/y positioning, field to field (servo and encoder error)
+  - id: WST_Z_POS
+    kind: random
+    subsystem: Wafer stage
+    objects: [WS_Exposure_ShortStroke, WS_LevelSensor]
+    units: m
+    dist: {family: normal, sigma: 0.5e-9}
+    sensitivity: {overlay: 5.0e-5}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: wafer height error times the image-side telecentricity error (5e-5 rad)
+  - id: RET_XY_POS
+    kind: random
+    subsystem: Reticle stage
+    objects: [RS_ShortStrokeStage, RS_PositionSensor]
+    units: m
+    dist: {family: normal, sigma: 0.6e-9}
+    sensitivity: {overlay: 0.25}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: reticle stage positioning at the reticle, divided by the 4x magnification
+  - id: RET_Z_POS
+    kind: random
+    subsystem: Reticle stage
+    objects: [RS_ShortStrokeStage]
+    units: m
+    dist: {family: normal, sigma: 2.0e-9}
+    sensitivity: {overlay: 0.0261}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: reticle height error; the 6 degree tilt turns it into a lateral shift of sin(6 deg)/4 = 0.0261
+  - id: WAFER_ALIGN
+    kind: systematic
+    subsystem: Wafer stage
+    objects: [WS_AlignmentSensor]
+    units: m
+    dist: {family: normal, sigma: 0.15e-9}
+    sensitivity: {overlay: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: wafer alignment measurement, per wafer
+  - id: RET_ALIGN
+    kind: systematic
+    subsystem: Reticle stage
+    objects: [RS_PositionSensor, POB_Sensor_1]
+    units: m
+    dist: {family: normal, sigma: 0.4e-9}
+    sensitivity: {overlay: 0.25}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: reticle alignment at the reticle, divided by 4
+  - id: LENS_DISTORTION
+    kind: systematic
+    subsystem: Projection optics box
+    objects: [POB_M1, POB_M2, POB_M3, POB_M4, POB_M5, POB_M6]
+    units: m
+    dist: {family: normal, sigma: 0.13e-9}
+    sensitivity: {overlay: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: residual distortion and magnification error of the projection optics, field dependent
+  - id: LENS_TELECENTRICITY
+    kind: systematic
+    subsystem: Projection optics box
+    objects: [POB_M6, POB_MirrorBlock]
+    units: rad
+    dist: {family: normal, sigma: 50.0e-6}
+    sensitivity: {overlay: 30.0e-9}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: image-side telecentricity error times a wafer defocus of 30 nm
+  - id: RETICLE_FLATNESS
+    kind: systematic
+    subsystem: Reticle stage
+    objects: [RS_Reticle, RS_ElectrostaticChuck]
+    units: m
+    dist: {family: normal, sigma: 2.0e-9}
+    sensitivity: {overlay: 0.0261}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: reticle flatness residual after chucking and height mapping, times sin(6 deg)/4
+  - id: WAFER_FLATNESS
+    kind: random
+    subsystem: Wafer stage
+    objects: [WS_Exposure_Wafer, WS_Exposure_Chuck]
+    units: m
+    dist: {family: normal, sigma: 5.0e-9}
+    sensitivity: {overlay: 5.0e-5}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: local wafer height residual after levelling, times the image-side telecentricity error
+  - id: STAGE_SERVO_BROADBAND
+    kind: random
+    subsystem: Wafer stage
+    objects: [WS_Exposure_ShortStroke, WS_Exposure_LongStrokeCarrier]
+    units: m
+    dist: {family: normal, sigma: 0.09e-9}
+    sensitivity: {overlay: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: broadband stage vibration during the scan
+  - id: ALIGN_MARK_ASYMMETRY
+    kind: systematic
+    subsystem: Wafer stage
+    objects: [WS_AlignmentSensor]
+    units: m
+    dist: {family: normal, sigma: 0.08e-9}
+    sensitivity: {overlay: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: alignment mark asymmetry and process dependence of the mark position
+  - id: LENS_HEATING_DRIFT
+    kind: drift
+    subsystem: Projection optics box
+    objects: [POB_M1, POB_MirrorBlock]
+    units: m
+    dist: {family: normal, sigma: 0.08e-9}
+    sensitivity: {overlay: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: mirror heating and cooling between alignment and exposure
+  - id: METRO_FRAME_DRIFT
+    kind: drift
+    subsystem: Frames
+    objects: [FR_MetrologyFrame]
+    units: m
+    dist: {family: normal, sigma: 0.06e-9}
+    sensitivity: {overlay: 1.0}
+    confidence: illustrative
+    basis: illustrative prior - not ASML data
+    note: drift of the metrology frame that carries the projection optics and the stages
+  - id: ILL_TELECENTRICITY
+    kind: systematic
+    subsystem: Illuminator
+    objects: [IL_Relay_R3, RS_Reticle]
+    units: rad
+    dist: {from_budget: "optical_path:beam_angle_to_pob:dev_sigma"}
+    sensitivity: {overlay: 0.75e-9}
+    confidence: hypothetical
+    basis: optical_path budget (budget_results/optical_path.json)
+    note: illumination angle error from the optical_path budget, times a reticle height residual of 3 nm, divided by 4

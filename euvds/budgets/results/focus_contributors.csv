@@ -1,0 +1,10 @@
+metric,contributor,kind,group,effective_prior,raw_prior,sensitivity,s_sigma,share_of_variance,mc_correlation,subsystem,confidence,basis,note
+focus,WAFER_FLATNESS,systematic,,"normal(mu=0, sigma=1.5e-08)",,1,1.5e-08,0.414723,0.6414,Wafer stage,illustrative,illustrative prior - not ASML data,"wafer and chuck height residual after levelling, per wafer"
+focus,LENS_FOCUS_DRIFT,drift,,"normal(mu=0, sigma=1e-08)",,1,1e-08,0.184321,0.4304,Projection optics box,illustrative,illustrative prior - not ASML data,focus drift of the projection optics
+focus,WST_Z_POS,random,,"normal(mu=0, sigma=8e-09)",,1,8e-09,0.117966,0.3422,Wafer stage,illustrative,illustrative prior - not ASML data,"wafer stage z positioning, field to field"
+focus,LENS_HEATING,drift,,"normal(mu=0, sigma=8e-09)",,1,8e-09,0.117966,0.3451,Projection optics box,illustrative,illustrative prior - not ASML data,mirror heating by absorbed EUV light
+focus,STAGE_Z_BROADBAND,random,,"normal(mu=0, sigma=6e-09)",,1,6e-09,0.066356,0.2580,Wafer stage,illustrative,illustrative prior - not ASML data,broadband vertical stage vibration during the scan
+focus,LEVEL_SENSOR,random,,"normal(mu=0, sigma=5e-09)",,1,5e-09,0.046080,0.2222,Wafer stage,illustrative,illustrative prior - not ASML data,level sensor noise
+focus,FRAME_THERMAL,drift,,"normal(mu=0, sigma=5e-09)",,1,5e-09,0.046080,0.2190,Frames,illustrative,illustrative prior - not ASML data,thermal drift of the metrology frame
+focus,RET_Z_POS,random,,"normal(mu=0, sigma=3e-08)",,0.0625,1.875e-09,0.006480,0.0792,Reticle stage,illustrative,illustrative prior - not ASML data,"reticle stage height error at the reticle, divided by 4^2 = 16"
+focus,RETICLE_FLATNESS,systematic,,"normal(mu=0, sigma=2e-09)",,0.0625,1.25e-10,0.000029,0.0020,Reticle stage,illustrative,illustrative prior - not ASML data,"reticle flatness residual after chucking, divided by 16"
