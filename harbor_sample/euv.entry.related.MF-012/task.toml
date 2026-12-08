@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/entry.related.MF-012"
+description = "Related entries of: Silent faults"
+authors = []
+keywords = ["euv", "machine", "entry.related"]
+
+[metadata]
+id = "euv.entry.related.MF-012"
+form = "entry.related"
+subsystem = "machine"
+lifecycle = ["concept", "verification"]
+depth = "analysis"
+difficulty = 3
+book = "closed"
+verification = "deterministic"
+evidence_verification = "inference"
+evidence_confidence = "high"
+entries = ["MF-012"]
+sources = ["S20"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

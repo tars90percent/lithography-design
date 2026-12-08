@@ -1,0 +1,108 @@
+{
+ "width": 1800,
+ "height": 1350,
+ "legend": false,
+ "suffix": false,
+ "anchors": [
+  {
+   "text": "Seed laser",
+   "confidence": "medium",
+   "x": 0.043269213289022446,
+   "y": 0.8333334177732468,
+   "pos": [
+    0.015,
+    0.925
+   ]
+  },
+  {
+   "text": "CO2 amplifier chain",
+   "confidence": "medium",
+   "x": 0.13461537659168243,
+   "y": 0.8333334177732468,
+   "pos": [
+    0.15,
+    0.925
+   ]
+  },
+  {
+   "text": "RF power amplifiers",
+   "confidence": "medium",
+   "x": 0.13461537659168243,
+   "y": 0.874359056353569,
+   "pos": [
+    0.15,
+    0.96
+   ]
+  },
+  {
+   "text": "Periscope unit (90 deg turn)",
+   "confidence": "medium",
+   "x": 0.23557694256305695,
+   "y": 0.7948718965053558,
+   "pos": [
+    0.4,
+    0.9
+   ]
+  },
+  {
+   "text": "Control cabinet",
+   "confidence": "medium",
+   "x": 0.08653842657804489,
+   "y": 0.7205128967761993,
+   "pos": [
+    0.015,
+    0.7
+   ]
+  },
+  {
+   "text": "Cooling system",
+   "confidence": "medium",
+   "x": 0.26730769872665405,
+   "y": 0.7948718965053558,
+   "pos": [
+    0.42,
+    0.79
+   ]
+  },
+  {
+   "text": "Gas cylinders",
+   "confidence": "low",
+   "x": 0.32692307233810425,
+   "y": 0.8397436738014221,
+   "pos": [
+    0.42,
+    0.86
+   ]
+  },
+  {
+   "text": "Beam-transport periscope",
+   "confidence": "medium",
+   "x": 0.23557694256305695,
+   "y": 0.5128206014633179,
+   "pos": [
+    0.015,
+    0.54
+   ]
+  },
+  {
+   "text": "Clean-room floor level (slab hidden)",
+   "confidence": "high",
+   "x": 0.03846150264143944,
+   "y": 0.6282052099704742,
+   "pos": [
+    0.015,
+    0.635
+   ]
+  },
+  {
+   "text": "Source vessel",
+   "confidence": "medium",
+   "x": 0.375,
+   "y": 0.305128276348114,
+   "pos": [
+    0.4,
+    0.04
+   ]
+  }
+ ]
+}

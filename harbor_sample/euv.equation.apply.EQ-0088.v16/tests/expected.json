@@ -1,0 +1,36 @@
+{
+ "answer": {
+  "keys": {
+   "units": {
+    "type": "exact",
+    "value": "1"
+   },
+   "value": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.01,
+    "type": "number",
+    "units": "1",
+    "value": 2.4038461538461537
+   }
+  },
+  "type": "keys",
+  "weights": {
+   "units": 0.3,
+   "value": 0.7
+  }
+ },
+ "engine": {
+  "case": {
+   "env": {
+    "B_max": 2.5,
+    "B_min": 1.04
+   },
+   "expression": "B_max / B_min"
+  },
+  "kind": "equation.solve"
+ },
+ "id": "euv.equation.apply.EQ-0088.v16",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

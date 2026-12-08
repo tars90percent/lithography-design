@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "P_avg = f_rep * E_pulse",
+     "B": "dv_dt = q * v * B * sin(theta) / m",
+     "C": "PM compliance = pm_tasks_completed_on_time / pm_tasks_scheduled * 100",
+     "D": "removal_efficiency = k * duty_ratio"
+    },
+    "type": "choice",
+    "value": "C"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.equation.choice.EQ-0163",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

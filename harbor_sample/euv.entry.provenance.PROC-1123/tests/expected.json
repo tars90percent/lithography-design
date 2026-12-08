@@ -1,0 +1,32 @@
+{
+ "answer": {
+  "keys": {
+   "confidence": {
+    "options": {
+     "A": "high",
+     "B": "medium",
+     "C": "low"
+    },
+    "type": "choice",
+    "value": "B"
+   },
+   "source_type": {
+    "options": {
+     "A": "primary",
+     "B": "paper",
+     "C": "secondary",
+     "D": "third-party",
+     "E": "inference"
+    },
+    "type": "choice",
+    "value": "B"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.entry.provenance.PROC-1123",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

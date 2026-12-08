@@ -1,0 +1,34 @@
+{
+ "answer": {
+  "reference": "function: Delivers the mitigation gas into the interior of the source vessel\ninterfaces: vessel wall; gas source; vessel interior\nmaterials: not stated",
+  "rubric": [
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])inter\\w*",
+     "re:(?<![a-z0-9])deliv\\w*",
+     "re:(?<![a-z0-9])mitig\\w*",
+     "re:(?<![a-z0-9])vesse\\w*"
+    ],
+    "criterion": "states what the component does",
+    "weight": 2.0
+   }
+  ],
+  "type": "judge"
+ },
+ "engine": null,
+ "id": "euv.component.judge.COMP-1000",
+ "rig": null,
+ "rubric": [
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])inter\\w*",
+    "re:(?<![a-z0-9])deliv\\w*",
+    "re:(?<![a-z0-9])mitig\\w*",
+    "re:(?<![a-z0-9])vesse\\w*"
+   ],
+   "criterion": "states what the component does",
+   "weight": 2.0
+  }
+ ],
+ "verification": "judge"
+}

@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "used_by": {
+    "type": "set",
+    "value": [
+     "gym:plant"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.entry.used_by.RULE-001",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

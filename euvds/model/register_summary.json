@@ -1,0 +1,70 @@
+{
+ "by_confidence": {
+  "high": 7,
+  "low": 71,
+  "medium": 65,
+  "speculative": 85
+ },
+ "by_subsystem": {
+  "Drive laser (sub-fab)": {
+   "low": 5,
+   "medium": 12,
+   "speculative": 4
+  },
+  "EUV source": {
+   "high": 1,
+   "low": 20,
+   "medium": 12,
+   "speculative": 14
+  },
+  "Enclosure": {
+   "high": 2,
+   "speculative": 7
+  },
+  "Environment": {
+   "high": 1,
+   "medium": 1,
+   "speculative": 1
+  },
+  "Frames": {
+   "low": 1,
+   "medium": 2,
+   "speculative": 2
+  },
+  "Illuminator": {
+   "low": 6,
+   "medium": 3,
+   "speculative": 13
+  },
+  "Optical path": {
+   "low": 13,
+   "medium": 4
+  },
+  "Projection optics box": {
+   "low": 5,
+   "medium": 4,
+   "speculative": 10
+  },
+  "Reticle stage": {
+   "high": 1,
+   "low": 7,
+   "medium": 4,
+   "speculative": 8
+  },
+  "Support systems": {
+   "speculative": 19
+  },
+  "Wafer handling": {
+   "low": 7,
+   "medium": 13,
+   "speculative": 1
+  },
+  "Wafer stage": {
+   "high": 2,
+   "low": 7,
+   "medium": 10,
+   "speculative": 6
+  }
+ },
+ "objects": 228
+}

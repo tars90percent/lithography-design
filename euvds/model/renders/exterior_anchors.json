@@ -1,0 +1,62 @@
+{
+ "width": 1600,
+ "height": 900,
+ "legend": false,
+ "suffix": false,
+ "anchors": [
+  {
+   "text": "Enclosure (my own styling)",
+   "confidence": "speculative",
+   "x": 0.2798650562763214,
+   "y": 0.4117213487625122
+  },
+  {
+   "text": "FOUP load ports",
+   "confidence": "medium",
+   "x": 0.7023248076438904,
+   "y": 0.6182341277599335
+  },
+  {
+   "text": "Operator screen",
+   "confidence": "speculative",
+   "x": 0.7409879565238953,
+   "y": 0.4956318736076355
+  },
+  {
+   "text": "Roof filter fan units",
+   "confidence": "speculative",
+   "x": 0.4101268947124481,
+   "y": 0.19575196504592896
+  },
+  {
+   "text": "Status light",
+   "confidence": "speculative",
+   "x": 0.7471668124198914,
+   "y": 0.14183568954467773,
+   "pos": [
+    0.79,
+    0.11
+   ]
+  },
+  {
+   "text": "Clean-room floor slab",
+   "confidence": "high",
+   "x": 0.2229817807674408,
+   "y": 0.9672668166458607,
+   "pos": [
+    0.26,
+    0.94
+   ]
+  },
+  {
+   "text": "Sub-fab (drive laser below)",
+   "confidence": "medium",
+   "x": 0.14583036303520203,
+   "y": 0.9587505422532558,
+   "pos": [
+    0.03,
+    0.89
+   ]
+  }
+ ]
+}

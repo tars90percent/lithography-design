@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "A precision linear motion stage is described by one rigid body mode and several flexible resonant modes, each with its own damping ratio and resonant frequency.",
+     "B": "The PI P-562.6CD six-axis nanopositioning stage has a rotation range of plus or minus 0.5 mrad about X.",
+     "C": "Current lithography systems typically require 50 to 100 milliseconds for stage settling after each movement, which accumulates across thousands of exposure fields per wafer.",
+     "D": "An aluminium matrix composite with 30 volume percent of a negative expansion ceramic phase and 20 volume percent of silicon carbide reaches a coefficient of thermal expansion of 7.10 times 10 to the minus 6 per K with a thermal conductivity of 87.2 W per m K."
+    },
+    "type": "choice",
+    "value": "A"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.entry.quote_statement.PAR-1840",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

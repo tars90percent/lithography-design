@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/entry.quote_statement.PAR-1840"
+description = "What this quotation supports: Modal damping ratio of a lightly damped precision stage"
+authors = []
+keywords = ["euv", "wafer_stage", "entry.quote_statement"]
+
+[metadata]
+id = "euv.entry.quote_statement.PAR-1840"
+form = "entry.quote_statement"
+subsystem = "wafer_stage"
+lifecycle = ["design"]
+depth = "comprehension"
+difficulty = 2
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "medium"
+entries = ["PAR-1840", "PAR-0271", "PAR-0824", "PAR-2056"]
+sources = ["S1385", "S183", "S414", "S439"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

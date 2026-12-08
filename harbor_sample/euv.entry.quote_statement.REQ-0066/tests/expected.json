@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "The angles of incidence at the pupil facets of the polarization section of the pupil facet mirror must deviate from the Brewster angle of the multilayer reflection coating by at most 20 degrees.",
+     "B": "The amount of generated EUV light has to be varied by modulating the intensity of the light beam by less than about 5 mJ rather than by modulating the energy source, which changes the output energy by about 100 mJ.",
+     "C": "The optical diffraction component used for the stray light suppression should be a diffraction grating with at least three diffraction structure levels.",
+     "D": "The angles of incidence at the pupil facets of the neutral section of the pupil facet mirror must deviate from normal incidence by at most 20 degrees."
+    },
+    "type": "choice",
+    "value": "C"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.entry.quote_statement.REQ-0066",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

@@ -1,0 +1,31 @@
+{
+ "answer": {
+  "keys": {
+   "value": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.01,
+    "type": "number",
+    "value": 38.879999999999995
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "domain": "positive",
+   "env": {
+    "C": 208.75,
+    "Vmin": 48.6
+   },
+   "expression": "0.5 * C * (Vmax ** 2 - Vmin ** 2)",
+   "guess": 38.88,
+   "target": "Vmax",
+   "value": -88750.647
+  },
+  "kind": "equation.solve"
+ },
+ "id": "euv.equation.solve.EQ-0237.v2004",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

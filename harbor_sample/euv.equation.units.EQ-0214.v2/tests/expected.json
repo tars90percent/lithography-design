@@ -1,0 +1,16 @@
+{
+ "answer": {
+  "keys": {
+   "units": {
+    "type": "exact",
+    "value": "min"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.equation.units.EQ-0214.v2",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

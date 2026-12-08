@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "factor": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.01,
+    "type": "number",
+    "value": 1.414213562373095
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.equation.scaling.EQ-0363.v1",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

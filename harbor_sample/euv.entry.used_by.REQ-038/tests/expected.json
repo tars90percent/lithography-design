@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "used_by": {
+    "type": "set",
+    "value": [
+     "reality_check"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.entry.used_by.REQ-038",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

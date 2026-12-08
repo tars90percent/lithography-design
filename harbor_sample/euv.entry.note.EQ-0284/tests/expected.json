@@ -1,0 +1,25 @@
+{
+ "answer": {
+  "keys": {
+   "answer": {
+    "min_words": 6,
+    "must_include": [
+     "re:(?<![a-z0-9])expre\\w*",
+     "re:(?<![a-z0-9])contr\\w*",
+     "re:(?<![a-z0-9])descr\\w*",
+     "re:(?<![a-z0-9])fail(?![a-z0-9])",
+     "re:(?<![a-z0-9])writt\\w*",
+     "re:(?<![a-z0-9])give(?![a-z0-9])"
+    ],
+    "must_not_include": [],
+    "type": "text"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.entry.note.EQ-0284",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

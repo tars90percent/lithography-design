@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "pressure drop across the conductance path = Q / C",
+     "B": "k1 = cd * na / lambda",
+     "C": "s = sqrt(sL ** 2 + sH ** 2)",
+     "D": "x_acc = -omega_o ** 2 * (x - z) + u"
+    },
+    "type": "choice",
+    "value": "C"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.equation.choice.EQ-0260",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

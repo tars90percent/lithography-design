@@ -1,0 +1,84 @@
+{
+ "width": 1600,
+ "height": 900,
+ "legend": false,
+ "suffix": false,
+ "anchors": [
+  {
+   "text": "Source vessel",
+   "confidence": "medium",
+   "x": 0.3823475241661072,
+   "y": 0.48688650131225586
+  },
+  {
+   "text": "Illuminator vessel",
+   "confidence": "low",
+   "x": 0.49899229407310486,
+   "y": 0.3405129313468933
+  },
+  {
+   "text": "Projection optics box",
+   "confidence": "medium",
+   "x": 0.5554730892181396,
+   "y": 0.38763296604156494
+  },
+  {
+   "text": "Reticle stage",
+   "confidence": "medium",
+   "x": 0.5679137706756592,
+   "y": 0.21396738290786743
+  },
+  {
+   "text": "Reticle library",
+   "confidence": "speculative",
+   "x": 0.6248136162757874,
+   "y": 0.19355422258377075
+  },
+  {
+   "text": "Wafer stages",
+   "confidence": "medium",
+   "x": 0.5860931873321533,
+   "y": 0.5005039870738983
+  },
+  {
+   "text": "Metrology frame",
+   "confidence": "low",
+   "x": 0.5643292665481567,
+   "y": 0.2983998656272888
+  },
+  {
+   "text": "Control racks",
+   "confidence": "speculative",
+   "x": 0.5931373834609985,
+   "y": 0.36840498447418213
+  },
+  {
+   "text": "Cooling unit",
+   "confidence": "speculative",
+   "x": 0.2780056893825531,
+   "y": 0.55189648270607
+  },
+  {
+   "text": "Cable tray",
+   "confidence": "speculative",
+   "x": 0.4064899981021881,
+   "y": 0.2520211935043335
+  },
+  {
+   "text": "Base frame",
+   "confidence": "medium",
+   "x": 0.6808599829673767,
+   "y": 0.5801663100719452
+  },
+  {
+   "text": "Clean-room floor",
+   "confidence": "high",
+   "x": 0.1817423701286316,
+   "y": 0.8823933601379395,
+   "pos": [
+    0.015,
+    0.86
+   ]
+  }
+ ]
+}

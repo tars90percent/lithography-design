@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/equation.typical.EQ-0002.v1"
+description = "Typical value of k2"
+authors = []
+keywords = ["euv", "projection_optics", "equation.typical"]
+
+[metadata]
+id = "euv.equation.typical.EQ-0002.v1"
+form = "equation.typical"
+subsystem = "projection_optics"
+lifecycle = ["requirements", "design"]
+depth = "recall"
+difficulty = 1
+book = "closed"
+verification = "deterministic"
+evidence_verification = "inference"
+evidence_confidence = "high"
+entries = ["EQ-0002"]
+sources = ["S20"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

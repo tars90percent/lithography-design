@@ -1,0 +1,36 @@
+{
+ "answer": {
+  "keys": {
+   "units": {
+    "type": "exact",
+    "value": "h"
+   },
+   "value": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.01,
+    "type": "number",
+    "units": "h",
+    "value": 750.0
+   }
+  },
+  "type": "keys",
+  "weights": {
+   "units": 0.3,
+   "value": 0.7
+  }
+ },
+ "engine": {
+  "case": {
+   "env": {
+    "accumulated_operating_time": 6000.0,
+    "observed_failure_count": 8.0
+   },
+   "expression": "accumulated_operating_time / observed_failure_count"
+  },
+  "kind": "equation.solve"
+ },
+ "id": "euv.equation.apply.EQ-0170.v38",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

@@ -1,0 +1,23 @@
+{
+ "answer": {
+  "keys": {
+   "answer": {
+    "min_words": 3,
+    "must_include": [
+     "re:15",
+     "re:(?<![a-z0-9])chang\\w*",
+     "re:(?<![a-z0-9])guara\\w*",
+     "re:(?<![a-z0-9])smoot\\w*"
+    ],
+    "must_not_include": [],
+    "type": "text"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.failure.cause.FM-0604",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

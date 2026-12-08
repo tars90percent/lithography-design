@@ -1,0 +1,50 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/equation.solve.EQ-0262.v3010"
+description = "Solve for I"
+authors = []
+keywords = ["euv", "control", "equation.solve"]
+
+[metadata]
+id = "euv.equation.solve.EQ-0262.v3010"
+form = "equation.solve"
+subsystem = "control"
+lifecycle = ["design"]
+depth = "application"
+difficulty = 3
+book = "closed"
+verification = "engine"
+evidence_verification = "inference"
+evidence_confidence = "medium"
+entries = ["EQ-0262"]
+sources = ["S20"]
+tags = []
+engine = "equation.solve"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

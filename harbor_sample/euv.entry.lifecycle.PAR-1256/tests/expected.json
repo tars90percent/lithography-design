@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "stages": {
+    "type": "set",
+    "value": [
+     "qualification"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.entry.lifecycle.PAR-1256",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

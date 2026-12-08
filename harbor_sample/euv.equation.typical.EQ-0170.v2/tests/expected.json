@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "value": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.01,
+    "type": "number",
+    "value": 4.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.equation.typical.EQ-0170.v2",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

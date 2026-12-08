@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/component.materials.COMP-0434"
+description = "Materials of the Illumination nano thin film and its controller"
+authors = []
+keywords = ["euv", "illuminator", "component.materials"]
+
+[metadata]
+id = "euv.component.materials.COMP-0434"
+form = "component.materials"
+subsystem = "illuminator"
+lifecycle = ["design", "operation"]
+depth = "recall"
+difficulty = 2
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "high"
+entries = ["COMP-0434"]
+sources = ["S564"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

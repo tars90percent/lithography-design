@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "ids": {
+    "type": "set",
+    "value": [
+     "REQ-0369"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.entry.related.REQ-0370",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

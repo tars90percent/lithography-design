@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "answer": {
+    "min_words": 1,
+    "must_include": [
+     "re:(?<![a-z0-9])minim\\w*",
+     "re:(?<![a-z0-9])diffr\\w*",
+     "re:(?<![a-z0-9])pitch(?![a-z0-9])"
+    ],
+    "must_not_include": [],
+    "type": "text"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.equation.result.EQ-0038",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

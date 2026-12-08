@@ -1,0 +1,54 @@
+{
+ "answer": {
+  "reference": "function: Carry the final surface roughness and shape of the EUV optical substrate while the base layer provides the low thermal expansion.\ninterfaces: bonded to the base layer by sputtering, a CVD process or a PVD process; outermost optical surface of the substrate\nmaterials: silicon",
+  "rubric": [
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])final(?![a-z0-9])",
+     "re:(?<![a-z0-9])provi\\w*",
+     "re:(?<![a-z0-9])shape(?![a-z0-9])",
+     "re:(?<![a-z0-9])carry(?![a-z0-9])"
+    ],
+    "criterion": "states what the component does",
+    "weight": 2.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])outer\\w*",
+     "re:(?<![a-z0-9])bonde\\w*",
+     "re:(?<![a-z0-9])sputt\\w*",
+     "re:(?<![a-z0-9])base(?![a-z0-9])"
+    ],
+    "criterion": "names what it interfaces with",
+    "weight": 1.0
+   }
+  ],
+  "type": "judge"
+ },
+ "engine": null,
+ "id": "euv.component.judge.COMP-0012",
+ "rig": null,
+ "rubric": [
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])final(?![a-z0-9])",
+    "re:(?<![a-z0-9])provi\\w*",
+    "re:(?<![a-z0-9])shape(?![a-z0-9])",
+    "re:(?<![a-z0-9])carry(?![a-z0-9])"
+   ],
+   "criterion": "states what the component does",
+   "weight": 2.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])outer\\w*",
+    "re:(?<![a-z0-9])bonde\\w*",
+    "re:(?<![a-z0-9])sputt\\w*",
+    "re:(?<![a-z0-9])base(?![a-z0-9])"
+   ],
+   "criterion": "names what it interfaces with",
+   "weight": 1.0
+  }
+ ],
+ "verification": "judge"
+}

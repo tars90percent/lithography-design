@@ -1,0 +1,31 @@
+{
+ "answer": {
+  "keys": {
+   "value": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.01,
+    "type": "number",
+    "value": 50.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "domain": "positive",
+   "env": {
+    "P": 90000.0,
+    "V": 800.0
+   },
+   "expression": "P / (V * I)",
+   "guess": 50.0,
+   "target": "I",
+   "value": 2.25
+  },
+  "kind": "equation.solve"
+ },
+ "id": "euv.equation.solve.EQ-0262.v3010",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}
