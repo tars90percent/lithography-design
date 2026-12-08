@@ -1,0 +1,58 @@
+{
+ "answer": {
+  "card": {
+   "acceptance": "The relative diameter error is at most 2 %.",
+   "calibration": "The camera scale is calibrated with a reticle; the droplet diameter is the mean of the images of one hundred droplets.",
+   "data_format": "answer.json: {\"config\": {\"flow_mm3_s\": <number>, \"freq_kHz\": <number>}}",
+   "environment": "The nozzle is at 260 degC in a vacuum chamber.",
+   "hardware": "A capillary nozzle fed with molten tin by a pressure controller (0 to 5 mm3/s) and driven by a piezo amplifier (1 to 100 kHz); a high-speed camera images the droplets.",
+   "id": "rig-droplet-31",
+   "measurement_uncertainty": "Camera uncertainty 0.3 um; the emulator is exact.",
+   "model": "The jet breaks into droplets of one droplet per cycle: the droplet volume is the flow divided by the frequency, so the diameter is (6 x flow / (pi x frequency)) to the power one third.",
+   "procedure": "1. Set flow_mm3_s and freq_kHz.  2. Wait for the jet to stabilise.  3. The camera measures the droplet diameter.",
+   "safety": "The flow must be above 0 and at most 5 mm3/s; the frequency must lie between 1 and 100 kHz.",
+   "software": "The generator takes the flow setpoint and the drive frequency.",
+   "state": "The nozzle is running; the droplet diameter has to be 32.6 um.",
+   "title": "Tin droplet generator"
+  },
+  "config_keys": [
+   "flow_mm3_s",
+   "freq_kHz"
+  ],
+  "emulator": {
+   "case": {
+    "max_flow_mm3_s": 5.0,
+    "max_kHz": 100.0,
+    "min_kHz": 1.0,
+    "target_um": 32.6
+   },
+   "kind": "rig.droplet"
+  },
+  "metric": {
+   "falloff": 4.0,
+   "hi": 2.0,
+   "lo": 0.0,
+   "name": "diameter_error_pct"
+  },
+  "type": "rig"
+ },
+ "engine": null,
+ "id": "euv.rig.droplet.v31",
+ "rig": {
+  "acceptance": "The relative diameter error is at most 2 %.",
+  "calibration": "The camera scale is calibrated with a reticle; the droplet diameter is the mean of the images of one hundred droplets.",
+  "data_format": "answer.json: {\"config\": {\"flow_mm3_s\": <number>, \"freq_kHz\": <number>}}",
+  "environment": "The nozzle is at 260 degC in a vacuum chamber.",
+  "hardware": "A capillary nozzle fed with molten tin by a pressure controller (0 to 5 mm3/s) and driven by a piezo amplifier (1 to 100 kHz); a high-speed camera images the droplets.",
+  "id": "rig-droplet-31",
+  "measurement_uncertainty": "Camera uncertainty 0.3 um; the emulator is exact.",
+  "model": "The jet breaks into droplets of one droplet per cycle: the droplet volume is the flow divided by the frequency, so the diameter is (6 x flow / (pi x frequency)) to the power one third.",
+  "procedure": "1. Set flow_mm3_s and freq_kHz.  2. Wait for the jet to stabilise.  3. The camera measures the droplet diameter.",
+  "safety": "The flow must be above 0 and at most 5 mm3/s; the frequency must lie between 1 and 100 kHz.",
+  "software": "The generator takes the flow setpoint and the drive frequency.",
+  "state": "The nozzle is running; the droplet diameter has to be 32.6 um.",
+  "title": "Tin droplet generator"
+ },
+ "rubric": null,
+ "verification": "rig"
+}

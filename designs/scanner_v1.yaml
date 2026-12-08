@@ -1,0 +1,36 @@
+# Design point of the EUV design system.
+#
+# A design point ties three things together: the parameters the design is drawn from, the
+# error budgets that describe it, and the requirements it has to meet.  The definitions of the
+# requirements (metric, statistic, limit, source) are in the budget files named below; this
+# file lists which of them are the gate of this design point.  euvds/design/verify_design.py
+# checks the delivered budgets against this list.
+#
+# A requirement that a budget defines but that is not listed here, or a requirement listed
+# here that no budget defines, fails the gate: the list has to be the complete set.
+
+design: scanner_v1
+title: Schematic NXE-class 0.33 NA scanner - the delivered design point
+status: delivered
+parameters: euvds/model/params.py
+budgets:
+  - optical_path
+  - overlay
+  - focus
+  - model_fidelity
+requirements:
+  - REQ-ILL-ANGLE
+  - REQ-ILL-SPOT
+  - REQ-ILL-INCIDENCE
+  - REQ-SRC-ACCEPT
+  - REQ-OVL-3SIGMA
+  - REQ-FOCUS-3SIGMA
+references:
+  - REF-M1-DIST
+  - REF-M2-DIST
+  - REF-M1-ROC
+  - REF-M2-ROC
+  - REF-RETICLE
+  - REF-WAFER
+  - REF-CRA
+  - REF-COLLECTOR

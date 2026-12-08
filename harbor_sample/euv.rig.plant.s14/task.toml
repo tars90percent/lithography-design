@@ -1,0 +1,50 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/rig.plant.s14"
+description = "Align the illuminator rig"
+authors = []
+keywords = ["euv", "illuminator", "rig.plant"]
+
+[metadata]
+id = "euv.rig.plant.s14"
+form = "rig.plant"
+subsystem = "illuminator"
+lifecycle = ["integration", "qualification"]
+depth = "application"
+difficulty = 4
+book = "open"
+verification = "rig"
+evidence_verification = "inference"
+evidence_confidence = "medium"
+entries = []
+sources = []
+tags = ["rig", "plant"]
+rig = "rig-plant-s14"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 600
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-open:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

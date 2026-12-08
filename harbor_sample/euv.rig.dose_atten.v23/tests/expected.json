@@ -1,0 +1,57 @@
+{
+ "answer": {
+  "card": {
+   "acceptance": "The output voltage lies between 0.5 V and 4.5 V (the linear range of the amplifier).",
+   "calibration": "The photodiode and the amplifier were calibrated together with a reference photodiode.",
+   "data_format": "answer.json: {\"config\": {\"optical_density\": <number>}}",
+   "environment": "Dark enclosure at 20 degC.",
+   "hardware": "A photodiode with a responsivity of 0.46 A/W, a transimpedance amplifier of 263000.0 V/A and a wheel of neutral-density filters (optical density 0 to 4).",
+   "id": "rig-dose-atten-23",
+   "measurement_uncertainty": "Amplifier noise 5 mV; the emulator is exact.",
+   "model": "The output voltage is power x 10^(-optical density) x responsivity x gain.",
+   "procedure": "1. Set optical_density.  2. Read the amplifier output.",
+   "safety": "The optical density must lie between 0 and 4.",
+   "software": "The filter wheel takes the optical density of the filter in the beam.",
+   "state": "The beam carries 0.00335 W on the detector.",
+   "title": "Dose monitor with a neutral-density filter"
+  },
+  "config_keys": [
+   "optical_density"
+  ],
+  "emulator": {
+   "case": {
+    "gain_V_per_A": 263000.0,
+    "max_od": 4.0,
+    "power_W": 0.00335,
+    "responsivity_A_per_W": 0.46
+   },
+   "kind": "rig.dose_atten"
+  },
+  "metric": {
+   "falloff": 1.0,
+   "hi": 4.5,
+   "lo": 0.5,
+   "name": "output_V"
+  },
+  "type": "rig"
+ },
+ "engine": null,
+ "id": "euv.rig.dose_atten.v23",
+ "rig": {
+  "acceptance": "The output voltage lies between 0.5 V and 4.5 V (the linear range of the amplifier).",
+  "calibration": "The photodiode and the amplifier were calibrated together with a reference photodiode.",
+  "data_format": "answer.json: {\"config\": {\"optical_density\": <number>}}",
+  "environment": "Dark enclosure at 20 degC.",
+  "hardware": "A photodiode with a responsivity of 0.46 A/W, a transimpedance amplifier of 263000.0 V/A and a wheel of neutral-density filters (optical density 0 to 4).",
+  "id": "rig-dose-atten-23",
+  "measurement_uncertainty": "Amplifier noise 5 mV; the emulator is exact.",
+  "model": "The output voltage is power x 10^(-optical density) x responsivity x gain.",
+  "procedure": "1. Set optical_density.  2. Read the amplifier output.",
+  "safety": "The optical density must lie between 0 and 4.",
+  "software": "The filter wheel takes the optical density of the filter in the beam.",
+  "state": "The beam carries 0.00335 W on the detector.",
+  "title": "Dose monitor with a neutral-density filter"
+ },
+ "rubric": null,
+ "verification": "rig"
+}

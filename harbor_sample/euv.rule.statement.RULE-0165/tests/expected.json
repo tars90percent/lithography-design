@@ -1,0 +1,24 @@
+{
+ "answer": {
+  "keys": {
+   "answer": {
+    "min_words": 6,
+    "must_include": [
+     "re:(?<![a-z0-9])meani\\w*",
+     "re:(?<![a-z0-9])drift\\w*",
+     "re:(?<![a-z0-9])infla\\w*",
+     "re:(?<![a-z0-9])stati\\w*",
+     "re:(?<![a-z0-9])confi\\w*"
+    ],
+    "must_not_include": [],
+    "type": "text"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.rule.statement.RULE-0165",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

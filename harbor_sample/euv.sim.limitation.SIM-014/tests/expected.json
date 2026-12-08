@@ -1,0 +1,24 @@
+{
+ "answer": {
+  "keys": {
+   "answer": {
+    "min_words": 6,
+    "must_include": [
+     "re:60\\D{0,6}um",
+     "re:15\\D{0,6}urad",
+     "re:2\\D{0,6}%",
+     "re:(?<![a-z0-9])hypot\\w*",
+     "re:(?<![a-z0-9])exist(?![a-z0-9])"
+    ],
+    "must_not_include": [],
+    "type": "text"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.sim.limitation.SIM-014",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

@@ -1,0 +1,23 @@
+{
+ "answer": {
+  "keys": {
+   "answer": {
+    "min_words": 5,
+    "must_include": [
+     "re:(?<![a-z0-9])obscu\\w*",
+     "re:(?<![a-z0-9])there\\w*",
+     "re:(?<![a-z0-9])colle\\w*",
+     "re:(?<![a-z0-9])fract\\w*"
+    ],
+    "must_not_include": [],
+    "type": "text"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.sim.consequence.SIM-003",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

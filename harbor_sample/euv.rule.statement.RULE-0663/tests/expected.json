@@ -1,0 +1,24 @@
+{
+ "answer": {
+  "keys": {
+   "answer": {
+    "min_words": 6,
+    "must_include": [
+     "re:14[\\s,]?644\\D{0,8}3",
+     "re:(?<![a-z0-9])teste\\w*",
+     "re:(?<![a-z0-9])leaka\\w*",
+     "re:(?<![a-z0-9])descr\\w*",
+     "re:(?<![a-z0-9])airfl\\w*"
+    ],
+    "must_not_include": [],
+    "type": "text"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.rule.statement.RULE-0663",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "objects": {
+    "type": "set",
+    "value": [
+     "RS_Reticle"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.sim.objects.SIM-015",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

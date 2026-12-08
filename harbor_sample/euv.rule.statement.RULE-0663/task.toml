@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/rule.statement.RULE-0663"
+description = "Design rule: Comparable test methods"
+authors = []
+keywords = ["euv", "contamination", "rule.statement"]
+
+[metadata]
+id = "euv.rule.statement.RULE-0663"
+form = "rule.statement"
+subsystem = "contamination"
+lifecycle = ["verification"]
+depth = "comprehension"
+difficulty = 3
+book = "closed"
+verification = "deterministic"
+evidence_verification = "page-opened"
+evidence_confidence = "high"
+entries = ["RULE-0663"]
+sources = ["S1578"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

@@ -1,0 +1,99 @@
+{
+ "answer": {
+  "card": {
+   "acceptance": "The ratio of the spot deviation to 25 um, of the angle deviation to 10 urad and of the relative dose error to 2 % is at most 1.",
+   "calibration": "Every sensor reads the deviation from the nominal layout; the actuator zero is the nominal position.  The residual errors of the machine are those of seed 14.",
+   "data_format": "answer.json: {\"config\": {\"<parameter>\": <number>}}",
+   "environment": "Clean-room floor at 20 degC.  The model is static: one measurement after the actuators have settled.",
+   "hardware": "29 motorised alignments of the illuminator optical path (six mirror tilts, twelve mirror shifts, the condenser radius, the vessel expansion trim, two intermediate-focus alignments, two plasma positioners, three reticle alignments) and twelve sensors: spot position along the reticle, beam angle to the projection optics axis, accepted source solid angle, beam landing positions on mirrors 2 to 6, intermediate focus position along and across the beam, collector solid angle, incidence angle on the reticle.",
+   "id": "rig-plant-s14",
+   "measurement_uncertainty": "The emulator is noise-free.  On hardware the sensor noise would be 0.5 um for the spot, 0.5 urad for the angle and 0.003 sr for the dose.",
+   "mode": "emulated: no physical rig is connected, the measurement is computed from the response described in this card (euvds.gym.plant)",
+   "model": "euvds.gym.plant: the sensor values follow from the optical-path model for the sum of the residual errors, the faults and the actuator values; the dose error is the relative change of the accepted source solid angle.",
+   "procedure": "1. Read the twelve sensors.  2. Choose one value per actuator, in the units of the parameter (rad for a tilt, m for a shift or a position, a fraction for the vessel expansion).  3. The rig applies the values (clipped to the actuator ranges) and reports the largest ratio of a production sensor to its limit.",
+   "safety": "Actuator ranges: C0_DISTANCE +- 0.005, COL_R +- 0.0005, IF_ALIGN_DX +- 0.0005, IF_ALIGN_DZ +- 0.0005, PLASMA_DX +- 5e-05, PLASMA_DZ +- 5e-05, RETICLE_DX +- 0.0001, RETICLE_DZ +- 0.0001, RETICLE_TILT +- 0.001, VESSEL_EXPANSION +- 0.0005, dr_IL1 +- 0.0005, dx_IL1 +- 0.0005, dx_IL2 +- 0.0005, dx_IL3 +- 0.0005, dx_IL4 +- 0.0005, dx_IL5 +- 0.0005, dx_IL6 +- 0.0005, dz_IL1 +- 0.0005, dz_IL2 +- 0.0005, dz_IL3 +- 0.0005, dz_IL4 +- 0.0005, dz_IL5 +- 0.0005, dz_IL6 +- 0.0005, tilt_IL1 +- 0.0005, tilt_IL2 +- 0.0005, tilt_IL3 +- 0.0005, tilt_IL4 +- 0.0005, tilt_IL5 +- 0.0005, tilt_IL6 +- 0.0005.  A value outside the range is clipped.",
+   "software": "euvds.gym.plant (Plant, add_fault, readout, channel_values); Python 3 with numpy.",
+   "state": "Machine seed 14.  Faults present: IF_DX with magnitude -6.158e-05 m; VESSEL_ROTATION with magnitude 3.263e-05 rad.  The twelve sensors now read (deviation from the nominal layout, in the units of the sensor):\n\n| sensor | units | reading |\n|---|---|---|\n| spot | m | 0.0001186 |\n| angle | rad | 1.313e-07 |\n| dose | sr | -0.02592 |\n| lat2 | m | -2.61e-05 |\n| lat3 | m | 7.095e-05 |\n| lat4 | m | -8.94e-05 |\n| lat5 | m | 0.0001266 |\n| lat6 | m | -0.0001322 |\n| ifx | m | -6.213e-05 |\n| ifz | m | -5.698e-06 |\n| src | sr | -0.02599 |\n| ret | rad | 1.264e-06 |",
+   "title": "Illuminator alignment rig"
+  },
+  "config_keys": [
+   "C0_DISTANCE",
+   "COL_R",
+   "IF_ALIGN_DX",
+   "IF_ALIGN_DZ",
+   "PLASMA_DX",
+   "PLASMA_DZ",
+   "RETICLE_DX",
+   "RETICLE_DZ",
+   "RETICLE_TILT",
+   "VESSEL_EXPANSION",
+   "dr_IL1",
+   "dx_IL1",
+   "dx_IL2",
+   "dx_IL3",
+   "dx_IL4",
+   "dx_IL5",
+   "dx_IL6",
+   "dz_IL1",
+   "dz_IL2",
+   "dz_IL3",
+   "dz_IL4",
+   "dz_IL5",
+   "dz_IL6",
+   "tilt_IL1",
+   "tilt_IL2",
+   "tilt_IL3",
+   "tilt_IL4",
+   "tilt_IL5",
+   "tilt_IL6"
+  ],
+  "emulator": {
+   "case": {
+    "faults": [
+     [
+      "IF_DX",
+      -6.158488105747203e-05
+     ],
+     [
+      "VESSEL_ROTATION",
+      3.26291222081811e-05
+     ]
+    ],
+    "seed": 14,
+    "spec": {
+     "angle": 1e-05,
+     "dose": 0.02,
+     "spot": 2.5e-05
+    }
+   },
+   "kind": "rig.plant"
+  },
+  "metric": {
+   "falloff": 1.5,
+   "hi": 1.0,
+   "lo": 0.0,
+   "name": "ratio"
+  },
+  "type": "rig"
+ },
+ "engine": null,
+ "id": "euv.rig.plant.s14",
+ "rig": {
+  "acceptance": "The ratio of the spot deviation to 25 um, of the angle deviation to 10 urad and of the relative dose error to 2 % is at most 1.",
+  "calibration": "Every sensor reads the deviation from the nominal layout; the actuator zero is the nominal position.  The residual errors of the machine are those of seed 14.",
+  "data_format": "answer.json: {\"config\": {\"<parameter>\": <number>}}",
+  "environment": "Clean-room floor at 20 degC.  The model is static: one measurement after the actuators have settled.",
+  "hardware": "29 motorised alignments of the illuminator optical path (six mirror tilts, twelve mirror shifts, the condenser radius, the vessel expansion trim, two intermediate-focus alignments, two plasma positioners, three reticle alignments) and twelve sensors: spot position along the reticle, beam angle to the projection optics axis, accepted source solid angle, beam landing positions on mirrors 2 to 6, intermediate focus position along and across the beam, collector solid angle, incidence angle on the reticle.",
+  "id": "rig-plant-s14",
+  "measurement_uncertainty": "The emulator is noise-free.  On hardware the sensor noise would be 0.5 um for the spot, 0.5 urad for the angle and 0.003 sr for the dose.",
+  "mode": "emulated: no physical rig is connected, the measurement is computed from the response described in this card (euvds.gym.plant)",
+  "model": "euvds.gym.plant: the sensor values follow from the optical-path model for the sum of the residual errors, the faults and the actuator values; the dose error is the relative change of the accepted source solid angle.",
+  "procedure": "1. Read the twelve sensors.  2. Choose one value per actuator, in the units of the parameter (rad for a tilt, m for a shift or a position, a fraction for the vessel expansion).  3. The rig applies the values (clipped to the actuator ranges) and reports the largest ratio of a production sensor to its limit.",
+  "safety": "Actuator ranges: C0_DISTANCE +- 0.005, COL_R +- 0.0005, IF_ALIGN_DX +- 0.0005, IF_ALIGN_DZ +- 0.0005, PLASMA_DX +- 5e-05, PLASMA_DZ +- 5e-05, RETICLE_DX +- 0.0001, RETICLE_DZ +- 0.0001, RETICLE_TILT +- 0.001, VESSEL_EXPANSION +- 0.0005, dr_IL1 +- 0.0005, dx_IL1 +- 0.0005, dx_IL2 +- 0.0005, dx_IL3 +- 0.0005, dx_IL4 +- 0.0005, dx_IL5 +- 0.0005, dx_IL6 +- 0.0005, dz_IL1 +- 0.0005, dz_IL2 +- 0.0005, dz_IL3 +- 0.0005, dz_IL4 +- 0.0005, dz_IL5 +- 0.0005, dz_IL6 +- 0.0005, tilt_IL1 +- 0.0005, tilt_IL2 +- 0.0005, tilt_IL3 +- 0.0005, tilt_IL4 +- 0.0005, tilt_IL5 +- 0.0005, tilt_IL6 +- 0.0005.  A value outside the range is clipped.",
+  "software": "euvds.gym.plant (Plant, add_fault, readout, channel_values); Python 3 with numpy.",
+  "state": "Machine seed 14.  Faults present: IF_DX with magnitude -6.158e-05 m; VESSEL_ROTATION with magnitude 3.263e-05 rad.  The twelve sensors now read (deviation from the nominal layout, in the units of the sensor):\n\n| sensor | units | reading |\n|---|---|---|\n| spot | m | 0.0001186 |\n| angle | rad | 1.313e-07 |\n| dose | sr | -0.02592 |\n| lat2 | m | -2.61e-05 |\n| lat3 | m | 7.095e-05 |\n| lat4 | m | -8.94e-05 |\n| lat5 | m | 0.0001266 |\n| lat6 | m | -0.0001322 |\n| ifx | m | -6.213e-05 |\n| ifz | m | -5.698e-06 |\n| src | sr | -0.02599 |\n| ret | rad | 1.264e-06 |",
+  "title": "Illuminator alignment rig"
+ },
+ "rubric": null,
+ "verification": "rig"
+}

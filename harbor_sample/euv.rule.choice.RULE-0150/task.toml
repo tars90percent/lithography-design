@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/rule.choice.RULE-0150"
+description = "Which rule explains this?"
+authors = []
+keywords = ["euv", "vacuum", "rule.choice"]
+
+[metadata]
+id = "euv.rule.choice.RULE-0150"
+form = "rule.choice"
+subsystem = "vacuum"
+lifecycle = ["manufacture"]
+depth = "analysis"
+difficulty = 4
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "medium"
+entries = ["RULE-0150", "RULE-0226", "RULE-0622", "RULE-0498"]
+sources = ["S1031", "S1532", "S697", "S890"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

@@ -1,0 +1,58 @@
+{
+ "answer": {
+  "card": {
+   "acceptance": "The offset is at most 1.0 um.",
+   "calibration": "The detector reads 0 um when the beam hits its centre with both tilts at 0 urad.",
+   "data_format": "answer.json: {\"config\": {\"tilt_x_urad\": <number>, \"tilt_y_urad\": <number>}}",
+   "environment": "Optical table, 20 degC, ambient air.",
+   "hardware": "A two-axis piezo tip-tilt mirror (range +-1000 urad, resolution 0.1 urad) and a position-sensitive detector 0.88 m downstream of the mirror.",
+   "id": "rig-mirror-null-30",
+   "measurement_uncertainty": "Detector noise 0.2 um; the emulator is noise-free.",
+   "model": "offset_x = distance x (tilt_x - 187.3) and offset_y = distance x (tilt_y - -168.5), with the distance in m and the tilts in urad; the reported offset is the distance of the spot from the detector centre in um.",
+   "procedure": "1. Set tilt_x_urad and tilt_y_urad.  2. The rig settles and the detector is read.",
+   "safety": "Both tilts must lie between -1000 and 1000 urad.",
+   "software": "The mirror controller takes the two tilt setpoints over a serial link.",
+   "state": "The beam is off-centre by a fixed but unknown offset that the tilts have to cancel: the detector reads 0 um when tilt_x = 187.3 urad and tilt_y = -168.5 urad.",
+   "title": "Tip-tilt mirror and position detector"
+  },
+  "config_keys": [
+   "tilt_x_urad",
+   "tilt_y_urad"
+  ],
+  "emulator": {
+   "case": {
+    "distance_m": 0.88,
+    "range_urad": 1000.0,
+    "target_x_urad": 187.3,
+    "target_y_urad": -168.5
+   },
+   "kind": "rig.mirror_null"
+  },
+  "metric": {
+   "falloff": 2.0,
+   "hi": 1.0,
+   "lo": 0.0,
+   "name": "offset_um"
+  },
+  "type": "rig"
+ },
+ "engine": null,
+ "id": "euv.rig.mirror_null.v30",
+ "rig": {
+  "acceptance": "The offset is at most 1.0 um.",
+  "calibration": "The detector reads 0 um when the beam hits its centre with both tilts at 0 urad.",
+  "data_format": "answer.json: {\"config\": {\"tilt_x_urad\": <number>, \"tilt_y_urad\": <number>}}",
+  "environment": "Optical table, 20 degC, ambient air.",
+  "hardware": "A two-axis piezo tip-tilt mirror (range +-1000 urad, resolution 0.1 urad) and a position-sensitive detector 0.88 m downstream of the mirror.",
+  "id": "rig-mirror-null-30",
+  "measurement_uncertainty": "Detector noise 0.2 um; the emulator is noise-free.",
+  "model": "offset_x = distance x (tilt_x - 187.3) and offset_y = distance x (tilt_y - -168.5), with the distance in m and the tilts in urad; the reported offset is the distance of the spot from the detector centre in um.",
+  "procedure": "1. Set tilt_x_urad and tilt_y_urad.  2. The rig settles and the detector is read.",
+  "safety": "Both tilts must lie between -1000 and 1000 urad.",
+  "software": "The mirror controller takes the two tilt setpoints over a serial link.",
+  "state": "The beam is off-centre by a fixed but unknown offset that the tilts have to cancel: the detector reads 0 um when tilt_x = 187.3 urad and tilt_y = -168.5 urad.",
+  "title": "Tip-tilt mirror and position detector"
+ },
+ "rubric": null,
+ "verification": "rig"
+}

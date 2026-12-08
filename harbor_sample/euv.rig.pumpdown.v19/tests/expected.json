@@ -1,0 +1,57 @@
+{
+ "answer": {
+  "card": {
+   "acceptance": "The pressure is at most 3.29e-07 mbar.",
+   "calibration": "The gauge reads 0 mbar at a perfect vacuum; the leak rate was measured with a calibrated helium leak detector.",
+   "data_format": "answer.json: {\"config\": {\"pump_fraction\": <number>}}",
+   "environment": "The chamber is at 20 degC after a bake-out; the walls outgas at a constant rate.",
+   "hardware": "A stainless-steel chamber with a turbomolecular pump of nominal speed 455.0 L/s behind a conductance that passes 0.47 of the nominal speed, a gas inlet with a calibrated leak and a cold-cathode gauge.",
+   "id": "rig-pumpdown-19",
+   "measurement_uncertainty": "Gauge uncertainty 30 %; the emulator is exact.",
+   "model": "The steady-state pressure is (outgassing + leak) divided by (pump speed x pump_fraction x conductance factor), in mbar.",
+   "procedure": "1. Set pump_fraction.  2. Wait for the steady state.  3. Read the gauge.",
+   "safety": "The pump fraction must be above 0 and at most 1.",
+   "software": "The pump controller takes the speed as a fraction of the nominal speed.",
+   "state": "Outgassing 3.58e-05 mbar L/s, leak 2.98e-07 mbar L/s.",
+   "title": "Vacuum chamber pump-down"
+  },
+  "config_keys": [
+   "pump_fraction"
+  ],
+  "emulator": {
+   "case": {
+    "conductance_factor": 0.47,
+    "leak_mbar_L_s": 2.98e-07,
+    "outgassing_mbar_L_s": 3.58e-05,
+    "pump_speed_L_s": 455.0
+   },
+   "kind": "rig.pumpdown"
+  },
+  "metric": {
+   "falloff": 6.58e-07,
+   "hi": 3.29e-07,
+   "lo": 0.0,
+   "name": "pressure_mbar"
+  },
+  "type": "rig"
+ },
+ "engine": null,
+ "id": "euv.rig.pumpdown.v19",
+ "rig": {
+  "acceptance": "The pressure is at most 3.29e-07 mbar.",
+  "calibration": "The gauge reads 0 mbar at a perfect vacuum; the leak rate was measured with a calibrated helium leak detector.",
+  "data_format": "answer.json: {\"config\": {\"pump_fraction\": <number>}}",
+  "environment": "The chamber is at 20 degC after a bake-out; the walls outgas at a constant rate.",
+  "hardware": "A stainless-steel chamber with a turbomolecular pump of nominal speed 455.0 L/s behind a conductance that passes 0.47 of the nominal speed, a gas inlet with a calibrated leak and a cold-cathode gauge.",
+  "id": "rig-pumpdown-19",
+  "measurement_uncertainty": "Gauge uncertainty 30 %; the emulator is exact.",
+  "model": "The steady-state pressure is (outgassing + leak) divided by (pump speed x pump_fraction x conductance factor), in mbar.",
+  "procedure": "1. Set pump_fraction.  2. Wait for the steady state.  3. Read the gauge.",
+  "safety": "The pump fraction must be above 0 and at most 1.",
+  "software": "The pump controller takes the speed as a fraction of the nominal speed.",
+  "state": "Outgassing 3.58e-05 mbar L/s, leak 2.98e-07 mbar L/s.",
+  "title": "Vacuum chamber pump-down"
+ },
+ "rubric": null,
+ "verification": "rig"
+}

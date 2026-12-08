@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/requirement.units.REQ-0508"
+description = "Units of the Travel of a vacuum compatible positioning stage"
+authors = []
+keywords = ["euv", "wafer_stage", "requirement.units"]
+
+[metadata]
+id = "euv.requirement.units.REQ-0508"
+form = "requirement.units"
+subsystem = "wafer_stage"
+lifecycle = ["design"]
+depth = "recall"
+difficulty = 1
+book = "closed"
+verification = "deterministic"
+evidence_verification = "page-opened"
+evidence_confidence = "medium"
+entries = ["REQ-0508"]
+sources = ["S1323"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

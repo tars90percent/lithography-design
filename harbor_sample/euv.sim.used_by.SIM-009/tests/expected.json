@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "used_by": {
+    "type": "set",
+    "value": [
+     "gym:plant"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.sim.used_by.SIM-009",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

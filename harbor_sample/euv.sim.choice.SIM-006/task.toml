@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/sim.choice.SIM-006"
+description = "Which model limitation of Illuminator vessel?"
+authors = []
+keywords = ["euv", "illuminator", "sim.choice"]
+
+[metadata]
+id = "euv.sim.choice.SIM-006"
+form = "sim.choice"
+subsystem = "illuminator"
+lifecycle = ["concept"]
+depth = "comprehension"
+difficulty = 3
+book = "closed"
+verification = "deterministic"
+evidence_verification = "inference"
+evidence_confidence = "low"
+entries = ["SIM-006", "SIM-020", "SIM-008", "SIM-004"]
+sources = ["S20", "S5"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

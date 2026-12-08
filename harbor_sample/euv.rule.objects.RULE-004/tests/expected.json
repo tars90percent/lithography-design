@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "objects": {
+    "type": "set",
+    "value": [
+     "SV_Tin_Plasma"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.rule.objects.RULE-004",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

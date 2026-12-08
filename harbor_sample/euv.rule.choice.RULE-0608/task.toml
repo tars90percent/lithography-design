@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/rule.choice.RULE-0608"
+description = "Which rule explains this?"
+authors = []
+keywords = ["euv", "process", "rule.choice"]
+
+[metadata]
+id = "euv.rule.choice.RULE-0608"
+form = "rule.choice"
+subsystem = "process"
+lifecycle = ["concept", "requirements"]
+depth = "analysis"
+difficulty = 4
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "medium"
+entries = ["RULE-0608", "RULE-0017", "RULE-0413", "RULE-0513"]
+sources = ["S1171", "S118", "S1377", "S31"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

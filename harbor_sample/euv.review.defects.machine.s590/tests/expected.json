@@ -1,0 +1,21 @@
+{
+ "answer": {
+  "keys": {
+   "flags": {
+    "type": "flags"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "level": "machine",
+   "seed": 590
+  },
+  "kind": "review.defects"
+ },
+ "id": "euv.review.defects.machine.s590",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

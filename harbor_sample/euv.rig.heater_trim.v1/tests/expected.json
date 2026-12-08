@@ -1,0 +1,59 @@
+{
+ "answer": {
+  "card": {
+   "acceptance": "The temperature error is at most 0.05 K.",
+   "calibration": "With the heater off the block reads 20.00 degC.",
+   "data_format": "answer.json: {\"config\": {\"heater_W\": <number>}}",
+   "environment": "Chilled-water loop at 20.00 degC; still air.",
+   "hardware": "A mirror block on a three-point mount with a resistive heater (0 to 20 W) and a platinum resistance thermometer (resolution 0.01 K).",
+   "id": "rig-heater-trim-1",
+   "measurement_uncertainty": "Thermometer noise 0.01 K; the emulator is noise-free.",
+   "model": "The temperature rise after the settling time is heater_W x 1.06 K/W x (1 - exp(-1455.0 / 524.0)); the reported value is the absolute difference between the reading and 22.93 degC.",
+   "procedure": "1. Set heater_W.  2. Wait 1455.0 s.  3. Read the thermometer.",
+   "safety": "The heater power must lie between 0 and 20 W.",
+   "software": "The heater controller takes the power setpoint; the thermometer is read after the settling time.",
+   "state": "The block starts at 20.00 degC and has to be held at 22.93 degC.",
+   "title": "Heated mirror block"
+  },
+  "config_keys": [
+   "heater_W"
+  ],
+  "emulator": {
+   "case": {
+    "base_C": 20.0,
+    "max_W": 20.0,
+    "settle_s": 1455.0,
+    "target_C": 22.93,
+    "tau_s": 524.0,
+    "thermal_resistance_K_per_W": 1.06
+   },
+   "kind": "rig.heater_trim"
+  },
+  "metric": {
+   "falloff": 0.1,
+   "hi": 0.05,
+   "lo": 0.0,
+   "name": "temperature_error_K"
+  },
+  "type": "rig"
+ },
+ "engine": null,
+ "id": "euv.rig.heater_trim.v1",
+ "rig": {
+  "acceptance": "The temperature error is at most 0.05 K.",
+  "calibration": "With the heater off the block reads 20.00 degC.",
+  "data_format": "answer.json: {\"config\": {\"heater_W\": <number>}}",
+  "environment": "Chilled-water loop at 20.00 degC; still air.",
+  "hardware": "A mirror block on a three-point mount with a resistive heater (0 to 20 W) and a platinum resistance thermometer (resolution 0.01 K).",
+  "id": "rig-heater-trim-1",
+  "measurement_uncertainty": "Thermometer noise 0.01 K; the emulator is noise-free.",
+  "model": "The temperature rise after the settling time is heater_W x 1.06 K/W x (1 - exp(-1455.0 / 524.0)); the reported value is the absolute difference between the reading and 22.93 degC.",
+  "procedure": "1. Set heater_W.  2. Wait 1455.0 s.  3. Read the thermometer.",
+  "safety": "The heater power must lie between 0 and 20 W.",
+  "software": "The heater controller takes the power setpoint; the thermometer is read after the settling time.",
+  "state": "The block starts at 20.00 degC and has to be held at 22.93 degC.",
+  "title": "Heated mirror block"
+ },
+ "rubric": null,
+ "verification": "rig"
+}
