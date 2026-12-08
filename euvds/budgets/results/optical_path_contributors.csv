@@ -1,0 +1,88 @@
+metric,contributor,kind,group,effective_prior,raw_prior,sensitivity,s_sigma,share_of_variance,mc_correlation,subsystem,confidence,basis,note
+beam_angle_to_pob,PLASMA_DZ,systematic,,"normal(mu=0, sigma=3e-07)","normal(mu=0, sigma=5e-06)",13.5278,4.05835e-06,0.382012,0.6302,EUV source,hypothetical,illustrative prior - not ASML data,"mean plasma position during an exposure, vertical"
+beam_angle_to_pob,R2_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",2,2e-06,0.092776,0.3049,Illuminator,hypothetical,illustrative prior - not ASML data,relay mirror R2
+beam_angle_to_pob,FFM_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",-2,-2e-06,0.092776,-0.3119,Illuminator,hypothetical,illustrative prior - not ASML data,field facet mirror
+beam_angle_to_pob,R1_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",-2,-2e-06,0.092776,-0.3023,Illuminator,hypothetical,illustrative prior - not ASML data,relay mirror R1
+beam_angle_to_pob,PFM_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",2,2e-06,0.092776,0.2991,Illuminator,hypothetical,illustrative prior - not ASML data,pupil facet mirror
+beam_angle_to_pob,R3_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",-2,-2e-06,0.092776,-0.3106,Illuminator,hypothetical,illustrative prior - not ASML data,relay mirror R3
+beam_angle_to_pob,C0_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",2,2e-06,0.092776,0.2995,Illuminator,hypothetical,illustrative prior - not ASML data,condenser C0
+beam_angle_to_pob,C0_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",-0.952381,-9.52381e-07,0.021038,-0.1371,Illuminator,hypothetical,illustrative prior - not ASML data,
+beam_angle_to_pob,IF_ALIGN_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0.952381,9.52381e-07,0.021038,0.1403,EUV source,hypothetical,illustrative prior - not ASML data,"alignment of the source vessel to the illuminator, vertical"
+beam_angle_to_pob,VESSEL_EXPANSION,drift,,"normal(mu=0, sigma=2e-06)",,0.455556,9.11111e-07,0.019254,0.1360,Illuminator,hypothetical,illustrative prior - not ASML data,uniform thermal expansion of the vessel about its centre; moves all six mirrors together
+beam_angle_to_pob,C0_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,-0.0042,Illuminator,hypothetical,illustrative prior - not ASML data,
+beam_angle_to_pob,FFM_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,-0.0109,Illuminator,hypothetical,illustrative prior - not ASML data,
+beam_angle_to_pob,FFM_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,0.0016,Illuminator,hypothetical,illustrative prior - not ASML data,
+beam_angle_to_pob,PFM_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,0.0095,Illuminator,hypothetical,illustrative prior - not ASML data,
+beam_angle_to_pob,PFM_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,0.0059,Illuminator,hypothetical,illustrative prior - not ASML data,
+beam_angle_to_pob,R1_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,-0.0018,Illuminator,hypothetical,illustrative prior - not ASML data,
+beam_angle_to_pob,R1_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,-0.0071,Illuminator,hypothetical,illustrative prior - not ASML data,
+beam_angle_to_pob,R2_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,0.0019,Illuminator,hypothetical,illustrative prior - not ASML data,
+beam_angle_to_pob,R2_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,0.0033,Illuminator,hypothetical,illustrative prior - not ASML data,
+beam_angle_to_pob,R3_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,0.0070,Illuminator,hypothetical,illustrative prior - not ASML data,
+beam_angle_to_pob,R3_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,0.0109,Illuminator,hypothetical,illustrative prior - not ASML data,
+beam_angle_to_pob,C0_DR,systematic,,"normal(mu=0, sigma=0.0005)",,0,0,0.000000,-0.0035,Illuminator,hypothetical,illustrative prior - not ASML data,clear radius of the condenser (edge figure and mounting)
+beam_angle_to_pob,IF_ALIGN_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0,0,0.000000,0.0018,EUV source,hypothetical,illustrative prior - not ASML data,"alignment of the source vessel to the illuminator, horizontal"
+beam_angle_to_pob,PLASMA_DX,systematic,,"normal(mu=0, sigma=3e-07)","normal(mu=0, sigma=5e-06)",0,0,0.000000,0.0053,EUV source,hypothetical,illustrative prior - not ASML data,mean plasma position during an exposure; the collector magnifies it 14.2x at the intermediate focus
+beam_angle_to_pob,RETICLE_DX,random,,"normal(mu=0, sigma=1e-08)","normal(mu=0, sigma=1e-06)",0,0,0.000000,-0.0021,Reticle stage,hypothetical,illustrative prior - not ASML data,reticle stage position along the reticle surface
+beam_angle_to_pob,RETICLE_DZ,random,,"normal(mu=0, sigma=1e-08)","normal(mu=0, sigma=1e-06)",0,0,0.000000,-0.0136,Reticle stage,hypothetical,illustrative prior - not ASML data,reticle stage position along the reticle normal
+beam_angle_to_pob,RETICLE_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0,0,0.000000,-0.0106,Reticle stage,hypothetical,illustrative prior - not ASML data,tilt of the reticle about the y axis
+beam_angle_to_pob,COL_R_TOL,systematic,,"normal(mu=0, sigma=0.0005)",,0,0,0.000000,-0.0118,EUV source,hypothetical,illustrative prior - not ASML data,clear radius of the collector
+beam_angle_to_pob,C0_DIST,systematic,,"normal(mu=0, sigma=2e-05)","normal(mu=0, sigma=0.0001)",0,0,0.000000,0.0001,Illuminator,hypothetical,illustrative prior - not ASML data,distance from the intermediate focus to the condenser
+spot_rel,PLASMA_DZ,systematic,,"normal(mu=0, sigma=3e-07)","normal(mu=0, sigma=5e-06)",65.5165,1.96549e-05,0.564475,0.7594,EUV source,hypothetical,illustrative prior - not ASML data,"mean plasma position during an exposure, vertical"
+spot_rel,C0_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",9.68617,9.68617e-06,0.137090,0.3664,Illuminator,hypothetical,illustrative prior - not ASML data,condenser C0
+spot_rel,FFM_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",-8.16137,-8.16137e-06,0.097326,-0.3199,Illuminator,hypothetical,illustrative prior - not ASML data,field facet mirror
+spot_rel,C0_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",-5.5739,-5.5739e-06,0.045396,-0.2088,Illuminator,hypothetical,illustrative prior - not ASML data,
+spot_rel,PFM_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",5.5227,5.5227e-06,0.044566,0.2039,Illuminator,hypothetical,illustrative prior - not ASML data,pupil facet mirror
+spot_rel,VESSEL_EXPANSION,drift,,"normal(mu=0, sigma=2e-06)",,2.71936,5.43871e-06,0.043221,0.2030,Illuminator,hypothetical,illustrative prior - not ASML data,uniform thermal expansion of the vessel about its centre; moves all six mirrors together
+spot_rel,IF_ALIGN_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",4.61246,4.61246e-06,0.031086,0.1753,EUV source,hypothetical,illustrative prior - not ASML data,"alignment of the source vessel to the illuminator, vertical"
+spot_rel,R1_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",-4.0767,-4.0767e-06,0.024284,-0.1539,Illuminator,hypothetical,illustrative prior - not ASML data,relay mirror R1
+spot_rel,R2_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",2.08825,2.08825e-06,0.006372,0.0850,Illuminator,hypothetical,illustrative prior - not ASML data,relay mirror R2
+spot_rel,R3_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",-1.48025,-1.48025e-06,0.003202,-0.0667,Illuminator,hypothetical,illustrative prior - not ASML data,relay mirror R3
+spot_rel,FFM_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0.767219,7.67219e-07,0.000860,0.0231,Illuminator,hypothetical,illustrative prior - not ASML data,
+spot_rel,R2_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0.720781,7.20781e-07,0.000759,0.0323,Illuminator,hypothetical,illustrative prior - not ASML data,
+spot_rel,PFM_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0.595136,5.95136e-07,0.000518,0.0301,Illuminator,hypothetical,illustrative prior - not ASML data,
+spot_rel,PFM_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0.489271,4.89271e-07,0.000350,0.0232,Illuminator,hypothetical,illustrative prior - not ASML data,
+spot_rel,R3_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",-0.378619,-3.78619e-07,0.000209,-0.0047,Illuminator,hypothetical,illustrative prior - not ASML data,
+spot_rel,C0_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",-0.294399,-2.94399e-07,0.000127,-0.0191,Illuminator,hypothetical,illustrative prior - not ASML data,
+spot_rel,R1_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",-0.258902,-2.58902e-07,0.000098,-0.0199,Illuminator,hypothetical,illustrative prior - not ASML data,
+spot_rel,R2_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0.15011,1.5011e-07,0.000033,0.0097,Illuminator,hypothetical,illustrative prior - not ASML data,
+spot_rel,R1_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",-0.121107,-1.21107e-07,0.000021,-0.0083,Illuminator,hypothetical,illustrative prior - not ASML data,
+spot_rel,FFM_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0.0740398,7.40398e-08,0.000008,0.0054,Illuminator,hypothetical,illustrative prior - not ASML data,
+spot_rel,RETICLE_DX,random,,"normal(mu=0, sigma=1e-08)","normal(mu=0, sigma=1e-06)",-1,-1e-08,0.000000,-0.0013,Reticle stage,hypothetical,illustrative prior - not ASML data,reticle stage position along the reticle surface
+spot_rel,R3_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",-0.00755191,-7.55191e-09,0.000000,0.0055,Illuminator,hypothetical,illustrative prior - not ASML data,
+spot_rel,RETICLE_DZ,random,,"normal(mu=0, sigma=1e-08)","normal(mu=0, sigma=1e-06)",0.10505,1.0505e-09,0.000000,-0.0063,Reticle stage,hypothetical,illustrative prior - not ASML data,reticle stage position along the reticle normal
+spot_rel,RETICLE_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",-3.62656e-17,-3.62656e-23,0.000000,-0.0071,Reticle stage,hypothetical,illustrative prior - not ASML data,tilt of the reticle about the y axis
+spot_rel,C0_DR,systematic,,"normal(mu=0, sigma=0.0005)",,0,0,0.000000,-0.0016,Illuminator,hypothetical,illustrative prior - not ASML data,clear radius of the condenser (edge figure and mounting)
+spot_rel,IF_ALIGN_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0,0,0.000000,0.0046,EUV source,hypothetical,illustrative prior - not ASML data,"alignment of the source vessel to the illuminator, horizontal"
+spot_rel,PLASMA_DX,systematic,,"normal(mu=0, sigma=3e-07)","normal(mu=0, sigma=5e-06)",0,0,0.000000,0.0023,EUV source,hypothetical,illustrative prior - not ASML data,mean plasma position during an exposure; the collector magnifies it 14.2x at the intermediate focus
+spot_rel,COL_R_TOL,systematic,,"normal(mu=0, sigma=0.0005)",,0,0,0.000000,-0.0142,EUV source,hypothetical,illustrative prior - not ASML data,clear radius of the collector
+spot_rel,C0_DIST,systematic,,"normal(mu=0, sigma=2e-05)","normal(mu=0, sigma=0.0001)",0,0,0.000000,0.0007,Illuminator,hypothetical,illustrative prior - not ASML data,distance from the intermediate focus to the condenser
+accepted_sr,COL_R_TOL,systematic,,"normal(mu=0, sigma=0.0005)",,-31.024,-0.015512,0.739408,-0.8626,EUV source,hypothetical,illustrative prior - not ASML data,clear radius of the collector
+accepted_sr,C0_DR,systematic,,"normal(mu=0, sigma=0.0005)",,18.4172,0.0092086,0.260577,0.5017,Illuminator,hypothetical,illustrative prior - not ASML data,clear radius of the condenser (edge figure and mounting)
+accepted_sr,C0_DIST,systematic,,"normal(mu=0, sigma=2e-05)","normal(mu=0, sigma=0.0001)",-3.50804,-7.01607e-05,0.000015,-0.0031,Illuminator,hypothetical,illustrative prior - not ASML data,distance from the intermediate focus to the condenser
+accepted_sr,C0_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0,0,0.000000,0.0049,Illuminator,hypothetical,illustrative prior - not ASML data,condenser C0
+accepted_sr,FFM_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0,0,0.000000,-0.0047,Illuminator,hypothetical,illustrative prior - not ASML data,field facet mirror
+accepted_sr,PFM_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0,0,0.000000,-0.0011,Illuminator,hypothetical,illustrative prior - not ASML data,pupil facet mirror
+accepted_sr,R1_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0,0,0.000000,0.0068,Illuminator,hypothetical,illustrative prior - not ASML data,relay mirror R1
+accepted_sr,R2_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0,0,0.000000,0.0013,Illuminator,hypothetical,illustrative prior - not ASML data,relay mirror R2
+accepted_sr,R3_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0,0,0.000000,-0.0011,Illuminator,hypothetical,illustrative prior - not ASML data,relay mirror R3
+accepted_sr,C0_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,0.0082,Illuminator,hypothetical,illustrative prior - not ASML data,
+accepted_sr,C0_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,-0.0077,Illuminator,hypothetical,illustrative prior - not ASML data,
+accepted_sr,FFM_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,-0.0037,Illuminator,hypothetical,illustrative prior - not ASML data,
+accepted_sr,FFM_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,-0.0020,Illuminator,hypothetical,illustrative prior - not ASML data,
+accepted_sr,PFM_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,-0.0021,Illuminator,hypothetical,illustrative prior - not ASML data,
+accepted_sr,PFM_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,0.0157,Illuminator,hypothetical,illustrative prior - not ASML data,
+accepted_sr,R1_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,-0.0069,Illuminator,hypothetical,illustrative prior - not ASML data,
+accepted_sr,R1_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,0.0115,Illuminator,hypothetical,illustrative prior - not ASML data,
+accepted_sr,R2_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,0.0045,Illuminator,hypothetical,illustrative prior - not ASML data,
+accepted_sr,R2_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,0.0060,Illuminator,hypothetical,illustrative prior - not ASML data,
+accepted_sr,R3_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,-0.0091,Illuminator,hypothetical,illustrative prior - not ASML data,
+accepted_sr,R3_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=1e-05)",0,0,0.000000,-0.0008,Illuminator,hypothetical,illustrative prior - not ASML data,
+accepted_sr,VESSEL_EXPANSION,drift,,"normal(mu=0, sigma=2e-06)",,0,0,0.000000,-0.0001,Illuminator,hypothetical,illustrative prior - not ASML data,uniform thermal expansion of the vessel about its centre; moves all six mirrors together
+accepted_sr,IF_ALIGN_DX,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0,0,0.000000,0.0085,EUV source,hypothetical,illustrative prior - not ASML data,"alignment of the source vessel to the illuminator, horizontal"
+accepted_sr,IF_ALIGN_DZ,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0,0,0.000000,0.0052,EUV source,hypothetical,illustrative prior - not ASML data,"alignment of the source vessel to the illuminator, vertical"
+accepted_sr,PLASMA_DX,systematic,,"normal(mu=0, sigma=3e-07)","normal(mu=0, sigma=5e-06)",0,0,0.000000,0.0032,EUV source,hypothetical,illustrative prior - not ASML data,mean plasma position during an exposure; the collector magnifies it 14.2x at the intermediate focus
+accepted_sr,PLASMA_DZ,systematic,,"normal(mu=0, sigma=3e-07)","normal(mu=0, sigma=5e-06)",0,0,0.000000,0.0088,EUV source,hypothetical,illustrative prior - not ASML data,"mean plasma position during an exposure, vertical"
+accepted_sr,RETICLE_DX,random,,"normal(mu=0, sigma=1e-08)","normal(mu=0, sigma=1e-06)",0,0,0.000000,-0.0106,Reticle stage,hypothetical,illustrative prior - not ASML data,reticle stage position along the reticle surface
+accepted_sr,RETICLE_DZ,random,,"normal(mu=0, sigma=1e-08)","normal(mu=0, sigma=1e-06)",0,0,0.000000,0.0025,Reticle stage,hypothetical,illustrative prior - not ASML data,reticle stage position along the reticle normal
+accepted_sr,RETICLE_TILT,systematic,,"normal(mu=0, sigma=1e-06)","normal(mu=0, sigma=5e-05)",0,0,0.000000,-0.0088,Reticle stage,hypothetical,illustrative prior - not ASML data,tilt of the reticle about the y axis

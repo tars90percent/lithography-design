@@ -1,0 +1,92 @@
+============================================================================================================
+optical_path  -  Illumination beam at the reticle and source collection (machine budget)
+============================================================================================================
+Physical error budget of the drawn optical path: what moves the illumination beam at the reticle, and what limits the collected light.  The forward model is the chief-ray trace of params.py (budget_models.optical_path).  Sensitivities are central finite differences on that model, and the first-order result is checked against a Monte Carlo run of the same model.
+
+PRIORS: Every contributor value is a hypothetical residual chosen to show the method; none of it is ASML data.  Where a contributor is calibratable, "raw" is the tolerance before alignment and the residual is what is left after it.  The requirement limits are hypothetical as well.
+
+
+samples 20000, seed 7, contributors 29
+
+Illumination beam at the reticle
+--------------------------------
+  beam angle to the POB axis (error)
+      nominal 12.00 deg
+      linear : shift 0, sigma 6.566 urad
+      by class (linear): drift 0.911, random 0, systematic 6.503
+      MC     : mean -0.023, sigma 6.590, 5-95% [-12.91, 12.78] urad
+      REQ-ILL-ANGLE: rms <= 10.00 urad -> PASS (linear 6.566, MC 6.590)
+  spot position along the reticle, relative to the field point (error)
+      nominal 0 um
+      linear : shift 0, sigma 26.16 um
+      by class (linear): drift 5.439, random 0.010, systematic 25.59
+      MC     : mean -0.062, sigma 26.21, 5-95% [-51.88, 51.31] um
+      REQ-ILL-SPOT: rms <= 25.00 um -> FAIL (linear 26.16, MC 26.21)
+  largest angle of incidence on the six illuminator mirrors
+      nominal 22.54 deg
+      MC     : mean 22.54, sigma 0.000282, 5-95% [22.54, 22.54] deg
+      REQ-ILL-INCIDENCE: 97.5th percentile of the value <= 25.00 deg -> PASS (MC 22.54)
+  beam lands on all six mirrors inside their clear aperture
+      probability 100.0 %
+
+Source and collector
+--------------------
+  displacement of the intermediate focus
+      nominal 0 um
+      MC     : mean 5.486, sigma 2.872, 5-95% [0.969, 11.91] um
+  collector solid angle
+      nominal 3.141 sr
+      MC     : mean 3.141, sigma 0.011, 5-95% [3.119, 3.163] sr
+  fraction of the source cone accepted by the condenser
+      nominal 60.23 %
+      MC     : mean 60.23, sigma 0.407, 5-95% [59.43, 61.03] %
+  accepted source solid angle (collector times condenser acceptance)
+      nominal 1.892 sr
+      MC     : mean 1.892, sigma 0.018, 5-95% [1.856, 1.927] sr
+      REQ-SRC-ACCEPT: 2.5th percentile of the value >= 1.800 sr -> PASS (MC 1.856)
+
+contributors to beam angle to the POB axis (error) (linearised share of variance)
+  id                   class      prior in the budget                sens.      s*sigma        share   mc r
+  PLASMA_DZ            systematic N(0, 3e-07) [raw N(0, 5e-06)]      13.53      4.058 urad     38.2%  +0.63
+  R2_TILT              systematic N(0, 1e-06) [raw N(0, 5e-05)]      2.000      2.000 urad      9.3%  +0.30
+  FFM_TILT             systematic N(0, 1e-06) [raw N(0, 5e-05)]      -2.000     -2.000 urad     9.3%  -0.31
+  R1_TILT              systematic N(0, 1e-06) [raw N(0, 5e-05)]      -2.000     -2.000 urad     9.3%  -0.30
+  PFM_TILT             systematic N(0, 1e-06) [raw N(0, 5e-05)]      2.000      2.000 urad      9.3%  +0.30
+  R3_TILT              systematic N(0, 1e-06) [raw N(0, 5e-05)]      -2.000     -2.000 urad     9.3%  -0.31
+  C0_TILT              systematic N(0, 1e-06) [raw N(0, 5e-05)]      2.000      2.000 urad      9.3%  +0.30
+  C0_DZ                systematic N(0, 1e-06) [raw N(0, 1e-05)]      -0.952     -0.952 urad     2.1%  -0.14
+  IF_ALIGN_DZ          systematic N(0, 1e-06) [raw N(0, 5e-05)]      0.952      0.952 urad      2.1%  +0.14
+  VESSEL_EXPANSION     drift      N(0, 2e-06)                        0.456      0.911 urad      1.9%  +0.14
+  C0_DX                systematic N(0, 1e-06) [raw N(0, 1e-05)]      0          0 urad          0.0%  -0.00
+  FFM_DX               systematic N(0, 1e-06) [raw N(0, 1e-05)]      0          0 urad          0.0%  -0.01
+
+contributors to spot position along the reticle, relative to the field point (error) (linearised share of variance)
+  id                   class      prior in the budget                sens.      s*sigma        share   mc r
+  PLASMA_DZ            systematic N(0, 3e-07) [raw N(0, 5e-06)]      65.52      19.65 um       56.4%  +0.76
+  C0_TILT              systematic N(0, 1e-06) [raw N(0, 5e-05)]      9.686      9.686 um       13.7%  +0.37
+  FFM_TILT             systematic N(0, 1e-06) [raw N(0, 5e-05)]      -8.161     -8.161 um       9.7%  -0.32
+  C0_DZ                systematic N(0, 1e-06) [raw N(0, 1e-05)]      -5.574     -5.574 um       4.5%  -0.21
+  PFM_TILT             systematic N(0, 1e-06) [raw N(0, 5e-05)]      5.523      5.523 um        4.5%  +0.20
+  VESSEL_EXPANSION     drift      N(0, 2e-06)                        2.719      5.439 um        4.3%  +0.20
+  IF_ALIGN_DZ          systematic N(0, 1e-06) [raw N(0, 5e-05)]      4.612      4.612 um        3.1%  +0.18
+  R1_TILT              systematic N(0, 1e-06) [raw N(0, 5e-05)]      -4.077     -4.077 um       2.4%  -0.15
+  R2_TILT              systematic N(0, 1e-06) [raw N(0, 5e-05)]      2.088      2.088 um        0.6%  +0.09
+  R3_TILT              systematic N(0, 1e-06) [raw N(0, 5e-05)]      -1.480     -1.480 um       0.3%  -0.07
+  FFM_DX               systematic N(0, 1e-06) [raw N(0, 1e-05)]      0.767      0.767 um        0.1%  +0.02
+  R2_DZ                systematic N(0, 1e-06) [raw N(0, 1e-05)]      0.721      0.721 um        0.1%  +0.03
+
+contributors to accepted source solid angle (collector times condenser acceptance) (linearised share of variance)
+  id                   class      prior in the budget                sens.      s*sigma        share   mc r
+  COL_R_TOL            systematic N(0, 0.0005)                       -31.02     -0.016 sr      73.9%  -0.86
+  C0_DR                systematic N(0, 0.0005)                       18.42      0.00921 sr     26.1%  +0.50
+  C0_DIST              systematic N(0, 2e-05) [raw N(0, 0.0001)]     -3.508     -7.02e-05 sr    0.0%  -0.00
+  C0_TILT              systematic N(0, 1e-06) [raw N(0, 5e-05)]      0          0 sr            0.0%  +0.00
+  FFM_TILT             systematic N(0, 1e-06) [raw N(0, 5e-05)]      0          0 sr            0.0%  -0.00
+  PFM_TILT             systematic N(0, 1e-06) [raw N(0, 5e-05)]      0          0 sr            0.0%  -0.00
+  R1_TILT              systematic N(0, 1e-06) [raw N(0, 5e-05)]      0          0 sr            0.0%  +0.01
+  R2_TILT              systematic N(0, 1e-06) [raw N(0, 5e-05)]      0          0 sr            0.0%  +0.00
+  R3_TILT              systematic N(0, 1e-06) [raw N(0, 5e-05)]      0          0 sr            0.0%  -0.00
+  C0_DX                systematic N(0, 1e-06) [raw N(0, 1e-05)]      0          0 sr            0.0%  +0.01
+  C0_DZ                systematic N(0, 1e-06) [raw N(0, 1e-05)]      0          0 sr            0.0%  -0.01
+  FFM_DX               systematic N(0, 1e-06) [raw N(0, 1e-05)]      0          0 sr            0.0%  -0.00
+

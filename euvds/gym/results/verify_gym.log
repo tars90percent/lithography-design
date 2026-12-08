@@ -1,0 +1,71 @@
+plant: physics (design rules of the knowledge base)
+  ok   plasma shift is magnified by M_SC at the intermediate focus          14.204 x
+  ok   axial shift of the intermediate focus is silent in the beam channels max 0.0e+00, ifx 1.000e-04 m
+  ok   condenser tilt and vertical focus shift have the same beam signature max rel. diff 1.3e-08, L = 1.050 m
+  ok   lateral channel of the first mirror is zero for every fault          max 3.3e-17 m
+  ok   reticle tilt is silent in the beam channels                          max 2.8e-17, incidence -300.0 urad
+  ok   accepted solid angle equals collector times acceptance fraction      3.1407 sr x 0.6023 = 1.8915 sr
+  ok   sensitivities of the accepted solid angle                            C0 distance -3.51, C0 radius +18.4, collector radius -31.0 (collector -22.3) sr/m
+  ok   Rayleigh depth of focus                                              62.0 nm, budget limit 20 nm
+  ok   expansion about the reticle end equals a condenser tilt              15 ppm = 10.0001 urad (max rel. diff 2.9e-05); about the focus = a reticle shift (1.4e-07)
+  ok   expansion about the vessel centre (the model's own) = tilt + spot shift tilt 0.2278 g, shift 0.5130 g
+plant: noise and signatures
+  ok   a reading after the fault minus one before has the difference noise  std 0.93..1.07, mean -0.07..+0.06
+  ok   signatures are first order at the smallest magnitude                 max rel. error 1.4% (C0_DR)
+  ok   30 fault classes, 18 on the mirrors, 25 in the engineer's nominal model 30 / 18 / 25
+  ok   fault magnitudes stay inside their class, one-sided classes keep their sign COL_R is one-sided (loss of light)
+  ok   every fault class is separable from every other at its smallest magnitude weakest 2.10 sigma (IL4_DX / SENSOR_LAT4), 5.12 sigma at typical magnitudes
+plant: scoring
+  ok   no fault: an empty answer scores 1, any answer 0                     1.0 / 0.0
+  ok   right class and magnitude 1.0, half the magnitude 0.7, another mirror 0.0 1.000 / 0.700 / 0.000
+  ok   an equivalent repair gets most of the outcome but not the root cause outcome 0.828, root 0.0, reward 0.497
+  ok   a sensor bias is repaired by recalibration                           1.000
+  ok   a collector fault is repaired by replacement                         1.000
+tasks: determinism, bounds, no leaks
+  ok   diagnose/component: same seed, same episode and reward; another seed, another episode reward 0.0000 / 0.0000
+  ok   experiment/subsystem: same seed, same episode and reward; another seed, another episode reward 0.0179 / 0.0179
+  ok   diagnose/machine: same seed, same episode and reward; another seed, another episode reward 0.0000 / 0.0000
+  ok   budget/subsystem: same seed, same episode and reward; another seed, another episode reward -1.0513 / -1.0513
+  ok   budget/machine: same seed, same episode and reward; another seed, another episode reward -1.1900 / -1.1900
+  ok   production/machine: same seed, same episode and reward; another seed, another episode reward -1.9044 / -1.9044
+  ok   review/component: same seed, same episode and reward; another seed, another episode reward -1.0000 / -1.0000
+  ok   review/machine: same seed, same episode and reward; another seed, another episode reward -0.6667 / -0.6667
+  ok   diagnosis: the reward lies in [0, 1]                                 0.000 .. 1.000
+  ok   experiment: the reward lies in [-0.24, 1] and at most three scans are bought -0.240 .. 1.000, 3 scans
+  ok   budget/subsystem: the reward lies in [-1.73, 1]                      -1.052 .. -1.051
+  ok   budget/machine: the reward lies in [-2.17, 1]                        -1.207 .. -1.183
+  ok   production: the observation carries no hidden state                  keys ['act', 'angle', 'dose', 'horizon', 'n', 'power', 'spec', 'spot', 'step']
+  ok   production: a step without action costs nothing                      mean 0.562
+  ok   production: maintenance resets the power and the collector for 2.0   power 1.00, collector drift <= 0.40 mm
+  ok   review/component: the reward lies in [-1, 1]                         -1.000 .. 1.000
+  ok   review/machine: the reward lies in [-1, 1]                           -0.667 .. 1.000
+  ok   diagnosis: the observation carries no hidden state                   keys ['baseline', 'classes', 'level', 'reading', 'sigma']
+  ok   experiment: a scan is paid for and shows in the next observation     8 channels, cost 1.0
+  ok   budget: seed 0 uses the tolerances of the delivered budget files, nothing calibrated worst raw margin -32.44
+  ok   the delivered budgets (after the factory calibration) fail three requirements REQ-FOCUS-3SIGMA, REQ-ILL-SPOT, REQ-OVL-3SIGMA
+budget: surrogate against the engine's Monte Carlo, oracle and greedy
+  ok   budget/subsystem: the surrogate agrees with the engine's Monte Carlo max rel. diff 0.23% over 4 requirements, oracle set and raw priors
+  ok   budget/subsystem: oracle >= greedy >= raw priors                     0.695 / 0.695 / -0.617, CAL_TILT, CAL_POS, CAL_IF, CAL_PLASMA, TIGHT_PLASMA (cost 18)
+  ok   budget/machine: the surrogate agrees with the engine's Monte Carlo   max rel. diff 0.45% over 6 requirements, oracle set and raw priors
+  ok   budget/machine: oracle >= greedy >= raw priors                       0.526 / 0.515 / -0.591, CAL_TILT, CAL_POS, CAL_IF, CAL_PLASMA, TIGHT_PLASMA, TIGHT_WAFER_ALIGN, TIGHT_RET_STAGE, TIGHT_WAFER_FLAT (cost 26)
+review: the generator plants exactly one defect per document
+  ok   review/component: the checklist finds exactly the planted defect in every document 40 documents, 7 kinds, score 1.0
+  ok   review/machine: the checklist finds exactly the planted defect in every document 120 documents, 8 kinds, score 1.0
+  ok   all eight defect kinds are generated                                 CALIBRATION, CLAIM, CORRELATION, DUPLICATE, LIMIT, LINK, PRIOR_UNIT, SENSITIVITY
+  ok   a document renders as text with one line per row                     11 lines
+knowledge base: links
+  ok   every fault class is linked to a knowledge entry                     30 classes
+  ok   every related id of the fault library exists in the knowledge base   []
+  ok   every rule that names verify_gym.py is checked here                  10 rules
+  ok   every module a knowledge entry is used by exists                     budget:focus, budget:optical_path, budget:overlay, gym:plant, gym:production
+results: gym/results/results.json
+  ok   diagnose/component: learner > random, oracle >= learner              random 0.085, greedy 0.995, learner 0.995, oracle 1.000
+  ok   experiment/subsystem: learner > random, oracle >= learner            random -0.046, greedy 0.530, learner 0.821, oracle 1.000
+  ok   diagnose/machine: learner > random, oracle >= learner                random 0.048, greedy 0.695, learner 0.987, oracle 1.000
+  ok   budget/subsystem: learner > random, oracle >= learner                random -0.857, greedy 0.688, learner 0.688, oracle 0.700
+  ok   budget/machine: learner > random, oracle >= learner                  random -0.940, greedy 0.478, learner 0.478, oracle 0.488
+  ok   production/machine: learner > random, oracle >= learner              random -1.80, greedy 11.35, learner 36.83, oracle 37.44
+  ok   review/component: learner > random, oracle >= learner                random -0.572, greedy 1.000, learner 0.960, oracle 1.000
+  ok   review/machine: learner > random, oracle >= learner                  random -0.718, greedy 1.000, learner 0.953, oracle 1.000
+0 check(s) failed
+exit 0

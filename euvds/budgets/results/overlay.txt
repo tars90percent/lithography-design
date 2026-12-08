@@ -1,0 +1,37 @@
+============================================================================================================
+overlay  -  Overlay at the wafer (structure budget, illustrative priors)
+============================================================================================================
+Linear budget: every contributor is an error at the wafer, or at the reticle reduced by the 4x magnification, with an explicit sensitivity.  The structure is the point: the classes (random, systematic, drift), the sensitivities that follow from the geometry (4x reduction, the 6 degree reticle tilt, telecentricity times defocus), and the link to the illumination angle computed by the optical_path budget.
+
+PRIORS: All contributor values are illustrative priors, not ASML data, and the total is not a prediction.  The requirement is the 0.9 nm matched-machine overlay reported for the NXE:3800E by a secondary source citing ASML's 2024 annual report; it was not re-verified on asml.com in this session.  Matched-machine overlay is a tool-to-tool figure and is therefore a conservative limit for a single-machine budget.
+
+
+samples 20000, seed 7, contributors 15
+
+Overlay
+-------
+  overlay error at the wafer
+      nominal 0 nm
+      linear : shift 0, sigma 0.341 nm (3sigma 1.023 nm)
+      by class (linear): drift 0.100, random 0.218, systematic 0.242
+      MC     : mean 0.00104, sigma 0.340, 5-95% [-0.664, 0.664] nm (3sigma 1.020 nm)
+      REQ-OVL-3SIGMA: 3sigma <= 0.900 nm -> FAIL (linear 3sigma 1.023, MC 3sigma 1.020)
+
+contributors to overlay error at the wafer (linearised share of variance)
+  id                   class      prior in the budget                sens.      s*sigma        share   mc r
+  RET_XY_POS           random     N(0, 6e-10)                        0.250      0.150 nm       19.4%  +0.44
+  WAFER_ALIGN          systematic N(0, 1.5e-10)                      1.000      0.150 nm       19.4%  +0.44
+  LENS_DISTORTION      systematic N(0, 1.3e-10)                      1.000      0.130 nm       14.5%  +0.39
+  WST_XY_POS           random     N(0, 1.2e-10)                      1.000      0.120 nm       12.4%  +0.35
+  RET_ALIGN            systematic N(0, 4e-10)                        0.250      0.100 nm        8.6%  +0.29
+  STAGE_SERVO_BROADBAN random     N(0, 9e-11)                        1.000      0.090 nm        7.0%  +0.26
+  ALIGN_MARK_ASYMMETRY systematic N(0, 8e-11)                        1.000      0.080 nm        5.5%  +0.23
+  LENS_HEATING_DRIFT   drift      N(0, 8e-11)                        1.000      0.080 nm        5.5%  +0.23
+  METRO_FRAME_DRIFT    drift      N(0, 6e-11)                        1.000      0.060 nm        3.1%  +0.17
+  RET_Z_POS            random     N(0, 2e-09)                        0.026      0.052 nm        2.3%  +0.15
+  RETICLE_FLATNESS     systematic N(0, 2e-09)                        0.026      0.052 nm        2.3%  +0.14
+  LENS_TELECENTRICITY  systematic N(0, 5e-05)                        3e-08      0.0015 nm       0.0%  +0.00
+  WAFER_FLATNESS       random     N(0, 5e-09)                        5e-05      0.00025 nm      0.0%  +0.00
+  WST_Z_POS            random     N(0, 5e-10)                        5e-05      2.5e-05 nm      0.0%  +0.00
+  ILL_TELECENTRICITY   systematic N(0, 6.58962e-06)                  7.5e-10    4.94e-06 nm     0.0%  +0.00
+

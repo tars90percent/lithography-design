@@ -1,0 +1,538 @@
+{
+ "budget": "overlay",
+ "contributors": [
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=1.2e-10)",
+   "group": null,
+   "id": "WST_XY_POS",
+   "kind": "random",
+   "nominal": 0.0,
+   "note": "wafer stage x/y positioning, field to field (servo and encoder error)",
+   "objects": [
+    "WS_Exposure_ShortStroke",
+    "WS_Exposure_MirrorBlock",
+    "WS_Interferometer_1"
+   ],
+   "param": "WST_XY_POS",
+   "prior": "normal(mu=0, sigma=1.2e-10)",
+   "subsystem": "Wafer stage",
+   "units": "m"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=5e-10)",
+   "group": null,
+   "id": "WST_Z_POS",
+   "kind": "random",
+   "nominal": 0.0,
+   "note": "wafer height error times the image-side telecentricity error (5e-5 rad)",
+   "objects": [
+    "WS_Exposure_ShortStroke",
+    "WS_LevelSensor"
+   ],
+   "param": "WST_Z_POS",
+   "prior": "normal(mu=0, sigma=5e-10)",
+   "subsystem": "Wafer stage",
+   "units": "m"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=6e-10)",
+   "group": null,
+   "id": "RET_XY_POS",
+   "kind": "random",
+   "nominal": 0.0,
+   "note": "reticle stage positioning at the reticle, divided by the 4x magnification",
+   "objects": [
+    "RS_ShortStrokeStage",
+    "RS_PositionSensor"
+   ],
+   "param": "RET_XY_POS",
+   "prior": "normal(mu=0, sigma=6e-10)",
+   "subsystem": "Reticle stage",
+   "units": "m"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=2e-09)",
+   "group": null,
+   "id": "RET_Z_POS",
+   "kind": "random",
+   "nominal": 0.0,
+   "note": "reticle height error; the 6 degree tilt turns it into a lateral shift of sin(6 deg)/4 = 0.0261",
+   "objects": [
+    "RS_ShortStrokeStage"
+   ],
+   "param": "RET_Z_POS",
+   "prior": "normal(mu=0, sigma=2e-09)",
+   "subsystem": "Reticle stage",
+   "units": "m"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=1.5e-10)",
+   "group": null,
+   "id": "WAFER_ALIGN",
+   "kind": "systematic",
+   "nominal": 0.0,
+   "note": "wafer alignment measurement, per wafer",
+   "objects": [
+    "WS_AlignmentSensor"
+   ],
+   "param": "WAFER_ALIGN",
+   "prior": "normal(mu=0, sigma=1.5e-10)",
+   "subsystem": "Wafer stage",
+   "units": "m"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=4e-10)",
+   "group": null,
+   "id": "RET_ALIGN",
+   "kind": "systematic",
+   "nominal": 0.0,
+   "note": "reticle alignment at the reticle, divided by 4",
+   "objects": [
+    "RS_PositionSensor",
+    "POB_Sensor_1"
+   ],
+   "param": "RET_ALIGN",
+   "prior": "normal(mu=0, sigma=4e-10)",
+   "subsystem": "Reticle stage",
+   "units": "m"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=1.3e-10)",
+   "group": null,
+   "id": "LENS_DISTORTION",
+   "kind": "systematic",
+   "nominal": 0.0,
+   "note": "residual distortion and magnification error of the projection optics, field dependent",
+   "objects": [
+    "POB_M1",
+    "POB_M2",
+    "POB_M3",
+    "POB_M4",
+    "POB_M5",
+    "POB_M6"
+   ],
+   "param": "LENS_DISTORTION",
+   "prior": "normal(mu=0, sigma=1.3e-10)",
+   "subsystem": "Projection optics box",
+   "units": "m"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=5e-05)",
+   "group": null,
+   "id": "LENS_TELECENTRICITY",
+   "kind": "systematic",
+   "nominal": 0.0,
+   "note": "image-side telecentricity error times a wafer defocus of 30 nm",
+   "objects": [
+    "POB_M6",
+    "POB_MirrorBlock"
+   ],
+   "param": "LENS_TELECENTRICITY",
+   "prior": "normal(mu=0, sigma=5e-05)",
+   "subsystem": "Projection optics box",
+   "units": "rad"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=2e-09)",
+   "group": null,
+   "id": "RETICLE_FLATNESS",
+   "kind": "systematic",
+   "nominal": 0.0,
+   "note": "reticle flatness residual after chucking and height mapping, times sin(6 deg)/4",
+   "objects": [
+    "RS_Reticle",
+    "RS_ElectrostaticChuck"
+   ],
+   "param": "RETICLE_FLATNESS",
+   "prior": "normal(mu=0, sigma=2e-09)",
+   "subsystem": "Reticle stage",
+   "units": "m"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=5e-09)",
+   "group": null,
+   "id": "WAFER_FLATNESS",
+   "kind": "random",
+   "nominal": 0.0,
+   "note": "local wafer height residual after levelling, times the image-side telecentricity error",
+   "objects": [
+    "WS_Exposure_Wafer",
+    "WS_Exposure_Chuck"
+   ],
+   "param": "WAFER_FLATNESS",
+   "prior": "normal(mu=0, sigma=5e-09)",
+   "subsystem": "Wafer stage",
+   "units": "m"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=9e-11)",
+   "group": null,
+   "id": "STAGE_SERVO_BROADBAND",
+   "kind": "random",
+   "nominal": 0.0,
+   "note": "broadband stage vibration during the scan",
+   "objects": [
+    "WS_Exposure_ShortStroke",
+    "WS_Exposure_LongStrokeCarrier"
+   ],
+   "param": "STAGE_SERVO_BROADBAND",
+   "prior": "normal(mu=0, sigma=9e-11)",
+   "subsystem": "Wafer stage",
+   "units": "m"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=8e-11)",
+   "group": null,
+   "id": "ALIGN_MARK_ASYMMETRY",
+   "kind": "systematic",
+   "nominal": 0.0,
+   "note": "alignment mark asymmetry and process dependence of the mark position",
+   "objects": [
+    "WS_AlignmentSensor"
+   ],
+   "param": "ALIGN_MARK_ASYMMETRY",
+   "prior": "normal(mu=0, sigma=8e-11)",
+   "subsystem": "Wafer stage",
+   "units": "m"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=8e-11)",
+   "group": null,
+   "id": "LENS_HEATING_DRIFT",
+   "kind": "drift",
+   "nominal": 0.0,
+   "note": "mirror heating and cooling between alignment and exposure",
+   "objects": [
+    "POB_M1",
+    "POB_MirrorBlock"
+   ],
+   "param": "LENS_HEATING_DRIFT",
+   "prior": "normal(mu=0, sigma=8e-11)",
+   "subsystem": "Projection optics box",
+   "units": "m"
+  },
+  {
+   "basis": "illustrative prior - not ASML data",
+   "calibratable": false,
+   "confidence": "illustrative",
+   "effective": "normal(mu=0, sigma=6e-11)",
+   "group": null,
+   "id": "METRO_FRAME_DRIFT",
+   "kind": "drift",
+   "nominal": 0.0,
+   "note": "drift of the metrology frame that carries the projection optics and the stages",
+   "objects": [
+    "FR_MetrologyFrame"
+   ],
+   "param": "METRO_FRAME_DRIFT",
+   "prior": "normal(mu=0, sigma=6e-11)",
+   "subsystem": "Frames",
+   "units": "m"
+  },
+  {
+   "basis": "optical_path budget (budget_results/optical_path.json)",
+   "calibratable": false,
+   "confidence": "hypothetical",
+   "effective": "normal(mu=0, sigma=6.58962e-06)",
+   "group": null,
+   "id": "ILL_TELECENTRICITY",
+   "kind": "systematic",
+   "nominal": 0.0,
+   "note": "illumination angle error from the optical_path budget, times a reticle height residual of 3 nm, divided by 4",
+   "objects": [
+    "IL_Relay_R3",
+    "RS_Reticle"
+   ],
+   "param": "ILL_TELECENTRICITY",
+   "prior": "normal(mu=0, sigma=6.58962e-06)",
+   "subsystem": "Illuminator",
+   "units": "rad"
+  }
+ ],
+ "metrics": {
+  "overlay": {
+   "corr": {
+    "ALIGN_MARK_ASYMMETRY": 0.2298580422047542,
+    "ILL_TELECENTRICITY": 0.0034155704562472307,
+    "LENS_DISTORTION": 0.3937130340678534,
+    "LENS_HEATING_DRIFT": 0.2320406423034352,
+    "LENS_TELECENTRICITY": 0.002293485602266094,
+    "METRO_FRAME_DRIFT": 0.17400406121215511,
+    "RETICLE_FLATNESS": 0.14188187783632622,
+    "RET_ALIGN": 0.2912787072620563,
+    "RET_XY_POS": 0.4381478568276633,
+    "RET_Z_POS": 0.1524027300817048,
+    "STAGE_SERVO_BROADBAND": 0.26244024445741965,
+    "WAFER_ALIGN": 0.44208028848505193,
+    "WAFER_FLATNESS": 0.0022765711292195654,
+    "WST_XY_POS": 0.35005303684235917,
+    "WST_Z_POS": 0.0021092188276075415
+   },
+   "dev_mean": 1.0394980925097154e-12,
+   "dev_p95": 6.639919031540896e-10,
+   "dev_sigma": 3.40161682304578e-10,
+   "linear": {
+    "classes": {
+     "drift": 1e-10,
+     "random": 2.1846030102744068e-10,
+     "systematic": 2.419237277003343e-10
+    },
+    "mean": 0.0,
+    "nominal": 0.0,
+    "shift": 0.0,
+    "sigma": 3.409574653082485e-10
+   },
+   "max": 1.3077881550823194e-09,
+   "mean": 1.0394980925097154e-12,
+   "min": -1.3014001979045399e-09,
+   "nominal": 0.0,
+   "p025": -6.640103289062555e-10,
+   "p50": 3.7384440443471405e-12,
+   "p975": 6.63620130762655e-10,
+   "sigma": 3.40161682304578e-10
+  }
+ },
+ "prior_status": "All contributor values are illustrative priors, not ASML data, and the total is not a prediction.  The requirement is the 0.9 nm matched-machine overlay reported for the NXE:3800E by a secondary source citing ASML's 2024 annual report; it was not re-verified on asml.com in this session.  Matched-machine overlay is a tool-to-tool figure and is therefore a conservative limit for a single-machine budget.\n",
+ "ranking": {
+  "overlay": [
+   {
+    "corr": 0.4381478568276633,
+    "dist": "normal(mu=0, sigma=6e-10)",
+    "group": null,
+    "id": "RET_XY_POS",
+    "kind": "random",
+    "param": "RET_XY_POS",
+    "raw": "",
+    "s": 0.25,
+    "s_sigma": 1.5e-10,
+    "share": 0.1935450686946884
+   },
+   {
+    "corr": 0.44208028848505193,
+    "dist": "normal(mu=0, sigma=1.5e-10)",
+    "group": null,
+    "id": "WAFER_ALIGN",
+    "kind": "systematic",
+    "param": "WAFER_ALIGN",
+    "raw": "",
+    "s": 1.0,
+    "s_sigma": 1.5e-10,
+    "share": 0.1935450686946884
+   },
+   {
+    "corr": 0.3937130340678534,
+    "dist": "normal(mu=0, sigma=1.3e-10)",
+    "group": null,
+    "id": "LENS_DISTORTION",
+    "kind": "systematic",
+    "param": "LENS_DISTORTION",
+    "raw": "",
+    "s": 1.0,
+    "s_sigma": 1.3e-10,
+    "share": 0.1453738515973437
+   },
+   {
+    "corr": 0.35005303684235917,
+    "dist": "normal(mu=0, sigma=1.2e-10)",
+    "group": null,
+    "id": "WST_XY_POS",
+    "kind": "random",
+    "param": "WST_XY_POS",
+    "raw": "",
+    "s": 1.0,
+    "s_sigma": 1.2e-10,
+    "share": 0.12386884396460057
+   },
+   {
+    "corr": 0.2912787072620563,
+    "dist": "normal(mu=0, sigma=4e-10)",
+    "group": null,
+    "id": "RET_ALIGN",
+    "kind": "systematic",
+    "param": "RET_ALIGN",
+    "raw": "",
+    "s": 0.25,
+    "s_sigma": 1e-10,
+    "share": 0.08602003053097262
+   },
+   {
+    "corr": 0.26244024445741965,
+    "dist": "normal(mu=0, sigma=9e-11)",
+    "group": null,
+    "id": "STAGE_SERVO_BROADBAND",
+    "kind": "random",
+    "param": "STAGE_SERVO_BROADBAND",
+    "raw": "",
+    "s": 1.0,
+    "s_sigma": 9e-11,
+    "share": 0.06967622473008782
+   },
+   {
+    "corr": 0.2298580422047542,
+    "dist": "normal(mu=0, sigma=8e-11)",
+    "group": null,
+    "id": "ALIGN_MARK_ASYMMETRY",
+    "kind": "systematic",
+    "param": "ALIGN_MARK_ASYMMETRY",
+    "raw": "",
+    "s": 1.0,
+    "s_sigma": 8e-11,
+    "share": 0.055052819539822474
+   },
+   {
+    "corr": 0.2320406423034352,
+    "dist": "normal(mu=0, sigma=8e-11)",
+    "group": null,
+    "id": "LENS_HEATING_DRIFT",
+    "kind": "drift",
+    "param": "LENS_HEATING_DRIFT",
+    "raw": "",
+    "s": 1.0,
+    "s_sigma": 8e-11,
+    "share": 0.055052819539822474
+   },
+   {
+    "corr": 0.17400406121215511,
+    "dist": "normal(mu=0, sigma=6e-11)",
+    "group": null,
+    "id": "METRO_FRAME_DRIFT",
+    "kind": "drift",
+    "param": "METRO_FRAME_DRIFT",
+    "raw": "",
+    "s": 1.0,
+    "s_sigma": 6e-11,
+    "share": 0.030967210991150143
+   },
+   {
+    "corr": 0.1524027300817048,
+    "dist": "normal(mu=0, sigma=2e-09)",
+    "group": null,
+    "id": "RET_Z_POS",
+    "kind": "random",
+    "param": "RET_Z_POS",
+    "raw": "",
+    "s": 0.0261,
+    "s_sigma": 5.2200000000000005e-11,
+    "share": 0.02343908199920155
+   },
+   {
+    "corr": 0.14188187783632622,
+    "dist": "normal(mu=0, sigma=2e-09)",
+    "group": null,
+    "id": "RETICLE_FLATNESS",
+    "kind": "systematic",
+    "param": "RETICLE_FLATNESS",
+    "raw": "",
+    "s": 0.0261,
+    "s_sigma": 5.2200000000000005e-11,
+    "share": 0.02343908199920155
+   },
+   {
+    "corr": 0.002293485602266094,
+    "dist": "normal(mu=0, sigma=5e-05)",
+    "group": null,
+    "id": "LENS_TELECENTRICITY",
+    "kind": "systematic",
+    "param": "LENS_TELECENTRICITY",
+    "raw": "",
+    "s": 3e-08,
+    "s_sigma": 1.4999999999999999e-12,
+    "share": 1.9354506869468836e-05
+   },
+   {
+    "corr": 0.0022765711292195654,
+    "dist": "normal(mu=0, sigma=5e-09)",
+    "group": null,
+    "id": "WAFER_FLATNESS",
+    "kind": "random",
+    "param": "WAFER_FLATNESS",
+    "raw": "",
+    "s": 5e-05,
+    "s_sigma": 2.5e-13,
+    "share": 5.376251908185788e-07
+   },
+   {
+    "corr": 0.0021092188276075415,
+    "dist": "normal(mu=0, sigma=5e-10)",
+    "group": null,
+    "id": "WST_Z_POS",
+    "kind": "random",
+    "param": "WST_Z_POS",
+    "raw": "",
+    "s": 5e-05,
+    "s_sigma": 2.5000000000000004e-14,
+    "share": 5.376251908185791e-09
+   },
+   {
+    "corr": 0.0034155704562472307,
+    "dist": "normal(mu=0, sigma=6.58962e-06)",
+    "group": null,
+    "id": "ILL_TELECENTRICITY",
+    "kind": "systematic",
+    "param": "ILL_TELECENTRICITY",
+    "raw": "",
+    "s": 7.5e-10,
+    "s_sigma": 4.942214380224164e-15,
+    "share": 2.1010807916814824e-10
+   }
+  ]
+ },
+ "references": [],
+ "requirements": [
+  {
+   "id": "REQ-OVL-3SIGMA",
+   "level": null,
+   "limit": 3e-10,
+   "linear_value": 3.409574653082485e-10,
+   "mc_value": 3.40161682304578e-10,
+   "metric": "overlay",
+   "note": "the limit is the published 3-sigma figure divided by three",
+   "pass_linear": false,
+   "pass_mc": false,
+   "source": "0.9 nm / 3, NXE:3800E matched-machine overlay (secondary source)",
+   "stat": "rms"
+  }
+ ],
+ "samples": 20000,
+ "seed": 7,
+ "title": "Overlay at the wafer (structure budget, illustrative priors)"
+}
