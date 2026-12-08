@@ -1,0 +1,404 @@
+{
+ "drafts": {
+  "coatings": {
+   "entries": 248,
+   "file": "coatings.yaml",
+   "kept": 248,
+   "kinds": {
+    "component": 24,
+    "design_rule": 8,
+    "equation": 18,
+    "failure_mode": 26,
+    "parameter": 123,
+    "process": 39,
+    "requirement": 10
+   },
+   "sha256": "c507c817526bc6b728bfce71c1b4a666d1d6171e5b7241072a37891570555e50"
+  },
+  "computational_lithography": {
+   "entries": 338,
+   "file": "computational_lithography.yaml",
+   "kept": 337,
+   "kinds": {
+    "component": 33,
+    "design_rule": 34,
+    "equation": 21,
+    "failure_mode": 47,
+    "parameter": 85,
+    "process": 79,
+    "requirement": 38
+   },
+   "sha256": "978da49392f85a97c0b0e67a8076031aa25d6ff67fd7ca4fd3d1ab530890479d"
+  },
+  "contamination_control": {
+   "entries": 330,
+   "file": "contamination_control.yaml",
+   "kept": 329,
+   "kinds": {
+    "component": 60,
+    "design_rule": 51,
+    "equation": 18,
+    "failure_mode": 68,
+    "parameter": 71,
+    "process": 31,
+    "requirement": 30
+   },
+   "sha256": "a97f2638a57b42bf8c4bb8b70f88d0678895d9f48a68347c8ac273e86e849586"
+  },
+  "control_methods": {
+   "entries": 330,
+   "file": "control_methods.yaml",
+   "kept": 327,
+   "kinds": {
+    "component": 47,
+    "design_rule": 47,
+    "equation": 31,
+    "failure_mode": 36,
+    "parameter": 101,
+    "process": 46,
+    "requirement": 19
+   },
+   "sha256": "fe8254847d0961c85c8c885fafedcce8a371230815b1dee5d6c1eb7c074aff85"
+  },
+  "electronics_power_hardware": {
+   "entries": 343,
+   "file": "electronics_power_hardware.yaml",
+   "kept": 342,
+   "kinds": {
+    "component": 37,
+    "design_rule": 37,
+    "equation": 31,
+    "failure_mode": 48,
+    "parameter": 103,
+    "process": 56,
+    "requirement": 30
+   },
+   "sha256": "6b2369d5f761bb6d44f298e3772170c2a5df328eb44f20081449ef1d5b089bad"
+  },
+  "factory_integration": {
+   "entries": 286,
+   "file": "factory_integration.yaml",
+   "kept": 285,
+   "kinds": {
+    "component": 34,
+    "design_rule": 30,
+    "equation": 10,
+    "failure_mode": 44,
+    "parameter": 65,
+    "process": 53,
+    "requirement": 49
+   },
+   "sha256": "4fd1c6a90f6d3f9833c945a25c15776e2c6ce188b6603c78acdc7a5a8d512e96"
+  },
+  "illuminator": {
+   "entries": 240,
+   "file": "illuminator.yaml",
+   "kept": 240,
+   "kinds": {
+    "component": 57,
+    "design_rule": 13,
+    "equation": 8,
+    "failure_mode": 21,
+    "parameter": 93,
+    "process": 35,
+    "requirement": 13
+   },
+   "sha256": "9705483d49b9e801301ddf4d560cccf11c6ca30460fa4d8da2aa86ebed872011"
+  },
+  "lifecycle_engineering": {
+   "entries": 233,
+   "file": "lifecycle_engineering.yaml",
+   "kept": 233,
+   "kinds": {
+    "component": 36,
+    "design_rule": 9,
+    "equation": 12,
+    "failure_mode": 28,
+    "parameter": 83,
+    "process": 50,
+    "requirement": 15
+   },
+   "sha256": "efd12f7f8d2cc488ae689e7b1e8c0f46cab4519689d92dc9da6dd9faf5cdbed0"
+  },
+  "manufacturing_ait": {
+   "entries": 279,
+   "file": "manufacturing_ait.yaml",
+   "kept": 279,
+   "kinds": {
+    "component": 45,
+    "design_rule": 34,
+    "equation": 11,
+    "failure_mode": 34,
+    "parameter": 77,
+    "process": 59,
+    "requirement": 19
+   },
+   "sha256": "6c1a173e46309ad35eef0ef79628e1abd54f153424f1d13498891bd91faf2725"
+  },
+  "metrology_control": {
+   "entries": 235,
+   "file": "metrology_control.yaml",
+   "kept": 233,
+   "kinds": {
+    "component": 41,
+    "design_rule": 11,
+    "equation": 13,
+    "failure_mode": 22,
+    "parameter": 83,
+    "process": 51,
+    "requirement": 12
+   },
+   "sha256": "a6ee8b6fda30dfebd5f25f705c8e2e4969299df252972c9e77083b636ab22e68"
+  },
+  "precision_mechatronics": {
+   "entries": 330,
+   "file": "precision_mechatronics.yaml",
+   "kept": 330,
+   "kinds": {
+    "component": 43,
+    "design_rule": 37,
+    "equation": 21,
+    "failure_mode": 35,
+    "parameter": 128,
+    "process": 48,
+    "requirement": 18
+   },
+   "sha256": "29b3582aa2f6938fc6cfa3fb8afaaf86692995e7d08ce1ebd7827043c92e764d"
+  },
+  "process_performance": {
+   "entries": 234,
+   "file": "process_performance.yaml",
+   "kept": 234,
+   "kinds": {
+    "component": 30,
+    "design_rule": 9,
+    "equation": 15,
+    "failure_mode": 30,
+    "parameter": 108,
+    "process": 26,
+    "requirement": 16
+   },
+   "sha256": "de7427b1b3c6c701674e5a9c4e345f8d9663e13d08b54cf7a993124a5f080420"
+  },
+  "projection_optics": {
+   "entries": 249,
+   "file": "projection_optics.yaml",
+   "kept": 249,
+   "kinds": {
+    "component": 41,
+    "design_rule": 12,
+    "equation": 17,
+    "failure_mode": 26,
+    "parameter": 103,
+    "process": 38,
+    "requirement": 12
+   },
+   "sha256": "aaea2270c89f99f3b63bf86fe7f4789c932df443164349ad9d67b45fc0946685"
+  },
+  "reliability_service": {
+   "entries": 323,
+   "file": "reliability_service.yaml",
+   "kept": 323,
+   "kinds": {
+    "component": 54,
+    "design_rule": 40,
+    "equation": 6,
+    "failure_mode": 63,
+    "parameter": 54,
+    "process": 79,
+    "requirement": 27
+   },
+   "sha256": "5be44847f9e9be73d94e418da52046dd1ecc8b164f83c16517b0e1dd0903c3cf"
+  },
+  "resist_materials": {
+   "entries": 317,
+   "file": "resist_materials.yaml",
+   "kept": 315,
+   "kinds": {
+    "component": 42,
+    "design_rule": 39,
+    "equation": 17,
+    "failure_mode": 39,
+    "parameter": 111,
+    "process": 45,
+    "requirement": 22
+   },
+   "sha256": "4c659ded121edc59156f660274e2a1ba3dd026c97a8149655b6543a047fa0301"
+  },
+  "reticle_pellicle": {
+   "entries": 231,
+   "file": "reticle_pellicle.yaml",
+   "kept": 230,
+   "kinds": {
+    "component": 40,
+    "design_rule": 8,
+    "equation": 10,
+    "failure_mode": 27,
+    "parameter": 100,
+    "process": 33,
+    "requirement": 12
+   },
+   "sha256": "699e041321f2f0fdc94cdf59837f02d1057549f00e5101435494bf2b38005f9c"
+  },
+  "scanner_software_data": {
+   "entries": 303,
+   "file": "scanner_software_data.yaml",
+   "kept": 253,
+   "kinds": {
+    "component": 3,
+    "design_rule": 54,
+    "equation": 18,
+    "failure_mode": 41,
+    "parameter": 35,
+    "process": 65,
+    "requirement": 37
+   },
+   "sha256": "b255a0bee9f620fefbd076fa872e085e55980f0817f8334121d8691738b73eb2"
+  },
+  "site_lifecycle": {
+   "entries": 321,
+   "file": "site_lifecycle.yaml",
+   "kept": 321,
+   "kinds": {
+    "component": 42,
+    "design_rule": 35,
+    "equation": 19,
+    "failure_mode": 48,
+    "parameter": 67,
+    "process": 82,
+    "requirement": 28
+   },
+   "sha256": "ad61b0216959def163f2f33b01036c13c4152e4a63c517d53bf5fdf148c805ae"
+  },
+  "source_laser_facilities": {
+   "entries": 202,
+   "file": "source_laser_facilities.yaml",
+   "kept": 202,
+   "kinds": {
+    "component": 33,
+    "design_rule": 9,
+    "equation": 10,
+    "failure_mode": 27,
+    "parameter": 83,
+    "process": 27,
+    "requirement": 13
+   },
+   "sha256": "440b6ea43ed9c61e1cb3f276eff08c05bffbf744deb5b15d201279c991e8837f"
+  },
+  "source_plasma": {
+   "entries": 256,
+   "file": "source_plasma.yaml",
+   "kept": 255,
+   "kinds": {
+    "component": 47,
+    "design_rule": 10,
+    "equation": 13,
+    "failure_mode": 26,
+    "parameter": 111,
+    "process": 36,
+    "requirement": 12
+   },
+   "sha256": "f690e1e0a21eeb04e96ee6ed41ae130d76a1dbadc9191c43b2f54479b08ff613"
+  },
+  "system_architecture": {
+   "entries": 84,
+   "file": "system_architecture.yaml",
+   "kept": 81,
+   "kinds": {
+    "equation": 9,
+    "parameter": 72
+   },
+   "sha256": "b653bef7d0fdf41c6e2d1039352a1487a3e2845a5c413ec3f1c6c075cce60069"
+  },
+  "system_architecture_2": {
+   "entries": 330,
+   "file": "system_architecture.yaml",
+   "kept": 243,
+   "kinds": {
+    "component": 43,
+    "design_rule": 35,
+    "equation": 16,
+    "failure_mode": 48,
+    "parameter": 10,
+    "process": 63,
+    "requirement": 28
+   },
+   "sha256": "9b19e763e55045092c7f088d48fd25a1f1820cdc3c5ed7dbd0b3130e04a7517a"
+  },
+  "systems_engineering_safety": {
+   "entries": 322,
+   "file": "systems_engineering_safety.yaml",
+   "kept": 321,
+   "kinds": {
+    "component": 31,
+    "design_rule": 32,
+    "equation": 17,
+    "failure_mode": 52,
+    "parameter": 86,
+    "process": 55,
+    "requirement": 48
+   },
+   "sha256": "b51131f4b6e6d3b768c9ebc11cade510c6dfe5de236bd76c5600ae6c133919a6"
+  },
+  "thermal_engineering": {
+   "entries": 330,
+   "file": "thermal_engineering.yaml",
+   "kept": 329,
+   "kinds": {
+    "component": 45,
+    "design_rule": 29,
+    "equation": 29,
+    "failure_mode": 39,
+    "parameter": 109,
+    "process": 54,
+    "requirement": 24
+   },
+   "sha256": "cfe981a2ed078fe285c3a64d950159b980082014b5e0109213ac9cd0e7f489ce"
+  },
+  "vacuum_thermal_contamination": {
+   "entries": 250,
+   "file": "vacuum_thermal_contamination.yaml",
+   "kept": 249,
+   "kinds": {
+    "component": 39,
+    "design_rule": 10,
+    "equation": 16,
+    "failure_mode": 30,
+    "parameter": 112,
+    "process": 32,
+    "requirement": 10
+   },
+   "sha256": "e627319d18623965cfb13623bbbf969f6ba254cf3734bcc2ca120003a9a4f359"
+  },
+  "wafer_handling_facilities": {
+   "entries": 244,
+   "file": "wafer_handling_facilities.yaml",
+   "kept": 244,
+   "kinds": {
+    "component": 39,
+    "design_rule": 8,
+    "equation": 13,
+    "failure_mode": 25,
+    "parameter": 109,
+    "process": 38,
+    "requirement": 12
+   },
+   "sha256": "1296f4351df41f72bf4f24b8193af0649237951247e491b476f736bbecaddd8d"
+  },
+  "wafer_stage_mechatronics": {
+   "entries": 252,
+   "file": "wafer_stage_mechatronics.yaml",
+   "kept": 251,
+   "kinds": {
+    "component": 49,
+    "design_rule": 18,
+    "equation": 18,
+    "failure_mode": 20,
+    "parameter": 99,
+    "process": 36,
+    "requirement": 11
+   },
+   "sha256": "7086899593f4314367c1f896084e7cad795f08772339e738600b65c556fbafd1"
+  }
+ }
+}

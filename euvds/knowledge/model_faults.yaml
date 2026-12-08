@@ -1,0 +1,177 @@
+# The fault classes of the training environment and what is known about each.
+#
+# "classes" lists the ids used by gym/plant.py.  "related" points at the entries that motivate
+# the class; where there is no source the class is an engineering inference and says so.
+# "evidence" is the honest summary: sourced (a real phenomenon with a source), modelled (a
+# relation derived from the model) or assumed (chosen for the exercise).
+
+kind: model_fault
+entries:
+  - id: MF-001
+    subsystem: illuminator
+    lifecycle: [concept, verification]
+    subject: Mirror mount tilt
+    statement: A mirror mount slips or is mis-set, so the mirror is tilted in the plane of incidence by 20 to 200 urad.
+    classes: [IL1_TILT, IL2_TILT, IL3_TILT, IL4_TILT, IL5_TILT, IL6_TILT]
+    evidence: assumed
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: low
+    related: [RULE-001, RULE-003, SIM-020]
+    used_by: gym:plant
+    note: no published failure rate or magnitude for an EUV illuminator mirror mount was found; the budget's hypothetical residual after alignment is 1 urad.
+
+  - id: MF-002
+    subsystem: illuminator
+    lifecycle: [concept, verification]
+    subject: Mirror mount shift
+    statement: A mirror is displaced by 30 to 200 um in the plane of incidence.
+    classes: [IL1_DX, IL1_DZ, IL2_DX, IL2_DZ, IL3_DX, IL3_DZ, IL4_DX, IL4_DZ, IL5_DX, IL5_DZ, IL6_DX, IL6_DZ]
+    evidence: assumed
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: low
+    related: [RULE-002, SIM-020]
+    used_by: gym:plant
+
+  - id: MF-003
+    subsystem: illuminator
+    lifecycle: [concept, verification]
+    subject: Vessel thermal expansion
+    statement: The illuminator vessel expands uniformly about its centre by 10 to 50 ppm.
+    classes: [VESSEL_EXPANSION]
+    evidence: modelled
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: medium
+    related: [FM-006, FM-019, SIM-006]
+    objects: [IL_Vessel]
+    used_by: gym:plant
+    note: the mechanism (heating in vacuum) is sourced; the magnitude and the uniform-expansion model are assumptions.
+
+  - id: MF-004
+    subsystem: illuminator
+    lifecycle: [concept, verification]
+    subject: Vessel rotation
+    statement: The illuminator vessel is rotated as a whole about its centre by 20 to 200 urad, so every mirror is displaced along its arc and tilted by the same angle.
+    classes: [VESSEL_ROTATION]
+    evidence: assumed
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: low
+    related: [SIM-006, RULE-001, RULE-002]
+    objects: [IL_Vessel]
+    used_by: gym:plant
+    note: a subsystem-level alignment error rather than a fault of one mirror mount.  It is deliberately absent from the engineer's nominal model, to test whether a learner picks up a fault mode that was not anticipated.
+
+  - id: MF-005
+    subsystem: source
+    lifecycle: [concept, verification]
+    subject: Intermediate-focus position
+    statement: "The intermediate focus is displaced by 20 to 200 um, across the beam or along it.  A displacement of the source vessel and a displacement of the plasma are the same observable - the focus is the image of the plasma, magnified 14.2 times - so the gym has one fault class per direction and not one per cause."
+    classes: [IF_DX, IF_DZ]
+    evidence: sourced
+    source: S5
+    source_type: paper
+    verification: search-index-text
+    confidence: medium
+    related: [REQ-030, FM-011, SIM-005, RULE-004, RULE-005, RULE-006]
+    objects: [SV_IF_Aperture, SV_Tin_Plasma]
+    used_by: gym:plant
+    note: the mechanism (droplet stability, then the plasma position) is sourced; the magnitude is assumed.  The budget keeps the two causes as separate contributors (IF_ALIGN_DX/DZ and PLASMA_DX/DZ); the plant can only see their sum.
+
+  - id: MF-007
+    subsystem: reticle
+    lifecycle: [concept, verification]
+    subject: Reticle stage
+    statement: The reticle is displaced along its surface by 20 to 100 um, or tilted by 100 to 500 urad.
+    classes: [RET_DX, RET_TILT]
+    evidence: assumed
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: low
+    related: [RULE-008, REQ-020, REQ-021, SIM-016]
+    objects: [RS_Reticle]
+    used_by: gym:plant
+
+  - id: MF-008
+    subsystem: source
+    lifecycle: [concept, verification]
+    subject: Collector erosion
+    statement: The clear radius of the collector shrinks by 0.5 to 3 mm.
+    classes: [COL_R]
+    evidence: sourced
+    source: S5
+    source_type: paper
+    verification: search-index-text
+    confidence: medium
+    related: [FM-001, FM-002, FM-015, FM-016, REQ-034, REQ-035, REQ-036, SIM-017]
+    objects: [SV_Collector_Mirror]
+    used_by: gym:plant
+    note: "collector degradation is the best documented failure mode of the source.  The gym's fault uses 1 to 4 mm and the opposite sign of the radius: in this model the radius is the rim radius of the polished cap, so a loss of light is a larger rim radius (SIM-017, RULE-010)."
+
+  - id: MF-009
+    subsystem: illuminator
+    lifecycle: [concept, verification]
+    subject: Condenser aperture
+    statement: The clear radius of the condenser is reduced by 1 to 4 mm (edge figure or mounting).
+    classes: [C0_DR]
+    evidence: assumed
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: low
+    related: [RULE-009, RULE-010]
+    objects: [IL_Condenser_C0]
+    used_by: gym:plant
+
+  - id: MF-010
+    subsystem: illuminator
+    lifecycle: [concept, verification]
+    subject: Condenser distance
+    statement: "The distance from the intermediate focus to the condenser is off.  At the budget's tolerance (20 um after calibration) it changes the accepted light by 7e-5 sr, which is 0.02 noise sigmas of the dose channel, so it is not a fault class of the gym."
+    classes: []
+    evidence: modelled
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: high
+    related: [RULE-010, SIM-007]
+    objects: [IL_Condenser_C0]
+    used_by: budget:optical_path
+    note: an error of several millimetres would be visible; the budget's own analysis gives this contributor a share of variance of about zero.
+
+  - id: MF-011
+    subsystem: metrology
+    lifecycle: [concept, verification]
+    subject: Sensor bias
+    statement: "A sensor reads a constant offset: 5 to 50 urad on the angle channel, or 10 to 100 um on one lateral channel."
+    classes: [SENSOR_ANGLE, SENSOR_LAT3, SENSOR_LAT4, SENSOR_LAT5]
+    evidence: assumed
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: low
+    related: [SIM-007]
+    used_by: gym:plant
+    note: also absent from the engineer's nominal model.  A bias on the spot channel would be indistinguishable from a reticle shift, and biases on the lateral channels of mirrors 2 and 6 would be indistinguishable from a shift of that mirror at small magnitudes, so those classes are left out.
+
+  - id: MF-012
+    subsystem: machine
+    lifecycle: [concept, verification]
+    subject: Silent faults
+    statement: A shift of the intermediate focus along the beam axis and a height error of the reticle leave almost no trace in the beam channels.  The axial shift is seen only by the intermediate-focus sensor; the reticle height is not seen at all.
+    classes: [IF_DX]
+    evidence: modelled
+    source: S20
+    source_type: inference
+    verification: inference
+    confidence: high
+    related: [RULE-005, RULE-008, SIM-001, SIM-011]
+    used_by: gym:plant
+    note: the reticle height error is not a fault class of the gym; it belongs to the focus and overlay budgets.
