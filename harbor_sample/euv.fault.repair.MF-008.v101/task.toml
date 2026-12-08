@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/fault.repair.MF-008.v101"
+description = "Repair of COL_R"
+authors = []
+keywords = ["euv", "source", "fault.repair"]
+
+[metadata]
+id = "euv.fault.repair.MF-008.v101"
+form = "fault.repair"
+subsystem = "source"
+lifecycle = ["concept", "verification"]
+depth = "recall"
+difficulty = 2
+book = "open"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "medium"
+entries = ["MF-008"]
+sources = ["S5"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-open:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

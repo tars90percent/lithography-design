@@ -1,0 +1,26 @@
+{
+ "answer": {
+  "keys": {
+   "units": {
+    "type": "exact",
+    "value": "1"
+   },
+   "value": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.001,
+    "type": "number",
+    "value": 0.2
+   }
+  },
+  "type": "keys",
+  "weights": {
+   "units": 0.3,
+   "value": 0.7
+  }
+ },
+ "engine": null,
+ "id": "euv.parameter.convert.PAR-0154.v1",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

@@ -1,0 +1,23 @@
+{
+ "answer": {
+  "keys": {
+   "answer": {
+    "min_words": 3,
+    "must_include": [
+     "re:(?<![a-z0-9])arriv\\w*",
+     "re:(?<![a-z0-9])parti\\w*",
+     "re:(?<![a-z0-9])conta\\w*",
+     "re:(?<![a-z0-9])tool(?![a-z0-9])"
+    ],
+    "must_not_include": [],
+    "type": "text"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.failure.symptom.FM-0260",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

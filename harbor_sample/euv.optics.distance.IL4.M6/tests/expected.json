@@ -1,0 +1,25 @@
+{
+ "answer": {
+  "keys": {
+   "value": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.005,
+    "type": "number",
+    "value": 0.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "a": "IL4",
+   "b": "M6",
+   "what": "distance"
+  },
+  "kind": "optics.value"
+ },
+ "id": "euv.optics.distance.IL4.M6",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

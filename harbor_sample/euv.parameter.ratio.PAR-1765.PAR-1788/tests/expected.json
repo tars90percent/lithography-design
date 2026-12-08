@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "factor": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.02,
+    "type": "number",
+    "value": 1994.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.parameter.ratio.PAR-1765.PAR-1788",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

@@ -1,0 +1,52 @@
+{
+ "answer": {
+  "reference": "The EDA suite of SEMI standards, also known as Interface A, comprises E120, E125, E128, E132, E134, E138 and E164.  also known as Interface A",
+  "rubric": [
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])e128(?![a-z0-9])",
+     "re:(?<![a-z0-9])e138(?![a-z0-9])",
+     "re:(?<![a-z0-9])e132(?![a-z0-9])",
+     "re:(?<![a-z0-9])e134(?![a-z0-9])",
+     "re:(?<![a-z0-9])e120(?![a-z0-9])"
+    ],
+    "criterion": "states the fact with its value and units",
+    "weight": 2.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])known(?![a-z0-9])",
+     "re:(?<![a-z0-9])inter\\w*"
+    ],
+    "criterion": "states the conditions under which it holds",
+    "weight": 1.0
+   }
+  ],
+  "type": "judge"
+ },
+ "engine": null,
+ "id": "euv.parameter.restate.PAR-1153",
+ "rig": null,
+ "rubric": [
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])e128(?![a-z0-9])",
+    "re:(?<![a-z0-9])e138(?![a-z0-9])",
+    "re:(?<![a-z0-9])e132(?![a-z0-9])",
+    "re:(?<![a-z0-9])e134(?![a-z0-9])",
+    "re:(?<![a-z0-9])e120(?![a-z0-9])"
+   ],
+   "criterion": "states the fact with its value and units",
+   "weight": 2.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])known(?![a-z0-9])",
+    "re:(?<![a-z0-9])inter\\w*"
+   ],
+   "criterion": "states the conditions under which it holds",
+   "weight": 1.0
+  }
+ ],
+ "verification": "judge"
+}

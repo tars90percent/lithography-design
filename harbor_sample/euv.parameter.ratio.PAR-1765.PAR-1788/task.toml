@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/parameter.ratio.PAR-1765.PAR-1788"
+description = "Compare two parameters in year"
+authors = []
+keywords = ["euv", "machine", "parameter.ratio"]
+
+[metadata]
+id = "euv.parameter.ratio.PAR-1765.PAR-1788"
+form = "parameter.ratio"
+subsystem = "machine"
+lifecycle = ["concept"]
+depth = "application"
+difficulty = 3
+book = "closed"
+verification = "deterministic"
+evidence_verification = "page-opened"
+evidence_confidence = "high"
+entries = ["PAR-1765", "PAR-1788"]
+sources = ["S1160", "S1163"]
+tags = ["cross"]
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

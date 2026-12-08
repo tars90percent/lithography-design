@@ -1,0 +1,24 @@
+{
+ "answer": {
+  "keys": {
+   "hi": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.01,
+    "type": "number",
+    "value": 0.0002
+   },
+   "lo": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.01,
+    "type": "number",
+    "value": 2e-05
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.fault.range.MF-005.v2",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/parameter.source.PAR-1977"
+description = "Source of the peak temperature of the shape memory alloy spring"
+authors = []
+keywords = ["euv", "wafer_stage", "parameter.source"]
+
+[metadata]
+id = "euv.parameter.source.PAR-1977"
+form = "parameter.source"
+subsystem = "wafer_stage"
+lifecycle = ["design"]
+depth = "recall"
+difficulty = 2
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "medium"
+entries = ["PAR-1977"]
+sources = ["S1359"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

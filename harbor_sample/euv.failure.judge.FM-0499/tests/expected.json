@@ -1,0 +1,74 @@
+{
+ "answer": {
+  "reference": "cause: the venting of the vessel was not completed and the gas supply was not isolated\ndetection: the gas detector and the check of the vessel pressure before the opening\nmitigation: isolate the gas supply, lock out the energy isolating devices and vent the vessel completely before it is opened",
+  "rubric": [
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])venti\\w*",
+     "re:(?<![a-z0-9])compl\\w*",
+     "re:(?<![a-z0-9])isola\\w*",
+     "re:(?<![a-z0-9])vesse\\w*"
+    ],
+    "criterion": "names the cause",
+    "weight": 2.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])check(?![a-z0-9])",
+     "re:(?<![a-z0-9])openi\\w*",
+     "re:(?<![a-z0-9])detec\\w*",
+     "re:(?<![a-z0-9])vesse\\w*"
+    ],
+    "criterion": "says how to detect it",
+    "weight": 1.5
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])vent(?![a-z0-9])",
+     "re:(?<![a-z0-9])compl\\w*",
+     "re:(?<![a-z0-9])isola\\w*",
+     "re:(?<![a-z0-9])opene\\w*"
+    ],
+    "criterion": "says what limits or repairs it",
+    "weight": 1.5
+   }
+  ],
+  "type": "judge"
+ },
+ "engine": null,
+ "id": "euv.failure.judge.FM-0499",
+ "rig": null,
+ "rubric": [
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])venti\\w*",
+    "re:(?<![a-z0-9])compl\\w*",
+    "re:(?<![a-z0-9])isola\\w*",
+    "re:(?<![a-z0-9])vesse\\w*"
+   ],
+   "criterion": "names the cause",
+   "weight": 2.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])check(?![a-z0-9])",
+    "re:(?<![a-z0-9])openi\\w*",
+    "re:(?<![a-z0-9])detec\\w*",
+    "re:(?<![a-z0-9])vesse\\w*"
+   ],
+   "criterion": "says how to detect it",
+   "weight": 1.5
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])vent(?![a-z0-9])",
+    "re:(?<![a-z0-9])compl\\w*",
+    "re:(?<![a-z0-9])isola\\w*",
+    "re:(?<![a-z0-9])opene\\w*"
+   ],
+   "criterion": "says what limits or repairs it",
+   "weight": 1.5
+  }
+ ],
+ "verification": "judge"
+}

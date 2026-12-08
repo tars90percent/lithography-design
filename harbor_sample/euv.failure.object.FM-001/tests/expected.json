@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "objects": {
+    "type": "set",
+    "value": [
+     "SV_Collector_Mirror"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.failure.object.FM-001",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

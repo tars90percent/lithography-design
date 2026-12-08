@@ -1,0 +1,74 @@
+{
+ "answer": {
+  "reference": "cause: The long range correction of the writer is applied on the tool while the short range correction is computed offline with a different dose.\ndetection: Compare the measured critical dimension with the prediction of the offline correction.\nmitigation: Give the local exposure dose of the writer to the mask process correction engine.",
+  "rubric": [
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])offli\\w*",
+     "re:(?<![a-z0-9])short(?![a-z0-9])",
+     "re:(?<![a-z0-9])compu\\w*",
+     "re:(?<![a-z0-9])write\\w*"
+    ],
+    "criterion": "names the cause",
+    "weight": 2.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])offli\\w*",
+     "re:(?<![a-z0-9])predi\\w*",
+     "re:(?<![a-z0-9])compa\\w*",
+     "re:(?<![a-z0-9])dimen\\w*"
+    ],
+    "criterion": "says how to detect it",
+    "weight": 1.5
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])engin\\w*",
+     "re:(?<![a-z0-9])local(?![a-z0-9])",
+     "re:(?<![a-z0-9])write\\w*",
+     "re:(?<![a-z0-9])give(?![a-z0-9])"
+    ],
+    "criterion": "says what limits or repairs it",
+    "weight": 1.5
+   }
+  ],
+  "type": "judge"
+ },
+ "engine": null,
+ "id": "euv.failure.judge.FM-0390",
+ "rig": null,
+ "rubric": [
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])offli\\w*",
+    "re:(?<![a-z0-9])short(?![a-z0-9])",
+    "re:(?<![a-z0-9])compu\\w*",
+    "re:(?<![a-z0-9])write\\w*"
+   ],
+   "criterion": "names the cause",
+   "weight": 2.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])offli\\w*",
+    "re:(?<![a-z0-9])predi\\w*",
+    "re:(?<![a-z0-9])compa\\w*",
+    "re:(?<![a-z0-9])dimen\\w*"
+   ],
+   "criterion": "says how to detect it",
+   "weight": 1.5
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])engin\\w*",
+    "re:(?<![a-z0-9])local(?![a-z0-9])",
+    "re:(?<![a-z0-9])write\\w*",
+    "re:(?<![a-z0-9])give(?![a-z0-9])"
+   ],
+   "criterion": "says what limits or repairs it",
+   "weight": 1.5
+  }
+ ],
+ "verification": "judge"
+}

@@ -1,0 +1,25 @@
+{
+ "answer": {
+  "keys": {
+   "value": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.005,
+    "type": "number",
+    "value": 0.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "index": 0,
+   "name": "IL1",
+   "what": "point"
+  },
+  "kind": "optics.value"
+ },
+ "id": "euv.optics.point.IL1.x",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

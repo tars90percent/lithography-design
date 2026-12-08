@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "30 to 50 %",
+     "B": "60 to 100 %",
+     "C": "15 to 25 %",
+     "D": "3 to 5 %"
+    },
+    "type": "choice",
+    "value": "A"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.parameter.choice.PAR-2071",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

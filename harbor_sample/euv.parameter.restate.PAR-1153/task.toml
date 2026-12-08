@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/parameter.restate.PAR-1153"
+description = "Restate: SEMI EDA standards suite"
+authors = []
+keywords = ["euv", "control", "parameter.restate"]
+
+[metadata]
+id = "euv.parameter.restate.PAR-1153"
+form = "parameter.restate"
+subsystem = "control"
+lifecycle = ["deployment", "operation"]
+depth = "synthesis"
+difficulty = 3
+book = "closed"
+verification = "judge"
+evidence_verification = "search-index-text"
+evidence_confidence = "high"
+entries = ["PAR-1153"]
+sources = ["S602"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

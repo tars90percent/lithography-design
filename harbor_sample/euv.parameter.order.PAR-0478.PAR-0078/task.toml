@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/parameter.order.PAR-0478.PAR-0078"
+description = "Order parameters in nm"
+authors = []
+keywords = ["euv", "reticle", "parameter.order"]
+
+[metadata]
+id = "euv.parameter.order.PAR-0478.PAR-0078"
+form = "parameter.order"
+subsystem = "reticle"
+lifecycle = ["verification"]
+depth = "analysis"
+difficulty = 3
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "high"
+entries = ["PAR-0478", "PAR-2306", "PAR-0078"]
+sources = ["S103", "S23", "S239"]
+tags = ["cross"]
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

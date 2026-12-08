@@ -1,0 +1,23 @@
+{
+ "answer": {
+  "keys": {
+   "value": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.005,
+    "type": "number",
+    "value": 0.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "what": "collector_sr"
+  },
+  "kind": "optics.value"
+ },
+ "id": "euv.optics.value.collector_sr",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

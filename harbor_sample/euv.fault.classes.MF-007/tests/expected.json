@@ -1,0 +1,19 @@
+{
+ "answer": {
+  "keys": {
+   "classes": {
+    "type": "set",
+    "value": [
+     "RET_DX",
+     "RET_TILT"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.fault.classes.MF-007",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

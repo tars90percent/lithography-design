@@ -1,0 +1,54 @@
+{
+ "answer": {
+  "reference": "Multi-beam writing becomes faster than variable shaped beam writing above about 200 gigashots per pass.  shot count above which multi-beam writing is faster",
+  "rubric": [
+   {
+    "concepts": [
+     "re:200",
+     "re:(?<![a-z0-9])gigas\\w*",
+     "re:(?<![a-z0-9])writi\\w*",
+     "re:(?<![a-z0-9])faste\\w*",
+     "re:(?<![a-z0-9])varia\\w*"
+    ],
+    "criterion": "states the fact with its value and units",
+    "weight": 2.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])writi\\w*",
+     "re:(?<![a-z0-9])count(?![a-z0-9])",
+     "re:(?<![a-z0-9])faste\\w*"
+    ],
+    "criterion": "states the conditions under which it holds",
+    "weight": 1.0
+   }
+  ],
+  "type": "judge"
+ },
+ "engine": null,
+ "id": "euv.parameter.restate.PAR-1366",
+ "rig": null,
+ "rubric": [
+  {
+   "concepts": [
+    "re:200",
+    "re:(?<![a-z0-9])gigas\\w*",
+    "re:(?<![a-z0-9])writi\\w*",
+    "re:(?<![a-z0-9])faste\\w*",
+    "re:(?<![a-z0-9])varia\\w*"
+   ],
+   "criterion": "states the fact with its value and units",
+   "weight": 2.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])writi\\w*",
+    "re:(?<![a-z0-9])count(?![a-z0-9])",
+    "re:(?<![a-z0-9])faste\\w*"
+   ],
+   "criterion": "states the conditions under which it holds",
+   "weight": 1.0
+  }
+ ],
+ "verification": "judge"
+}

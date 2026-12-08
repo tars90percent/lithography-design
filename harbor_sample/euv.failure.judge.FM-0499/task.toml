@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/failure.judge.FM-0499"
+description = "Diagnose: Ventilation of a vessel that still holds process gas"
+authors = []
+keywords = ["euv", "vacuum", "failure.judge"]
+
+[metadata]
+id = "euv.failure.judge.FM-0499"
+form = "failure.judge"
+subsystem = "vacuum"
+lifecycle = ["operation"]
+depth = "synthesis"
+difficulty = 4
+book = "closed"
+verification = "judge"
+evidence_verification = "page-opened"
+evidence_confidence = "high"
+entries = ["FM-0499"]
+sources = ["S920"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

@@ -1,0 +1,21 @@
+{
+ "answer": {
+  "keys": {
+   "ids": {
+    "type": "set",
+    "value": [
+     "RULE-005",
+     "RULE-008",
+     "SIM-001",
+     "SIM-011"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.fault.related.MF-012",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

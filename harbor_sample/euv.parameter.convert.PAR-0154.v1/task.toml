@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/parameter.convert.PAR-0154.v1"
+description = "Convert the pupil fill hoped for in 0.55 NA systems to 1"
+authors = []
+keywords = ["euv", "illuminator", "parameter.convert"]
+
+[metadata]
+id = "euv.parameter.convert.PAR-0154.v1"
+form = "parameter.convert"
+subsystem = "illuminator"
+lifecycle = ["design"]
+depth = "application"
+difficulty = 2
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "medium"
+entries = ["PAR-0154"]
+sources = ["S74"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

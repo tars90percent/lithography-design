@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "page-opened: the page was fetched and read",
+     "B": "search-index-text: the text of the page as returned by a search tool",
+     "C": "snippet-only: only a search snippet was seen",
+     "D": "inference: no source"
+    },
+    "type": "choice",
+    "value": "A"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.parameter.evidence.PAR-1215",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

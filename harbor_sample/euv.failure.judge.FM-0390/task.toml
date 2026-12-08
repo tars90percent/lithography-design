@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/failure.judge.FM-0390"
+description = "Diagnose: Writer dose modulation not used by the mask process correction"
+authors = []
+keywords = ["euv", "reticle", "failure.judge"]
+
+[metadata]
+id = "euv.failure.judge.FM-0390"
+form = "failure.judge"
+subsystem = "reticle"
+lifecycle = ["manufacture"]
+depth = "synthesis"
+difficulty = 4
+book = "closed"
+verification = "judge"
+evidence_verification = "search-index-text"
+evidence_confidence = "high"
+entries = ["FM-0390"]
+sources = ["S788"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

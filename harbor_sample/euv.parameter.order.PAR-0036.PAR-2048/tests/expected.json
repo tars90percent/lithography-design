@@ -1,0 +1,21 @@
+{
+ "answer": {
+  "keys": {
+   "order": {
+    "type": "ordered",
+    "value": [
+     "3",
+     "1",
+     "4",
+     "2"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.parameter.order.PAR-0036.PAR-2048",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

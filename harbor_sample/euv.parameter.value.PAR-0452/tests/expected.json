@@ -1,0 +1,25 @@
+{
+ "answer": {
+  "keys": {
+   "units": {
+    "type": "exact",
+    "value": "mm"
+   },
+   "value": {
+    "hi": 5.0,
+    "lo": 2.0,
+    "type": "range"
+   }
+  },
+  "type": "keys",
+  "weights": {
+   "units": 0.3,
+   "value": 0.7
+  }
+ },
+ "engine": null,
+ "id": "euv.parameter.value.PAR-0452",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}
