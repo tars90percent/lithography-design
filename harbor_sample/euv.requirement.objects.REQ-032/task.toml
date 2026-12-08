@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/requirement.objects.REQ-032"
+description = "Affected part: EUV source"
+authors = []
+keywords = ["euv", "source", "requirement.objects"]
+
+[metadata]
+id = "euv.requirement.objects.REQ-032"
+form = "requirement.objects"
+subsystem = "source"
+lifecycle = ["requirements"]
+depth = "recall"
+difficulty = 2
+book = "closed"
+verification = "deterministic"
+evidence_verification = "page-opened"
+evidence_confidence = "high"
+entries = ["REQ-032"]
+sources = ["S3"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

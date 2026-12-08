@@ -1,0 +1,54 @@
+{
+ "answer": {
+  "reference": "The electrical integration of a piezo actuator must be designed for an operating voltage of 100 to 200 volt or more, with the insulation, the wiring and the feedthrough rated for it.  piezo actuator drive circuit",
+  "rubric": [
+   {
+    "concepts": [
+     "re:100\\D{0,8}200",
+     "re:(?<![a-z0-9])volt(?![a-z0-9])",
+     "re:(?<![a-z0-9])feedt\\w*",
+     "re:(?<![a-z0-9])wirin\\w*",
+     "re:(?<![a-z0-9])insul\\w*"
+    ],
+    "criterion": "states the fact with its value and units",
+    "weight": 2.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])circu\\w*",
+     "re:(?<![a-z0-9])piezo(?![a-z0-9])",
+     "re:(?<![a-z0-9])drive(?![a-z0-9])"
+    ],
+    "criterion": "states the conditions under which it holds",
+    "weight": 1.0
+   }
+  ],
+  "type": "judge"
+ },
+ "engine": null,
+ "id": "euv.requirement.restate.REQ-0492",
+ "rig": null,
+ "rubric": [
+  {
+   "concepts": [
+    "re:100\\D{0,8}200",
+    "re:(?<![a-z0-9])volt(?![a-z0-9])",
+    "re:(?<![a-z0-9])feedt\\w*",
+    "re:(?<![a-z0-9])wirin\\w*",
+    "re:(?<![a-z0-9])insul\\w*"
+   ],
+   "criterion": "states the fact with its value and units",
+   "weight": 2.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])circu\\w*",
+    "re:(?<![a-z0-9])piezo(?![a-z0-9])",
+    "re:(?<![a-z0-9])drive(?![a-z0-9])"
+   ],
+   "criterion": "states the conditions under which it holds",
+   "weight": 1.0
+  }
+ ],
+ "verification": "judge"
+}

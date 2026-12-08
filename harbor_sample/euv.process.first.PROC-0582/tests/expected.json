@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "Run the scanning trajectory and record the tracking error of the stage.",
+     "B": "Survey the vibration of the actual floor of the bay.",
+     "C": "Select the critical systems and the condition tools that give the best information per cost.",
+     "D": "Compute the distance versus angle signature of the boundary of every feature."
+    },
+    "type": "choice",
+    "value": "D"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.process.first.PROC-0582",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "items": {
+    "type": "set",
+    "value": [
+     "configuration management system"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.process.tools.PROC-0972",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/process.acceptance.PROC-0143"
+description = "Acceptance of: Selection of a substrate with a zero crossing of the thermal expansion"
+authors = []
+keywords = ["euv", "projection_optics", "process.acceptance"]
+
+[metadata]
+id = "euv.process.acceptance.PROC-0143"
+form = "process.acceptance"
+subsystem = "projection_optics"
+lifecycle = ["design"]
+depth = "comprehension"
+difficulty = 3
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "medium"
+entries = ["PROC-0143"]
+sources = ["S195"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

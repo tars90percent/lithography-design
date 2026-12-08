@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "Record the correction so that the model can be refined.",
+     "B": "Measure the open-loop frequency response of the loop in a sweep or an FFT of the closed-loop data.",
+     "C": "Choose an odd number of at least three regions for the slit.",
+     "D": "Build the crate around the tool with the cleanroom-compatible liner as a barrier against the raw wood."
+    },
+    "type": "choice",
+    "value": "A"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.process.last.PROC-1082",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

@@ -1,0 +1,50 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/plant.predict.C0_DR.lat4.v0"
+description = "Sensor response to C0_DR"
+authors = []
+keywords = ["euv", "illuminator", "plant.predict"]
+
+[metadata]
+id = "euv.plant.predict.C0_DR.lat4.v0"
+form = "plant.predict"
+subsystem = "illuminator"
+lifecycle = ["design", "verification"]
+depth = "application"
+difficulty = 3
+book = "open"
+verification = "engine"
+evidence_verification = "inference"
+evidence_confidence = "high"
+entries = []
+sources = []
+tags = ["plant"]
+engine = "plant.predict"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 900
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-open:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

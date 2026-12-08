@@ -1,0 +1,19 @@
+{
+ "answer": {
+  "keys": {
+   "stages": {
+    "type": "set",
+    "value": [
+     "design",
+     "verification"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.process.stage.PROC-0849",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

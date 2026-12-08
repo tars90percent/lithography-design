@@ -1,0 +1,28 @@
+{
+ "answer": {
+  "keys": {
+   "value": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.02,
+    "type": "number",
+    "value": 0.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "abs_tol": 1e-09,
+   "channel": "lat4",
+   "fault": "C0_DR",
+   "magnitude": 0.002,
+   "rel_tol": 0.02,
+   "scale": 1000000.0
+  },
+  "kind": "plant.predict"
+ },
+ "id": "euv.plant.predict.C0_DR.lat4.v0",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

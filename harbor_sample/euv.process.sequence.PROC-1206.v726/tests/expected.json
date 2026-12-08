@@ -1,0 +1,20 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "Fault prediction with a random forest on drive and vibration data",
+     "B": "Compute the throughput of the platform from photons, dose and uptime"
+    },
+    "type": "choice",
+    "value": "B"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.process.sequence.PROC-1206.v726",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

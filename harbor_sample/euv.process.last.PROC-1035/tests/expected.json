@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "List the heat loads on the projection optics, that is the EUV that the mirrors absorb and the heat that the chamber and the neighbours conduct in.",
+     "B": "Attach the first encoder along the transverse direction and the second encoder along the longitudinal direction of the reticle stage.",
+     "C": "Check the sensitivity and the resolution of the sensor against the specification.",
+     "D": "Record the location of the reticle at every move of the library, of the stocker and of the scanner."
+    },
+    "type": "choice",
+    "value": "C"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.process.last.PROC-1035",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

@@ -1,0 +1,50 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/plant.channels.VESSEL_EXPANSION.t1_0.v0"
+description = "Sensors that show VESSEL_EXPANSION"
+authors = []
+keywords = ["euv", "illuminator", "plant.channels"]
+
+[metadata]
+id = "euv.plant.channels.VESSEL_EXPANSION.t1_0.v0"
+form = "plant.channels"
+subsystem = "illuminator"
+lifecycle = ["design", "verification"]
+depth = "analysis"
+difficulty = 3
+book = "open"
+verification = "engine"
+evidence_verification = "inference"
+evidence_confidence = "high"
+entries = []
+sources = []
+tags = ["plant"]
+engine = "plant.channels"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 900
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-open:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

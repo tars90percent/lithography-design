@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "objects": {
+    "type": "set",
+    "value": [
+     "SV_Tin_DropletStream"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.requirement.objects.REQ-032",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

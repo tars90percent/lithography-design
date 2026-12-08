@@ -1,0 +1,18 @@
+{
+ "answer": {
+  "keys": {
+   "stages": {
+    "type": "set",
+    "value": [
+     "qualification"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.process.stage.PROC-1018",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

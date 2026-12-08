@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/process.judge.PROC-1023"
+description = "Write the procedure: Force characterisation of a linear reluctance actuator"
+authors = []
+keywords = ["euv", "wafer_stage", "process.judge"]
+
+[metadata]
+id = "euv.process.judge.PROC-1023"
+form = "process.judge"
+subsystem = "wafer_stage"
+lifecycle = ["design", "verification"]
+depth = "synthesis"
+difficulty = 4
+book = "closed"
+verification = "judge"
+evidence_verification = "search-index-text"
+evidence_confidence = "high"
+entries = ["PROC-1023"]
+sources = ["S1376"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "2 %",
+     "B": "1 %",
+     "C": "4 %",
+     "D": "0.2 %"
+    },
+    "type": "choice",
+    "value": "A"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.requirement.choice.REQ-0061",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

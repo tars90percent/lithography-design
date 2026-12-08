@@ -1,0 +1,21 @@
+{
+ "answer": {
+  "keys": {
+   "order": {
+    "type": "ordered",
+    "value": [
+     "2",
+     "1",
+     "4",
+     "3"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.process.order.PROC-0071",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

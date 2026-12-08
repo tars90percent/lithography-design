@@ -1,0 +1,20 @@
+{
+ "answer": {
+  "keys": {
+   "answer": {
+    "min_words": 1,
+    "must_include": [
+     "re:(?<![a-z0-9])indus\\w*"
+    ],
+    "must_not_include": [],
+    "type": "text"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.requirement.source.REQ-0130",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

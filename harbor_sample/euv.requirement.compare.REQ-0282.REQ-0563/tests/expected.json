@@ -1,0 +1,20 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "Scanners that are used for the same layers have to be matched so that the overlay between any pair of them stays below 2 nanometres at the advanced nodes.",
+     "B": "A metal pitch of 18 nm or lower may require a double EUV exposure, while a pitch of 28 to 30 nm is obtained with a single EUV exposure."
+    },
+    "type": "choice",
+    "value": "A"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.requirement.compare.REQ-0282.REQ-0563",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

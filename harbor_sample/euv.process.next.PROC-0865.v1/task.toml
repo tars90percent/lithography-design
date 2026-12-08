@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/process.next.PROC-0865.v1"
+description = "Next step in: Capturing and transforming the equipment data for the analytics"
+authors = []
+keywords = ["euv", "control", "process.next"]
+
+[metadata]
+id = "euv.process.next.PROC-0865.v1"
+form = "process.next"
+subsystem = "control"
+lifecycle = ["design", "operation"]
+depth = "recall"
+difficulty = 2
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "medium"
+entries = ["PROC-0865"]
+sources = ["S1154"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

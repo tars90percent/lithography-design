@@ -1,0 +1,23 @@
+{
+ "answer": {
+  "keys": {
+   "answer": {
+    "min_words": 3,
+    "must_include": [
+     "re:140\\D{0,6}nm",
+     "re:(?<![a-z0-9])allow\\w*",
+     "re:(?<![a-z0-9])node(?![a-z0-9])",
+     "re:(?<![a-z0-9])budge\\w*"
+    ],
+    "must_not_include": [],
+    "type": "text"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.requirement.conditions.REQ-0283",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

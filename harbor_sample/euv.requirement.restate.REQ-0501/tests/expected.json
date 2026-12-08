@@ -1,0 +1,54 @@
+{
+ "answer": {
+  "reference": "A borosilicate glass has to hold at least 5 percent of boric oxide in its composition.  classification of a borosilicate glass",
+  "rubric": [
+   {
+    "concepts": [
+     "re:5",
+     "re:(?<![a-z0-9])boric(?![a-z0-9])",
+     "re:(?<![a-z0-9])boros\\w*",
+     "re:(?<![a-z0-9])compo\\w*",
+     "re:(?<![a-z0-9])oxide(?![a-z0-9])"
+    ],
+    "criterion": "states the fact with its value and units",
+    "weight": 2.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])boros\\w*",
+     "re:(?<![a-z0-9])class\\w*",
+     "re:(?<![a-z0-9])glass(?![a-z0-9])"
+    ],
+    "criterion": "states the conditions under which it holds",
+    "weight": 1.0
+   }
+  ],
+  "type": "judge"
+ },
+ "engine": null,
+ "id": "euv.requirement.restate.REQ-0501",
+ "rig": null,
+ "rubric": [
+  {
+   "concepts": [
+    "re:5",
+    "re:(?<![a-z0-9])boric(?![a-z0-9])",
+    "re:(?<![a-z0-9])boros\\w*",
+    "re:(?<![a-z0-9])compo\\w*",
+    "re:(?<![a-z0-9])oxide(?![a-z0-9])"
+   ],
+   "criterion": "states the fact with its value and units",
+   "weight": 2.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])boros\\w*",
+    "re:(?<![a-z0-9])class\\w*",
+    "re:(?<![a-z0-9])glass(?![a-z0-9])"
+   ],
+   "criterion": "states the conditions under which it holds",
+   "weight": 1.0
+  }
+ ],
+ "verification": "judge"
+}

@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/process.missing.PROC-0806"
+description = "Missing step in: Liquid cooling leak detection commissioning"
+authors = []
+keywords = ["euv", "thermal", "process.missing"]
+
+[metadata]
+id = "euv.process.missing.PROC-0806"
+form = "process.missing"
+subsystem = "thermal"
+lifecycle = ["design"]
+depth = "analysis"
+difficulty = 3
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "medium"
+entries = ["PROC-0806", "PROC-1236", "PROC-0801", "PROC-0650"]
+sources = ["S1074", "S1082", "S1586", "S909"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

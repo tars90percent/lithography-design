@@ -1,0 +1,23 @@
+{
+ "answer": {
+  "keys": {
+   "channels": {
+    "type": "set",
+    "value": []
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "fault": "SENSOR_ANGLE",
+   "magnitude": 1.7133077870352663e-05,
+   "threshold": 1.0
+  },
+  "kind": "plant.channels"
+ },
+ "id": "euv.plant.channels.SENSOR_ANGLE.t1_0.v4",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

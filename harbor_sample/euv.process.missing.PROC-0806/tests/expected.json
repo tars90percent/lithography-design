@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "Determine the characteristics of the pellicle and of the reticle.",
+     "B": "Assess the risk of each safety function and determine the required performance level.",
+     "C": "Record the interface requirements in the interface requirements document.",
+     "D": "Install the leak detection in the sections of the loop that are most likely to leak."
+    },
+    "type": "choice",
+    "value": "D"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.process.missing.PROC-0806",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

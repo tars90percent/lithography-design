@@ -1,0 +1,25 @@
+{
+ "answer": {
+  "keys": {
+   "sigma": {
+    "abs_tol": 0.0,
+    "rel_tol": 0.02,
+    "type": "number",
+    "value": 0.0
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "a": "IL2_TILT",
+   "b": "IL6_DZ",
+   "typical": false
+  },
+  "kind": "plant.separability"
+ },
+ "id": "euv.plant.separability.IL2_TILT.IL6_DZ.min",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

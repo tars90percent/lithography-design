@@ -1,0 +1,142 @@
+{
+ "answer": {
+  "reference": "1. Build the actuator enclosures and a force bracket and print them for the experiment.\n2. Apply an electrical current to the coil at each of the chosen air gap settings and record the force on the beam.\n3. Compute the force with the analytical model and with a finite element simulation for the same geometry and current.\n4. Accept the model when the analytical and simulated forces match the measurement within the stated error.\nInputs: reluctance actuator with multi-axial asymmetrical air gaps; current values; air gap settings\nOutputs: force as a function of current and air gap; validated analytical force model\nAcceptance: The analytical model matches the experiment to within about ten percent over the examined ranges.",
+  "rubric": [
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])brack\\w*",
+     "re:(?<![a-z0-9])enclo\\w*",
+     "re:(?<![a-z0-9])exper\\w*"
+    ],
+    "criterion": "step 1",
+    "weight": 1.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])setti\\w*",
+     "re:(?<![a-z0-9])apply(?![a-z0-9])",
+     "re:(?<![a-z0-9])coil(?![a-z0-9])"
+    ],
+    "criterion": "step 2",
+    "weight": 1.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])analy\\w*",
+     "re:(?<![a-z0-9])compu\\w*",
+     "re:(?<![a-z0-9])finit\\w*"
+    ],
+    "criterion": "step 3",
+    "weight": 1.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])analy\\w*",
+     "re:(?<![a-z0-9])accep\\w*",
+     "re:(?<![a-z0-9])match(?![a-z0-9])"
+    ],
+    "criterion": "step 4",
+    "weight": 1.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])asymm\\w*",
+     "re:(?<![a-z0-9])reluc\\w*",
+     "re:(?<![a-z0-9])gaps(?![a-z0-9])"
+    ],
+    "criterion": "inputs",
+    "weight": 1.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])analy\\w*",
+     "re:(?<![a-z0-9])valid\\w*",
+     "re:(?<![a-z0-9])funct\\w*"
+    ],
+    "criterion": "outputs",
+    "weight": 1.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])exami\\w*",
+     "re:(?<![a-z0-9])analy\\w*",
+     "re:(?<![a-z0-9])match\\w*",
+     "re:(?<![a-z0-9])range\\w*"
+    ],
+    "criterion": "acceptance",
+    "weight": 2.0
+   }
+  ],
+  "type": "judge"
+ },
+ "engine": null,
+ "id": "euv.process.judge.PROC-1023",
+ "rig": null,
+ "rubric": [
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])brack\\w*",
+    "re:(?<![a-z0-9])enclo\\w*",
+    "re:(?<![a-z0-9])exper\\w*"
+   ],
+   "criterion": "step 1",
+   "weight": 1.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])setti\\w*",
+    "re:(?<![a-z0-9])apply(?![a-z0-9])",
+    "re:(?<![a-z0-9])coil(?![a-z0-9])"
+   ],
+   "criterion": "step 2",
+   "weight": 1.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])analy\\w*",
+    "re:(?<![a-z0-9])compu\\w*",
+    "re:(?<![a-z0-9])finit\\w*"
+   ],
+   "criterion": "step 3",
+   "weight": 1.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])analy\\w*",
+    "re:(?<![a-z0-9])accep\\w*",
+    "re:(?<![a-z0-9])match(?![a-z0-9])"
+   ],
+   "criterion": "step 4",
+   "weight": 1.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])asymm\\w*",
+    "re:(?<![a-z0-9])reluc\\w*",
+    "re:(?<![a-z0-9])gaps(?![a-z0-9])"
+   ],
+   "criterion": "inputs",
+   "weight": 1.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])analy\\w*",
+    "re:(?<![a-z0-9])valid\\w*",
+    "re:(?<![a-z0-9])funct\\w*"
+   ],
+   "criterion": "outputs",
+   "weight": 1.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])exami\\w*",
+    "re:(?<![a-z0-9])analy\\w*",
+    "re:(?<![a-z0-9])match\\w*",
+    "re:(?<![a-z0-9])range\\w*"
+   ],
+   "criterion": "acceptance",
+   "weight": 2.0
+  }
+ ],
+ "verification": "judge"
+}

@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/process.outputs.PROC-0984"
+description = "Outputs of: Decommissioning plan of a tool at the site"
+authors = []
+keywords = ["euv", "machine", "process.outputs"]
+
+[metadata]
+id = "euv.process.outputs.PROC-0984"
+form = "process.outputs"
+subsystem = "machine"
+lifecycle = ["end_of_life"]
+depth = "recall"
+difficulty = 2
+book = "closed"
+verification = "deterministic"
+evidence_verification = "page-opened"
+evidence_confidence = "medium"
+entries = ["PROC-0984"]
+sources = ["S659"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

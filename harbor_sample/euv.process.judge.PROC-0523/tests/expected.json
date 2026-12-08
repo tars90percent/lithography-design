@@ -1,0 +1,142 @@
+{
+ "answer": {
+  "reference": "1. Build a stochastic model of the resist that reproduces the measured failure metrics.\n2. Simulate the layout with the stochastic model and count the pixels and the features that fail.\n3. Move the mask geometry to lower the failure probability.\n4. Validate the predicted failure probability against wafer measurements.\nInputs: layout geometry; calibrated stochastic resist model; failure metric definition\nOutputs: stochastic aware corrected mask geometry; predicted failure probability\nAcceptance: The predicted failure probability matches the wafer measurement within the validation band of the metric.",
+  "rubric": [
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])repro\\w*",
+     "re:(?<![a-z0-9])metri\\w*",
+     "re:(?<![a-z0-9])build(?![a-z0-9])"
+    ],
+    "criterion": "step 1",
+    "weight": 1.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])simul\\w*",
+     "re:(?<![a-z0-9])pixel\\w*",
+     "re:(?<![a-z0-9])fail(?![a-z0-9])"
+    ],
+    "criterion": "step 2",
+    "weight": 1.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])proba\\w*",
+     "re:(?<![a-z0-9])geome\\w*",
+     "re:(?<![a-z0-9])move(?![a-z0-9])"
+    ],
+    "criterion": "step 3",
+    "weight": 1.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])valid\\w*",
+     "re:(?<![a-z0-9])proba\\w*",
+     "re:(?<![a-z0-9])predi\\w*"
+    ],
+    "criterion": "step 4",
+    "weight": 1.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])defin\\w*",
+     "re:(?<![a-z0-9])metri\\w*",
+     "re:(?<![a-z0-9])geome\\w*"
+    ],
+    "criterion": "inputs",
+    "weight": 1.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])aware(?![a-z0-9])",
+     "re:(?<![a-z0-9])proba\\w*",
+     "re:(?<![a-z0-9])predi\\w*"
+    ],
+    "criterion": "outputs",
+    "weight": 1.0
+   },
+   {
+    "concepts": [
+     "re:(?<![a-z0-9])match\\w*",
+     "re:(?<![a-z0-9])metri\\w*",
+     "re:(?<![a-z0-9])proba\\w*",
+     "re:(?<![a-z0-9])valid\\w*"
+    ],
+    "criterion": "acceptance",
+    "weight": 2.0
+   }
+  ],
+  "type": "judge"
+ },
+ "engine": null,
+ "id": "euv.process.judge.PROC-0523",
+ "rig": null,
+ "rubric": [
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])repro\\w*",
+    "re:(?<![a-z0-9])metri\\w*",
+    "re:(?<![a-z0-9])build(?![a-z0-9])"
+   ],
+   "criterion": "step 1",
+   "weight": 1.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])simul\\w*",
+    "re:(?<![a-z0-9])pixel\\w*",
+    "re:(?<![a-z0-9])fail(?![a-z0-9])"
+   ],
+   "criterion": "step 2",
+   "weight": 1.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])proba\\w*",
+    "re:(?<![a-z0-9])geome\\w*",
+    "re:(?<![a-z0-9])move(?![a-z0-9])"
+   ],
+   "criterion": "step 3",
+   "weight": 1.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])valid\\w*",
+    "re:(?<![a-z0-9])proba\\w*",
+    "re:(?<![a-z0-9])predi\\w*"
+   ],
+   "criterion": "step 4",
+   "weight": 1.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])defin\\w*",
+    "re:(?<![a-z0-9])metri\\w*",
+    "re:(?<![a-z0-9])geome\\w*"
+   ],
+   "criterion": "inputs",
+   "weight": 1.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])aware(?![a-z0-9])",
+    "re:(?<![a-z0-9])proba\\w*",
+    "re:(?<![a-z0-9])predi\\w*"
+   ],
+   "criterion": "outputs",
+   "weight": 1.0
+  },
+  {
+   "concepts": [
+    "re:(?<![a-z0-9])match\\w*",
+    "re:(?<![a-z0-9])metri\\w*",
+    "re:(?<![a-z0-9])proba\\w*",
+    "re:(?<![a-z0-9])valid\\w*"
+   ],
+   "criterion": "acceptance",
+   "weight": 2.0
+  }
+ ],
+ "verification": "judge"
+}

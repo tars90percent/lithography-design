@@ -1,0 +1,21 @@
+{
+ "answer": {
+  "keys": {
+   "faults": {
+    "type": "faults"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": {
+  "case": {
+   "level": "machine",
+   "seed": 1479
+  },
+  "kind": "plant.diagnose"
+ },
+ "id": "euv.plant.diagnose.machine.s1479",
+ "rig": null,
+ "rubric": null,
+ "verification": "engine"
+}

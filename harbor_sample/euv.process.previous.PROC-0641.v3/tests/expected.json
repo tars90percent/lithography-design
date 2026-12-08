@@ -1,0 +1,23 @@
+{
+ "answer": {
+  "keys": {
+   "answer": {
+    "min_words": 4,
+    "must_include": [
+     "re:(?<![a-z0-9])board(?![a-z0-9])",
+     "re:(?<![a-z0-9])minut\\w*",
+     "re:(?<![a-z0-9])compl\\w*",
+     "re:(?<![a-z0-9])repor\\w*"
+    ],
+    "must_not_include": [],
+    "type": "text"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.process.previous.PROC-0641.v3",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

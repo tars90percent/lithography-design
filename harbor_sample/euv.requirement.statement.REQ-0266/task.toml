@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/requirement.statement.REQ-0266"
+description = "Which statement about Integration of the material handling system?"
+authors = []
+keywords = ["euv", "control", "requirement.statement"]
+
+[metadata]
+id = "euv.requirement.statement.REQ-0266"
+form = "requirement.statement"
+subsystem = "control"
+lifecycle = ["design", "operation"]
+depth = "comprehension"
+difficulty = 3
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "medium"
+entries = ["REQ-0266", "REQ-0573", "REQ-0177", "REQ-0190"]
+sources = ["S190", "S582", "S666", "S849"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

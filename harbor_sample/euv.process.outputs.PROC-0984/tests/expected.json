@@ -1,0 +1,20 @@
+{
+ "answer": {
+  "keys": {
+   "items": {
+    "type": "set",
+    "value": [
+     "decommissioning plan",
+     "asset register",
+     "documentation package"
+    ]
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.process.outputs.PROC-0984",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

@@ -1,0 +1,22 @@
+{
+ "answer": {
+  "keys": {
+   "choice": {
+    "options": {
+     "A": "Report the outcome and close the remaining actions.",
+     "B": "Accept the change into the main branch of the repository.",
+     "C": "Choose the containers that are moved between the two stockers.",
+     "D": "Adjust the etalon until the amplitude of the strongest line, such as P(20), is suppressed and the other lines such as P(18), P(16) and P(14) build up."
+    },
+    "type": "choice",
+    "value": "A"
+   }
+  },
+  "type": "keys"
+ },
+ "engine": null,
+ "id": "euv.process.missing.PROC-0345",
+ "rig": null,
+ "rubric": null,
+ "verification": "deterministic"
+}

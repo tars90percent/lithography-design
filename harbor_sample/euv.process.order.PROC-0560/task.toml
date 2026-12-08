@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/process.order.PROC-0560"
+description = "Order the steps: Model based mask design output"
+authors = []
+keywords = ["euv", "process", "process.order"]
+
+[metadata]
+id = "euv.process.order.PROC-0560"
+form = "process.order"
+subsystem = "process"
+lifecycle = ["design", "operation"]
+depth = "comprehension"
+difficulty = 3
+book = "closed"
+verification = "deterministic"
+evidence_verification = "page-opened"
+evidence_confidence = "medium"
+entries = ["PROC-0560"]
+sources = ["S793"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]

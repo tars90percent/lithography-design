@@ -1,0 +1,49 @@
+schema_version = "1.4"
+
+artifacts = ["/workspace/answer.json"]
+
+[task]
+name = "euvds/process.first.PROC-0582"
+description = "First step of: Curvilinear correction with a distance versus angle signature"
+authors = []
+keywords = ["euv", "process", "process.first"]
+
+[metadata]
+id = "euv.process.first.PROC-0582"
+form = "process.first"
+subsystem = "process"
+lifecycle = ["design"]
+depth = "comprehension"
+difficulty = 2
+book = "closed"
+verification = "deterministic"
+evidence_verification = "search-index-text"
+evidence_confidence = "medium"
+entries = ["PROC-0582", "PROC-0917", "PROC-0342", "PROC-0746"]
+sources = ["S1194", "S522", "S803", "S987"]
+tags = []
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[agent]
+timeout_sec = 300
+
+[environment]
+network_mode = "no-network"
+docker_image = "ghcr.io/tars90percent/euvds-agent-closed:latest"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+gpus = 0
+
+[solution.env]
